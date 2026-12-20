@@ -81,8 +81,11 @@ try {
   console.log('imgly data version', ver);
   const res = JSON.parse(readFileSync(path.join(dist, 'resources.json'), 'utf8'));
   const keep = {};
+  const ORT_KEEP = new Set(['/onnxruntime-web/ort-wasm-simd.wasm', '/onnxruntime-web/ort-wasm.wasm']);
   for (const [key, val] of Object.entries(res)) {
-    if (key === '/models/isnet_fp16' || key.startsWith('/onnxruntime-web/')) keep[key] = val;
+    // داخل WebView لا يتوفر crossOriginIsolated فيعمل onnxruntime بخيط واحد على المعالج:
+    // يكفي ort-wasm-simd (والعادي احتياطاً للأجهزة القديمة). نسخ threaded و jsep و training لا تُستخدم.
+    if (key === '/models/isnet_fp16' || ORT_KEEP.has(key)) keep[key] = val;
   }
   const imglyDir = `${out}/imgly`;
   if (existsSync(imglyDir)) rmSync(imglyDir, { recursive: true });

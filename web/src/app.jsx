@@ -70,7 +70,7 @@ const PALETTES = [
   { id: 'deep-sea', name: 'أعماق البحر', type: 'horizon', colors: ['#03141f', '#1f7a8c', '#010a10'] },
   { id: 'copper', name: 'نحاسي', type: 'corner', colors: ['#2a140a', '#b86a3a', '#0e0603'] },
   { id: 'jade', name: 'يشم', type: 'radial', colors: ['#06241c', '#2f9a78', '#020d09'] },
-  { id: 'steel-blue', name: 'فولاذي', type: 'linear', colors: ['#141c26', '#5a7088', '#070a0e'] },
+  { id: 'steel-mist', name: 'فولاذي', type: 'linear', colors: ['#141c26', '#5a7088', '#070a0e'] },
   { id: 'amber-night', name: 'كهرماني', type: 'spot', colors: ['#1f1205', '#c8862a', '#0a0602'] },
   { id: 'crimson-gold', name: 'قرمزي وذهبي', type: 'corner', colors: ['#3a0610', '#d9a048', '#120205'] },
   { id: 'twilight', name: 'شفق بنفسجي', type: 'horizon', colors: ['#120d2e', '#c76aa0', '#2a1640'] },
@@ -81,7 +81,7 @@ const PALETTES = [
   { id: 'teal-orange', name: 'سينمائي (أزرق وبرتقالي)', type: 'corner', colors: ['#0a2a33', '#e07a3a', '#03121a'] },
   { id: 'neon-violet', name: 'نيون بنفسجي', type: 'radial', colors: ['#14052a', '#b030ff', '#05010d'] },
   { id: 'cyber-green', name: 'أخضر رقمي', type: 'spot', colors: ['#021008', '#1ec46a', '#010603'] },
-  { id: 'military-olive', name: 'زيتي عسكري', type: 'linear', colors: ['#1f2414', '#5a6438', '#0b0d07'] },
+  { id: 'army-olive', name: 'زيتي عسكري', type: 'linear', colors: ['#1f2414', '#5a6438', '#0b0d07'] },
   { id: 'khaki', name: 'كاكي', type: 'radial', colors: ['#5a4a2e', '#a8916a', '#2a2014'] },
   { id: 'lavender-light', name: 'خزامى فاتح', type: 'radial', colors: ['#d8cdea', '#f5f0fb', '#b4a2d2'] },
   { id: 'rose-light', name: 'وردي فاتح', type: 'linear', colors: ['#f0c4cc', '#fde8ec', '#d88a98'] },
@@ -2564,6 +2564,8 @@ const TEMPLATE_CATEGORIES = [
   { id: 'poetry', label: 'شعر وأدب' },
   { id: 'security', label: 'أمني وعسكري' },
   { id: 'research', label: 'أبحاث وعلوم' },
+  { id: 'formal', label: 'رسمية كلاسيكية' },
+  { id: 'calm', label: 'هادئة' },
 ];
 
 const TEMPLATES = [
@@ -2646,63 +2648,6 @@ const TEMPLATES = [
     textAboveLayers: true,
   },
   // ── مستوحاة من أنماط التصميم: لوحة خلف العنوان، أشرطة ملونة، محراب، حواف ممزقة، إطار رفيع ──
-  {
-    id: 'plaque-violet', category: 'essay', name: 'اللوحة الزخرفية', sample: 'دروب المعرفة',
-    customPalette: { name: 'بنفسجي ملكي', type: 'linear', colors: ['#3b1d8f', '#5a34c4', '#1c0d4d'] },
-    title: { font: 'Amiri', weight: 700, size: 104, color: '#ece7de', effect: 'engraved', bg: 'plaque', bgColor: '#a08a5c', bgStroke: '#6a55b5', bgOpacity: 1, bgPadding: 34, y: 230, width: 820, shadow: false },
-    subtitle: { font: 'Amiri', weight: 700, size: 58, color: '#c9a86a', y: 470, shadow: true },
-    publisher: { visible: true, y: 70, size: 30, color: '#d8d2e8' },
-    date: { visible: true, color: '#d8c79f' },
-    layers: { grain: 0.3, stains: 0.35, vignette: 0.45 },
-  },
-  {
-    id: 'bars-dark', category: 'essay', name: 'الأشرطة الملونة', sample: 'ذاكرة المدن',
-    paletteId: 'ink-night',
-    title: { font: 'Cairo', weight: 700, size: 92, color: '#8fe0cf', bg: 'bars', bgColor: '#8a2323', bgOpacity: 0.88, bgPadding: 16, bgRadius: 0, y: 220, effect: 'none', shadow: false },
-    subtitle: { font: 'Cairo', weight: 700, size: 36, color: '#ffffff', bg: 'box', bgColor: '#2c7a5e', bgOpacity: 1, bgPadding: 10, y: 470 },
-    publisher: { visible: true },
-    date: { visible: true },
-    layers: { torn: 1, vignette: 0.6, smoke: 0.4, grain: 0.3 },
-    textAboveLayers: false,
-  },
-  {
-    id: 'mihrab-blue', category: 'religious', name: 'إطار المحراب', sample: 'سيرة الأعلام',
-    customPalette: { name: 'سماء زرقاء', type: 'radial', colors: ['#16488f', '#4f8fd6', '#0a2350'] },
-    title: { font: 'Aref Ruqaa', weight: 700, size: 150, color: '#c8102e', effect: 'outline', strokeColor: '#ffffff', strokeWidth: 5, bg: 'halo', bgColor: '#ffffff', bgOpacity: 0.55, bgPadding: 30, y: 80, shadow: true },
-    subtitle: { font: 'Aref Ruqaa', weight: 700, size: 64, color: '#ffffff', effect: 'outline', strokeColor: '#000000', strokeWidth: 4, y: 1180, shadow: true },
-    publisher: { visible: true, x: 150, y: 1370, width: 240, color: '#ffffff' },
-    date: { visible: true, x: 860, color: '#ffffff' },
-    imageStyle: { fadeBottom: 0.25, backdrop: { shape: 'mihrab', color: '#c8102e', opacity: 0.9, width: 0.95, height: 1.1, offsetY: -0.06, fade: 0.3, pattern: 0.35 } },
-    layers: { vignette: 0.45 },
-    textAboveLayers: true,
-  },
-  {
-    id: 'torn-twotone', category: 'essay', name: 'سطران بلونين', sample: 'أسرار القلوب\nفي زمن الفتن',
-    paletteId: 'charcoal-gold',
-    title: { font: 'Cairo', weight: 900, size: 110, color: '#f2efe9', secondColor: '#4fb08c', effect: 'none', y: 200, shadow: true, lineHeight: 1.25 },
-    subtitle: { font: 'Tajawal', weight: 700, size: 40, color: '#cfc8bb', y: 520 },
-    publisher: { visible: true },
-    date: { visible: true },
-    layers: { torn: 1, grain: 0.35, vignette: 0.7, smoke: 0.3 },
-  },
-  {
-    id: 'thin-frame-green', category: 'essay', name: 'الإطار الرفيع', sample: 'تأملات في الفكر',
-    customPalette: { name: 'أخضر داكن', type: 'linear', colors: ['#1d3b30', '#2a4d3f', '#0e1f18'] },
-    title: { font: 'Reem Kufi', weight: 700, size: 120, color: '#cdb79c', effect: 'none', y: 200, shadow: true },
-    subtitle: { font: 'Tajawal', weight: 500, size: 48, color: '#c7c2b8', y: 360 },
-    tag: { visible: true, text: 'مقال' },
-    publisher: { visible: false },
-    layers: { thinframe: 0.8, concrete: 0.35, grain: 0.3 },
-  },
-  {
-    id: 'pill-gold', category: 'essay', name: 'الإطار البيضاوي', sample: 'تعليقات ولفتات',
-    paletteId: 'charcoal-gold',
-    title: { font: 'Cairo', weight: 700, size: 70, color: '#d9b26a', bg: 'pill', bgStroke: '#b8914a', bgColor: '#000000', bgOpacity: 1, bgPadding: 24, y: 250, effect: 'none', shadow: true },
-    subtitle: { font: 'Lalezar', weight: 400, size: 80, color: '#f0ede8', y: 400, shadow: true, effect: 'glow', glowColor: '#ffffff' },
-    publisher: { visible: true },
-    date: { visible: true },
-    layers: { torn: 1, vignette: 0.8, grain: 0.3 },
-  },
   // ── قوالب سينمائية ──
   {
     id: 'cinema-teal', category: 'horror', name: 'ملصق سينمائي', sample: 'الليلة الأخيرة',
@@ -2869,18 +2814,6 @@ const TEMPLATES = [
       { kind: 'line', x: 500, y: 600, width: 260, height: 20, stroke: '#ffffff', strokeWidth: 4 },
     ],
     layers: { grain: 0.25, halftone: 0.2 },
-  },
-  {
-    id: 'minimal-white', category: 'essay', name: 'بساطة', sample: 'بساطة',
-    customPalette: { name: 'عاجي', type: 'linear', colors: ['#eeeae2', '#f7f4ee', '#d8d2c6'] },
-    title: { font: 'Mada', weight: 900, size: 160, color: '#1a1714', effect: 'none', y: 220, shadow: false },
-    subtitle: { font: 'Mada', weight: 400, size: 44, color: '#4a453e', y: 1290, shadow: false },
-    tag: { visible: true, text: 'مقال', bgColor: '#1a1714', color: '#eeeae2' },
-    shapes: [
-      { kind: 'line', x: 500, y: 450, width: 160, height: 20, stroke: '#b3121f', strokeWidth: 7 },
-      { kind: 'circle', x: 720, y: 1020, width: 320, height: 320, fill: '#b3121f', behind: true },
-    ],
-    layers: { grain: 0.15 },
   },
   {
     id: 'halftone-pop', category: 'essay', name: 'بوب آرت', sample: 'جدل',
@@ -3467,6 +3400,388 @@ const TEMPLATES = [
     paletteId: 'sand-light', background: { scene: 'desertRoad', dim: 0 },
     title: { font: 'Zain', weight: 900, size: 150, color: '#1a1206', effect: 'none', y: 150, shadow: false },
     subtitle: { font: 'Zain', weight: 700, size: 44, color: '#ffffff', y: 1350, bg: 'bars', bgColor: '#1a1206', bgOpacity: 0.9, bgPadding: 14 },
+  },
+  // ── الإصدار 2.8 ──
+  {
+    id: 'v28-damascus', category: 'history', name: 'حارات الشام', sample: 'ذاكرة الياسمين',
+    paletteId: 'coffee', background: { scene: 'damascusAlley', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 145, color: '#ffe8c0', effect: 'gold', y: 110, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 44, color: '#f0d8b0', y: 1350 },
+    layers: { grain: 0.2 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v28-pyramids', category: 'history', name: 'الأهرامات', sample: 'أسرار الفراعنة',
+    paletteId: 'desert-dusk', background: { scene: 'pyramids', dim: 0 },
+    title: { font: 'Reem Kufi', weight: 700, size: 150, color: '#ffe6b8', effect: 'bronze', y: 300, shadow: true },
+    subtitle: { font: 'Tajawal', weight: 500, size: 42, color: '#ffd9a0', y: 1350 },
+    layers: { stars: 0.2, grain: 0.2 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v28-neon', category: 'novel', name: 'مدينة النيون', sample: 'منتصف الليل',
+    paletteId: 'neon-violet', background: { scene: 'neonCity', dim: 0 },
+    title: { font: 'Changa', weight: 800, size: 150, color: '#ffffff', effect: 'neon', glowColor: '#ff3cc8', y: 140, shadow: false },
+    subtitle: { font: 'Readex Pro', weight: 400, size: 40, color: '#9fe8ff', y: 1350 },
+    layers: { rain: 0.3, grain: 0.15 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v28-castle', category: 'novel', name: 'القلعة', sample: 'حارس القلعة',
+    paletteId: 'twilight', background: { scene: 'castle', dim: 0 },
+    title: { font: 'El Messiri', weight: 700, size: 125, color: '#fff0dc', effect: 'silver', y: 90, shadow: true },
+    subtitle: { font: 'Tajawal', weight: 500, size: 42, color: '#ffe0c8', y: 1350 },
+    frame: { style: 'double', color: '#e8d0b0', width: 3, margin: 36, opacity: 0.8 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v28-air', category: 'security', name: 'سلاح الجو', sample: 'معركة السماء',
+    paletteId: 'steel-blue', background: { scene: 'warplanes', dim: 0 },
+    title: { font: 'Noto Kufi Arabic', weight: 900, size: 140, color: '#ffffff', effect: 'chrome', y: 110, shadow: true },
+    subtitle: { font: 'Cairo', weight: 700, size: 40, color: '#14181f', y: 1360, shadow: false },
+    frame: { style: 'tactical', color: '#14181f', width: 3, margin: 34, opacity: 0.7 },
+  },
+  {
+    id: 'v28-arches', category: 'selfdev', name: 'أقواس ملوّنة', sample: 'أبواب الفرص',
+    paletteId: 'paper-cream', background: { scene: 'pArches', dim: 0 },
+    title: { font: 'Zain', weight: 900, size: 140, color: '#1a1206', effect: 'none', y: 560, shadow: false, bg: 'box', bgColor: '#f4ecdc', bgOpacity: 0.96, bgPadding: 26, bgRadius: 8 },
+    subtitle: { font: 'Zain', weight: 700, size: 42, color: '#1a1206', y: 1340, shadow: false, bg: 'box', bgColor: '#f4ecdc', bgOpacity: 0.95, bgPadding: 14, bgRadius: 6 },
+  },
+  // ── الإصدار 2.9: أكاديمي وصحافة ──
+  {
+    id: 'v29-manuscript', category: 'religious', name: 'المخطوطة', sample: 'تحقيق المخطوطات',
+    paletteId: 'paper-cream', background: { scene: 'manuscript', dim: 0.1 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 135, color: '#7a1c1c', effect: 'none', y: 560, shadow: false, bg: 'plaque', bgColor: '#efe0b8', bgStroke: '#7a1c1c', bgOpacity: 0.97, bgPadding: 40 },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#3a2410', y: 1320, shadow: false },
+  },
+  {
+    id: 'v29-chalk', category: 'research', name: 'السبّورة', sample: 'مدخل إلى الفيزياء',
+    paletteId: 'pine', background: { scene: 'chalkboard', dim: 0.2 },
+    title: { font: 'Marhey', weight: 700, size: 140, color: '#f4f4ea', effect: 'none', y: 540, shadow: false, bg: 'fade', bgColor: '#132a1f', bgOpacity: 0.9, bgPadding: 30 },
+    subtitle: { font: 'Tajawal', weight: 500, size: 42, color: '#e8e8dc', y: 1330 },
+  },
+  {
+    id: 'v29-typewriter', category: 'essay', name: 'الآلة الكاتبة', sample: 'مذكرات كاتب',
+    paletteId: 'coffee', background: { scene: 'typewriter', dim: 0 },
+    title: { font: 'Markazi Text', weight: 700, size: 80, color: '#1e1812', effect: 'none', y: 110, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#e6d6b8', y: 1360 },
+    layers: { grain: 0.25 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v29-grad', category: 'research', name: 'رسالة جامعية', sample: 'رسالة ماجستير',
+    paletteId: 'royal-navy', background: { scene: 'graduation', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 130, color: '#f0dfb5', effect: 'gold', y: 140, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#e6d6b0', y: 1300, bg: 'ornament', bgColor: '#0d1a33', bgStroke: '#d4af6a', bgOpacity: 0.9, bgPadding: 20 },
+    frame: { style: 'double', color: '#d4af6a', width: 4, margin: 34 },
+  },
+
+  // ── الإصدار 3.0: رسمية كلاسيكية، أمني وعسكري، هادئة ──
+  {
+    id: 'f-navy', category: 'formal', name: 'كحلي رسمي', sample: 'التقرير السنوي',
+    paletteId: 'royal-navy',
+    title: { font: 'Amiri', weight: 700, size: 125, color: '#f0dfb5', effect: 'gold', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#d8c8a0', y: 1300 },
+    frame: { style: 'double', color: '#d4af6a', width: 4, margin: 46 },
+    shapes: [{ kind: 'starDivider', x: 500, y: 470, width: 460, height: 50, fill: '#d4af6a', stroke: '#d4af6a' }, { kind: 'starDivider', x: 500, y: 900, width: 460, height: 50, fill: '#d4af6a', stroke: '#d4af6a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-burgundy', category: 'formal', name: 'عنّابي ملكي', sample: 'الأعمال الكاملة',
+    paletteId: 'burgundy', background: { scene: 'leather', dim: 0.25 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 140, color: '#f6e2b0', effect: 'goldFoil', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#e8d0a0', y: 1300 },
+    frame: { style: 'gold', color: '#d4af6a', width: 5, margin: 40 },
+    shapes: [{ kind: 'corner', x: 150, y: 150, width: 130, height: 130, fill: '#d4af6a', stroke: '#d4af6a', rotation: 0 }, { kind: 'corner', x: 850, y: 150, width: 130, height: 130, fill: '#d4af6a', stroke: '#d4af6a', rotation: 90 }, { kind: 'corner', x: 850, y: 1350, width: 130, height: 130, fill: '#d4af6a', stroke: '#d4af6a', rotation: 180 }, { kind: 'corner', x: 150, y: 1350, width: 130, height: 130, fill: '#d4af6a', stroke: '#d4af6a', rotation: 270 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-green', category: 'formal', name: 'أخضر رسمي', sample: 'النظام الداخلي',
+    paletteId: 'emerald-night',
+    title: { font: 'Reem Kufi', weight: 700, size: 125, color: '#f2e6c8', effect: 'embossed', y: 540, shadow: true },
+    subtitle: { font: 'Tajawal', weight: 500, size: 40, color: '#cfe6d8', y: 1320 },
+    frame: { style: 'line', color: '#d4af6a', width: 3, margin: 50 },
+    shapes: [{ kind: 'seal', x: 500, y: 330, width: 170, height: 170, fill: '#d4af6a', stroke: '#d4af6a', opacity: 0.9 }, { kind: 'line', x: 500, y: 880, width: 420, height: 20, stroke: '#d4af6a', strokeWidth: 3 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-ivory', category: 'formal', name: 'عاجي كلاسيكي', sample: 'مبادئ القانون',
+    paletteId: 'ivory',
+    title: { font: 'Amiri', weight: 700, size: 125, color: '#1e2a3a', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#3a3a3a', y: 1300, shadow: false },
+    frame: { style: 'double', color: '#7a1c1c', width: 4, margin: 46 },
+    shapes: [{ kind: 'divider', x: 500, y: 470, width: 420, height: 40, fill: '#7a1c1c', stroke: '#7a1c1c' }, { kind: 'divider', x: 500, y: 880, width: 420, height: 40, fill: '#7a1c1c', stroke: '#7a1c1c' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-report', category: 'formal', name: 'تقرير رسمي', sample: 'تقرير الأداء',
+    paletteId: 'slate',
+    title: { font: 'IBM Plex Sans Arabic', weight: 700, size: 120, color: '#ffffff', effect: 'none', y: 600, shadow: false },
+    subtitle: { font: 'IBM Plex Sans Arabic', weight: 400, size: 40, color: '#c8d0d8', y: 1320 },
+    shapes: [{ kind: 'rect', x: 500, y: 470, width: 1000, height: 10, fill: '#d4af6a' }, { kind: 'rect', x: 70, y: 750, width: 14, height: 1500, fill: '#d4af6a', behind: true }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-legal', category: 'formal', name: 'مجلد قانوني', sample: 'المجموعة التشريعية',
+    paletteId: 'coffee', background: { scene: 'leather', dim: 0.25 },
+    title: { font: 'El Messiri', weight: 700, size: 120, color: '#f2d89a', effect: 'gold', y: 520, shadow: true },
+    subtitle: { font: 'El Messiri', weight: 400, size: 42, color: '#e6caa0', y: 1330 },
+    frame: { style: 'deco', color: '#d4af6a', width: 4, margin: 40 },
+    shapes: [{ kind: 'rect', x: 500, y: 300, width: 1000, height: 6, fill: '#d4af6a' }, { kind: 'rect', x: 500, y: 1200, width: 1000, height: 6, fill: '#d4af6a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-academic', category: 'formal', name: 'كتاب أكاديمي', sample: 'مقدمة في الاقتصاد',
+    paletteId: 'ink-blue',
+    title: { font: 'Markazi Text', weight: 700, size: 130, color: '#ffffff', effect: 'none', y: 300, shadow: false },
+    subtitle: { font: 'Readex Pro', weight: 400, size: 40, color: '#d6e2ff', y: 1330 },
+    shapes: [{ kind: 'rect', x: 500, y: 1050, width: 1000, height: 520, fill: '#f4efe4', behind: true }, { kind: 'openBook', x: 500, y: 1050, width: 220, height: 150, fill: '#203f7a', stroke: '#203f7a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-thesis', category: 'formal', name: 'رسالة جامعية', sample: 'أطروحة دكتوراه',
+    paletteId: 'ivory',
+    title: { font: 'Amiri', weight: 700, size: 110, color: '#0a1a33', effect: 'none', y: 600, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#2a2a2a', y: 1250, shadow: false },
+    frame: { style: 'line', color: '#0a1a33', width: 3, margin: 60 },
+    shapes: [{ kind: 'starDivider', x: 500, y: 480, width: 420, height: 50, fill: '#0a1a33', stroke: '#0a1a33' }, { kind: 'starDivider', x: 500, y: 860, width: 420, height: 50, fill: '#0a1a33', stroke: '#0a1a33' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-islamic', category: 'formal', name: 'إسلامي رسمي', sample: 'الفتاوى المعاصرة',
+    paletteId: 'jade', background: { scene: 'arabesque', dim: 0.25 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 135, color: '#f6e6b8', effect: 'gold', y: 560, shadow: true, bg: 'plaque', bgColor: '#06241c', bgStroke: '#d4af6a', bgOpacity: 0.95, bgPadding: 40 },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#f0dfb5', y: 1310 },
+    frame: { style: 'islamic', color: '#d4af6a', width: 5, margin: 26 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-black-gold', category: 'formal', name: 'أسود وذهبي', sample: 'كتاب الحكمة',
+    paletteId: 'charcoal-gold', background: { scene: 'marble', dim: 0.25 },
+    title: { font: 'El Messiri', weight: 700, size: 130, color: '#f0dfb5', effect: 'gold', y: 580, shadow: true },
+    subtitle: { font: 'El Messiri', weight: 400, size: 40, color: '#d4af6a', y: 1320 },
+    frame: { style: 'gold', color: '#d4af6a', width: 4, margin: 50 },
+    shapes: [{ kind: 'flourish', x: 500, y: 480, width: 420, height: 60, fill: '#d4af6a', stroke: '#d4af6a' }, { kind: 'flourish', x: 500, y: 900, width: 420, height: 60, fill: '#d4af6a', stroke: '#d4af6a', rotation: 180 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-cream-red', category: 'formal', name: 'كريمي وأحمر', sample: 'دليل الإجراءات',
+    paletteId: 'paper-cream',
+    title: { font: 'Noto Kufi Arabic', weight: 800, size: 115, color: '#7a1c1c', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Tajawal', weight: 500, size: 40, color: '#3a3a3a', y: 1320, shadow: false },
+    frame: { style: 'inset', color: '#7a1c1c', width: 4, margin: 50 },
+    shapes: [{ kind: 'rect', x: 500, y: 450, width: 300, height: 8, fill: '#7a1c1c' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-official-seal', category: 'formal', name: 'وثيقة رسمية', sample: 'اللائحة التنفيذية',
+    paletteId: 'sand-light', background: { scene: 'oldPaper', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 120, color: '#2a1a0a', effect: 'none', y: 500, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#3a2a1a', y: 1240, shadow: false },
+    frame: { style: 'double', color: '#5a3a18', width: 4, margin: 44 },
+    shapes: [{ kind: 'seal', x: 500, y: 1000, width: 200, height: 200, fill: '#7a1c1c', stroke: '#7a1c1c', opacity: 0.85 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-blue-white', category: 'formal', name: 'أزرق وأبيض', sample: 'الخطة الاستراتيجية',
+    paletteId: 'ice-light',
+    title: { font: 'Cairo', weight: 800, size: 120, color: '#0a2a5a', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Cairo', weight: 400, size: 40, color: '#2a4a7a', y: 1330, shadow: false },
+    shapes: [{ kind: 'rect', x: 500, y: 60, width: 1000, height: 120, fill: '#0a2a5a' }, { kind: 'rect', x: 500, y: 1440, width: 1000, height: 120, fill: '#0a2a5a' }, { kind: 'rect', x: 500, y: 470, width: 260, height: 8, fill: '#c9a04a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'f-octagon', category: 'formal', name: 'الإطار الثماني', sample: 'مختارات أدبية',
+    paletteId: 'night-dunes',
+    title: { font: 'Aref Ruqaa', weight: 700, size: 125, color: '#f2dcae', effect: 'embossed', y: 600, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#e0c89a', y: 1320 },
+    shapes: [{ kind: 'octagonFrame', x: 500, y: 720, width: 760, height: 760, stroke: '#d4af6a', strokeWidth: 4 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 's-topsecret', category: 'security', name: 'سري للغاية', sample: 'تقرير استخباراتي',
+    paletteId: 'slate', background: { scene: 'dossier', dim: 0.25 },
+    title: { font: 'Changa', weight: 800, size: 130, color: '#ffffff', effect: 'none', y: 500, shadow: false, bg: 'box', bgColor: '#1a1a1a', bgOpacity: 0.92, bgPadding: 28, bgRadius: 2 },
+    subtitle: { font: 'Cairo', weight: 800, size: 44, color: '#b31414', y: 1320, shadow: false, bg: 'stamp', bgColor: '#c9a66b', bgStroke: '#b31414', bgOpacity: 0.9, bgPadding: 26 },
+    frame: { style: 'classified', color: '#b31414', color2: '#f5efe2', width: 6, margin: 0 },
+    layers: { grain: 0.3 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-command', category: 'security', name: 'مركز القيادة', sample: 'غرفة العمليات',
+    paletteId: 'midnight-teal', background: { scene: 'hud', dim: 0 },
+    title: { font: 'Alexandria', weight: 900, size: 135, color: '#e8fbff', effect: 'chrome', y: 150, shadow: true },
+    subtitle: { font: 'Readex Pro', weight: 500, size: 38, color: '#7fdcff', y: 1350 },
+    frame: { style: 'tactical', color: '#7fdcff', width: 3, margin: 40 },
+    layers: { scanlines: 0.12 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-border', category: 'security', name: 'حرس الحدود', sample: 'خطوط التماس',
+    paletteId: 'army-olive', background: { scene: 'barbedWire', dim: 0.25 },
+    title: { font: 'Lalezar', weight: 400, size: 160, color: '#f2ecd2', effect: 'embossed', y: 500, shadow: true },
+    subtitle: { font: 'Cairo', weight: 700, size: 42, color: '#e8e2cc', y: 1340 },
+    frame: { style: 'hazard', color: '#e8c21a', color2: '#111111', width: 6, margin: 0 },
+    layers: { grain: 0.3 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-cyberwar', category: 'security', name: 'الحرب الإلكترونية', sample: 'الأمن السيبراني',
+    paletteId: 'cyber-green', background: { scene: 'terminal', dim: 0 },
+    title: { font: 'Handjet', weight: 700, size: 150, color: '#eafff2', effect: 'neon', glowColor: '#3aff9a', y: 560, shadow: false },
+    subtitle: { font: 'Readex Pro', weight: 500, size: 38, color: '#3cff9a', y: 1340 },
+    frame: { style: 'corners', color: '#3cff9a', width: 4, margin: 40 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-airdefense', category: 'security', name: 'الدفاع الجوي', sample: 'درع السماء',
+    paletteId: 'steel-mist', background: { scene: 'searchlights', dim: 0 },
+    title: { font: 'Noto Kufi Arabic', weight: 900, size: 140, color: '#eaf2ff', effect: 'silver', y: 140, shadow: true },
+    subtitle: { font: 'Cairo', weight: 700, size: 40, color: '#cfd8e6', y: 1360 },
+    layers: { grain: 0.2 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-recon', category: 'security', name: 'الاستطلاع', sample: 'عين الصقر',
+    paletteId: 'army-olive', background: { scene: 'scope', dim: 0 },
+    title: { font: 'Changa', weight: 800, size: 135, color: '#e9f2d8', effect: 'none', y: 90, shadow: true },
+    subtitle: { font: 'Cairo', weight: 700, size: 40, color: '#d8e0c8', y: 1380 },
+    layers: { grain: 0.25 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-armor', category: 'security', name: 'سلاح المدرّعات', sample: 'الفرقة المدرعة',
+    paletteId: 'rust', background: { scene: 'tanks', dim: 0 },
+    title: { font: 'Lalezar', weight: 400, size: 165, color: '#ffe6c8', effect: 'bronze', y: 150, shadow: true },
+    subtitle: { font: 'Cairo', weight: 700, size: 42, color: '#ffd8b0', y: 1360 },
+    frame: { style: 'line', color: '#ffd8b0', width: 3, margin: 36, opacity: 0.7 },
+    layers: { embers: 0.3, grain: 0.25 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-special', category: 'security', name: 'الوحدة الخاصة', sample: 'نخبة النخبة',
+    paletteId: 'gunmetal', background: { scene: 'camoDigital', dim: 0.25 },
+    title: { font: 'Blaka', weight: 400, size: 170, color: '#f0f0e8', effect: 'engraved', y: 560, shadow: true, bg: 'tag', bgColor: '#3a3f30', bgOpacity: 0.95, bgPadding: 30 },
+    subtitle: { font: 'Cairo', weight: 800, size: 42, color: '#f0f0e8', y: 1330, bg: 'bars', bgColor: '#1c1f14', bgOpacity: 0.9, bgPadding: 14 },
+    frame: { style: 'tactical', color: '#e9e4cf', width: 3, margin: 34, opacity: 0.8 },
+    layers: { grain: 0.3 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-intel', category: 'security', name: 'الاستخبارات', sample: 'ملفات مفتوحة',
+    paletteId: 'ink-night', background: { scene: 'evidenceBoard', dim: 0.25 },
+    title: { font: 'Noto Kufi Arabic', weight: 900, size: 130, color: '#ffffff', effect: 'none', y: 560, shadow: false, bg: 'bars', bgColor: '#111111', bgOpacity: 0.9, bgPadding: 20 },
+    subtitle: { font: 'Cairo', weight: 700, size: 42, color: '#ffffff', y: 1330, bg: 'bars', bgColor: '#b31414', bgOpacity: 0.95, bgPadding: 14 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-navy', category: 'security', name: 'القوات البحرية', sample: 'حرّاس البحر',
+    paletteId: 'deep-sea', background: { scene: 'lighthouse', dim: 0 },
+    title: { font: 'Alexandria', weight: 900, size: 140, color: '#eaf6ff', effect: 'chrome', y: 980, shadow: true },
+    subtitle: { font: 'Alexandria', weight: 400, size: 40, color: '#cfe6ff', y: 1360 },
+    frame: { style: 'double', color: '#cfe6ff', width: 3, margin: 36, opacity: 0.7 },
+    layers: { rain: 0.25 },
+    textAboveLayers: true,
+  },
+  {
+    id: 's-strategy', category: 'security', name: 'الاستراتيجية العسكرية', sample: 'فن الحرب',
+    paletteId: 'military-olive', background: { scene: 'tacticalMap', dim: 0.25 },
+    title: { font: 'Reem Kufi', weight: 700, size: 140, color: '#f2ecd2', effect: 'gold', y: 560, shadow: true, bg: 'fade', bgColor: '#0e130c', bgOpacity: 0.85, bgPadding: 28 },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#e6dcb8', y: 1330 },
+    frame: { style: 'gold', color: '#d4af6a', width: 4, margin: 40 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-sage', category: 'calm', name: 'مريمية', sample: 'دفتر الأفكار',
+    paletteId: 'sage-light',
+    title: { font: 'Tajawal', weight: 700, size: 110, color: '#2f3d2a', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Tajawal', weight: 400, size: 38, color: '#4a5a44', y: 1340, shadow: false },
+    frame: { style: 'line', color: '#4a5a44', width: 2, margin: 60, opacity: 0.6 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-lavender', category: 'calm', name: 'خزامى', sample: 'همسات',
+    paletteId: 'lavender-light', background: { scene: 'watercolor', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 125, color: '#3a2a5a', effect: 'none', y: 520, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#4a3a6a', y: 1340, shadow: false },
+    shapes: [{ kind: 'flourish', x: 500, y: 440, width: 320, height: 50, fill: '#6a5a8a', stroke: '#6a5a8a', opacity: 0.7 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-sand', category: 'calm', name: 'رملي هادئ', sample: 'تأملات',
+    paletteId: 'sand-light',
+    title: { font: 'Amiri', weight: 700, size: 120, color: '#3a2a14', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#5a4628', y: 1340, shadow: false },
+    shapes: [{ kind: 'line', x: 500, y: 470, width: 200, height: 20, stroke: '#8a6a3a', strokeWidth: 3 }, { kind: 'line', x: 500, y: 880, width: 200, height: 20, stroke: '#8a6a3a', strokeWidth: 3 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-mist', category: 'calm', name: 'ضباب الصباح', sample: 'صباح جديد',
+    paletteId: 'ice-light', background: { scene: 'mountainLake', dim: 0 },
+    title: { font: 'Alexandria', weight: 400, size: 110, color: '#1a2a3a', effect: 'none', y: 130, shadow: false },
+    subtitle: { font: 'Alexandria', weight: 400, size: 36, color: '#e8f2fa', y: 1360, shadow: false },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-paper', category: 'calm', name: 'ورقة بيضاء', sample: 'يوميات',
+    paletteId: 'ivory', background: { scene: 'marbleWhite', dim: 0 },
+    title: { font: 'Markazi Text', weight: 700, size: 125, color: '#2a2622', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Markazi Text', weight: 400, size: 42, color: '#4a4440', y: 1330, shadow: false },
+    frame: { style: 'inset', color: '#b8a888', width: 2, margin: 60 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-sea', category: 'calm', name: 'موج هادئ', sample: 'على الشاطئ',
+    paletteId: 'ice-light', background: { scene: 'paperLayers', dim: 0 },
+    title: { font: 'Beiruti', weight: 700, size: 120, color: '#ffffff', effect: 'none', y: 170, shadow: true },
+    subtitle: { font: 'Beiruti', weight: 400, size: 40, color: '#0e3a4a', y: 1360, shadow: false },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-clouds', category: 'calm', name: 'غيوم ذهبية', sample: 'سكينة',
+    paletteId: 'peach', background: { scene: 'goldenClouds', dim: 0 },
+    title: { font: 'Ruwudu', weight: 700, size: 130, color: '#fff8ec', effect: 'cinematic', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#fff2e0', y: 1340 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-mint', category: 'calm', name: 'نعناعي', sample: 'خواطر',
+    paletteId: 'mint-light',
+    title: { font: 'Zain', weight: 700, size: 125, color: '#1e3a2e', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Zain', weight: 400, size: 40, color: '#2e5a46', y: 1340, shadow: false },
+    shapes: [{ kind: 'circle', x: 500, y: 620, width: 640, height: 640, fill: '#ffffff', opacity: 0.55, behind: true }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-rose', category: 'calm', name: 'وردي ناعم', sample: 'رسائل',
+    paletteId: 'rose-light',
+    title: { font: 'Aref Ruqaa Ink', weight: 700, size: 125, color: '#5a2030', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#6a3040', y: 1340, shadow: false },
+    frame: { style: 'double', color: '#b8707e', width: 2, margin: 56, opacity: 0.7 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-notebook', category: 'calm', name: 'دفتر مسطّر', sample: 'ملاحظاتي',
+    paletteId: 'paper-cream', background: { scene: 'linedNotebook', dim: 0 },
+    title: { font: 'Playpen Sans Arabic', weight: 700, size: 110, color: '#1e3a6e', effect: 'none', y: 110, shadow: false },
+    subtitle: { font: 'Playpen Sans Arabic', weight: 400, size: 38, color: '#1e3a6e', y: 1370, shadow: false },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-night', category: 'calm', name: 'ليل هادئ', sample: 'قبل النوم',
+    paletteId: 'night-violet', background: { scene: 'moonLake', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 130, color: '#f0ecff', effect: 'glow', glowColor: '#b8a8ff', y: 1000, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#d8d0f0', y: 1360 },
+    layers: { stars: 0.2 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c-minimal', category: 'calm', name: 'بساطة هادئة', sample: 'العيش ببساطة',
+    paletteId: 'ivory',
+    title: { font: 'Noto Sans Arabic', weight: 400, size: 105, color: '#2a2a2a', effect: 'none', y: 620, shadow: false },
+    subtitle: { font: 'Noto Sans Arabic', weight: 400, size: 34, color: '#6a6a6a', y: 1380, shadow: false },
+    shapes: [{ kind: 'rect', x: 500, y: 560, width: 80, height: 6, fill: '#c9a04a' }],
+    textAboveLayers: true,
   },
 ];
 
@@ -6540,6 +6855,805 @@ const SCENES = [
       }
     },
   },
+  // ═════════════ الإصدار 2.8: مشاهد جديدة ═════════════
+  {
+    id: 'damascusAlley', label: 'زقاق دمشقي',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#1a1210'], [0.5, '#3a2618'], [1, '#120c08']]);
+      const k = w / 1000;
+      // جدران حجرية على الجانبين بطبقات أبلق
+      for (let side = -1; side <= 1; side += 2) {
+        const x0 = side < 0 ? 0 : w * 0.72, x1 = side < 0 ? w * 0.28 : w;
+        for (let y = 0; y < h; y += 36 * k) {
+          ctx.fillStyle = (y / (36 * k)) % 2 < 1 ? '#5a4632' : '#2a1f16';
+          ctx.fillRect(x0, y, x1 - x0, 36 * k);
+          ctx.strokeStyle = 'rgba(0,0,0,0.35)'; ctx.lineWidth = 1.5 * k;
+          for (let x = x0 + ((y / (36 * k)) % 2 ? 0 : 30 * k); x < x1; x += 60 * k) { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 36 * k); ctx.stroke(); }
+        }
+      }
+      // أقواس متتالية نحو العمق
+      for (let i = 0; i < 5; i++) {
+        const t = i / 5, aw = w * (0.44 - t * 0.28), cx = w / 2, top = h * (0.18 + t * 0.12), bot = h * (0.95 - t * 0.12);
+        ctx.fillStyle = `rgba(${20 - i * 2},${14 - i},${10},1)`;
+        ctx.beginPath(); ctx.rect(cx - aw / 2 - 40 * k * (1 - t), top - 40 * k, aw + 80 * k * (1 - t), bot - top + 40 * k);
+        ctx.moveTo(cx + aw / 2, bot); ctx.lineTo(cx + aw / 2, top + aw / 2); ctx.arc(cx, top + aw / 2, aw / 2, 0, Math.PI, true); ctx.lineTo(cx - aw / 2, bot); ctx.closePath();
+        ctx.fill('evenodd');
+      }
+      glow(ctx, w / 2, h * 0.55, w * 0.25, 'rgba(255,190,110,0.5)');
+      [[0.34, 0.3], [0.66, 0.38]].forEach(([fx, fy]) => {
+        const x = w * fx, y = h * fy;
+        ctx.strokeStyle = '#1a120a'; ctx.lineWidth = 2 * k; ctx.beginPath(); ctx.moveTo(x, y - 80 * k); ctx.lineTo(x, y); ctx.stroke();
+        glow(ctx, x, y + 30 * k, 110 * k, 'rgba(255,170,70,0.45)');
+        ctx.fillStyle = '#ffc870'; ctx.beginPath(); ctx.moveTo(x - 16 * k, y); ctx.lineTo(x + 16 * k, y); ctx.lineTo(x + 22 * k, y + 40 * k); ctx.lineTo(x, y + 62 * k); ctx.lineTo(x - 22 * k, y + 40 * k); ctx.fill();
+      });
+      const g = ctx.createLinearGradient(0, h * 0.8, 0, h); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.7)');
+      ctx.fillStyle = g; ctx.fillRect(0, h * 0.8, w, h * 0.2);
+    },
+  },
+  {
+    id: 'pyramids', label: 'أهرامات تحت النجوم',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#060a1c'], [0.55, '#1e2a52'], [0.68, '#c07a4a'], [0.7, '#5a3420'], [1, '#1a0e08']]);
+      stars(ctx, w, h, r, 420, h * 0.6);
+      moon(ctx, w * 0.78, h * 0.18, w * 0.05);
+      const base = h * 0.72;
+      const pyr = (cx, pw, ph, lit, dark) => {
+        ctx.fillStyle = dark; ctx.beginPath(); ctx.moveTo(cx - pw / 2, base); ctx.lineTo(cx, base - ph); ctx.lineTo(cx + pw / 2, base); ctx.fill();
+        ctx.fillStyle = lit; ctx.beginPath(); ctx.moveTo(cx - pw / 2, base); ctx.lineTo(cx, base - ph); ctx.lineTo(cx + pw * 0.08, base); ctx.fill();
+      };
+      pyr(w * 0.78, w * 0.32, h * 0.13, '#3a2618', '#1e1209');
+      pyr(w * 0.3, w * 0.62, h * 0.27, '#4a301c', '#24160c');
+      pyr(w * 0.6, w * 0.46, h * 0.2, '#42291a', '#1f130a');
+      ctx.fillStyle = '#140a05'; ctx.fillRect(0, base, w, h - base);
+      ridge(ctx, w, h, base + h * 0.03, h * 0.02, 0.8, '#0e0704', r, true);
+    },
+  },
+  {
+    id: 'waterfall', label: 'شلال',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#0e2a24'], [0.5, '#173c30'], [1, '#06120e']]);
+      const k = w / 1000;
+      ctx.fillStyle = '#0a1a14';
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(w * 0.36, 0); ctx.lineTo(w * 0.38, h * 0.7); ctx.lineTo(0, h); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(w, 0); ctx.lineTo(w * 0.64, 0); ctx.lineTo(w * 0.62, h * 0.7); ctx.lineTo(w, h); ctx.fill();
+      for (let i = 0; i < 260; i++) {
+        const x = w * (0.38 + r() * 0.24), len = h * (0.2 + r() * 0.5);
+        const y0 = r() * h * 0.3;
+        const g = ctx.createLinearGradient(0, y0, 0, y0 + len);
+        g.addColorStop(0, 'rgba(220,245,255,0)'); g.addColorStop(0.5, `rgba(220,245,255,${0.15 + r() * 0.3})`); g.addColorStop(1, 'rgba(220,245,255,0)');
+        ctx.strokeStyle = g; ctx.lineWidth = (1 + r() * 3) * k;
+        ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x + (r() - 0.5) * 8 * k, y0 + len); ctx.stroke();
+      }
+      for (let i = 0; i < 30; i++) glow(ctx, w * (0.3 + r() * 0.4), h * (0.72 + r() * 0.1), w * (0.06 + r() * 0.08), 'rgba(230,250,255,0.22)');
+      ctx.fillStyle = '#0c2a2a'; ctx.fillRect(0, h * 0.8, w, h * 0.2);
+      for (let i = 0; i < 60; i++) { ctx.fillStyle = `rgba(200,240,255,${0.08 + r() * 0.15})`; ctx.fillRect(r() * w, h * (0.8 + r() * 0.2), (20 + r() * 80) * k, 2 * k); }
+      for (let i = 0; i < 70; i++) glow(ctx, r() < 0.5 ? r() * w * 0.32 : w - r() * w * 0.32, r() * h * 0.75, (40 + r() * 90) * k, `rgba(${30 + r() * 30},${70 + r() * 50},${40 + r() * 20},0.35)`);
+    },
+  },
+  {
+    id: 'beachSunset', label: 'شاطئ وغروب',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#2a1a4a'], [0.35, '#d0507a'], [0.52, '#ffb070'], [0.55, '#e88a5a'], [0.72, '#3a2a5a'], [0.74, '#e6c898'], [1, '#c9a878']]);
+      glow(ctx, w * 0.5, h * 0.52, w * 0.2, 'rgba(255,230,170,0.9)');
+      ctx.fillStyle = '#fff0c8'; ctx.beginPath(); ctx.arc(w * 0.5, h * 0.52, w * 0.07, Math.PI, 0); ctx.fill();
+      for (let i = 0; i < 50; i++) { const y = h * (0.555 + r() * 0.17), s = (y - h * 0.55) / (h * 0.17); ctx.fillStyle = `rgba(255,200,150,${0.5 - s * 0.35})`; const len = w * (0.03 + r() * 0.1); ctx.fillRect(w / 2 + (r() - 0.5) * w * (0.1 + s * 0.5) - len / 2, y, len, 2 * (w / 1000)); }
+      ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 3 * (w / 1000);
+      ctx.beginPath(); for (let x = 0; x <= w; x += 20) ctx.lineTo(x, h * 0.745 + Math.sin(x / 60) * 6); ctx.stroke();
+      const k = w / 1000;
+      const palm = (x, y, s, lean) => {
+        ctx.strokeStyle = '#1a0e14'; ctx.lineCap = 'round'; ctx.lineWidth = 12 * s;
+        const tx = x + lean * 160 * s, ty = y - 520 * s;
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + lean * 20 * s, y - 260 * s, tx, ty); ctx.stroke();
+        ctx.fillStyle = '#1a0e14';
+        for (let i = 0; i < 8; i++) {
+          const a = (i / 8) * S_TAU, len = 200 * s;
+          ctx.beginPath(); ctx.moveTo(tx, ty);
+          ctx.quadraticCurveTo(tx + Math.cos(a) * len * 0.5, ty + Math.sin(a) * len * 0.3 - 60 * s, tx + Math.cos(a) * len, ty + Math.abs(Math.sin(a)) * len * 0.3 + 50 * s);
+          ctx.quadraticCurveTo(tx + Math.cos(a) * len * 0.5, ty + Math.sin(a) * len * 0.3 - 30 * s, tx, ty); ctx.fill();
+        }
+      };
+      palm(w * 0.12, h, 1.1 * k, 0.5);
+      palm(w * 0.9, h, 0.9 * k, -0.45);
+    },
+  },
+  {
+    id: 'mountainLake', label: 'بحيرة جبلية',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#7aa6cf'], [0.45, '#e9d6c2']]);
+      const peaks = (base, amp, col) => { ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(0, base); for (let i = 0; i <= 12; i++) ctx.lineTo((w * i) / 12, base - amp * (0.4 + r() * 0.6)); ctx.lineTo(w, h * 0.55); ctx.lineTo(0, h * 0.55); ctx.fill(); };
+      peaks(h * 0.4, h * 0.2, '#8b9bb5'); peaks(h * 0.47, h * 0.15, '#5f708c'); peaks(h * 0.53, h * 0.1, '#2f4a46');
+      const img = ctx.getImageData(0, 0, w, Math.floor(h * 0.55));
+      ctx.save(); ctx.translate(0, h * 1.1); ctx.scale(1, -1);
+      const tmp = document.createElement('canvas'); tmp.width = w; tmp.height = Math.floor(h * 0.55); tmp.getContext('2d').putImageData(img, 0, 0);
+      ctx.globalAlpha = 0.55; ctx.drawImage(tmp, 0, 0); ctx.restore(); ctx.globalAlpha = 1;
+      const g = ctx.createLinearGradient(0, h * 0.55, 0, h); g.addColorStop(0, 'rgba(30,60,80,0.35)'); g.addColorStop(1, 'rgba(10,25,35,0.85)');
+      ctx.fillStyle = g; ctx.fillRect(0, h * 0.55, w, h * 0.45);
+      for (let i = 0; i < 40; i++) { ctx.fillStyle = 'rgba(255,255,255,0.12)'; ctx.fillRect(r() * w, h * (0.56 + r() * 0.4), (20 + r() * 80) * (w / 1000), 2 * (w / 1000)); }
+    },
+  },
+  {
+    id: 'neonCity', label: 'مدينة نيون ممطرة',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#0a0418'], [0.6, '#24103a'], [1, '#05020a']]);
+      const k = w / 1000, base = h * 0.7;
+      const neon = ['255,40,180', '40,220,255', '180,90,255', '255,170,40'];
+      let x = 0;
+      while (x < w) {
+        const bw = (60 + r() * 120) * k, bh = h * (0.25 + r() * 0.4);
+        ctx.fillStyle = '#0d0618'; ctx.fillRect(x, base - bh, bw, bh);
+        if (r() < 0.6) { const c = neon[Math.floor(r() * 4)]; ctx.shadowColor = `rgb(${c})`; ctx.shadowBlur = 20 * k; ctx.fillStyle = `rgb(${c})`; ctx.fillRect(x + bw * 0.2, base - bh + r() * bh * 0.6, bw * 0.6, 8 * k); ctx.shadowBlur = 0; }
+        for (let wy = base - bh + 14 * k; wy < base; wy += 20 * k) for (let wx = x + 8 * k; wx < x + bw - 8 * k; wx += 16 * k) if (r() < 0.15) { ctx.fillStyle = `rgba(${neon[Math.floor(r() * 4)]},0.6)`; ctx.fillRect(wx, wy, 6 * k, 8 * k); }
+        x += bw + 4 * k;
+      }
+      ctx.fillStyle = '#07030d'; ctx.fillRect(0, base, w, h - base);
+      for (let i = 0; i < 40; i++) { const c = neon[Math.floor(r() * 4)]; ctx.fillStyle = `rgba(${c},${0.1 + r() * 0.25})`; ctx.fillRect(r() * w, base + r() * (h - base), 4 * k, (40 + r() * 160) * k); }
+      ctx.strokeStyle = 'rgba(200,200,255,0.2)'; ctx.lineWidth = 1.2 * k;
+      for (let i = 0; i < 500; i++) { const x0 = r() * w, y0 = r() * h; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x0 - 6 * k, y0 + 24 * k); ctx.stroke(); }
+    },
+  },
+  {
+    id: 'canyon', label: 'وادٍ صخري',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#f2c48a'], [0.35, '#e08a4a']]);
+      glow(ctx, w * 0.5, h * 0.25, w * 0.4, 'rgba(255,240,200,0.7)');
+      const layers = [['#b8582a', 0.32], ['#9a4422', 0.42], ['#7a3018', 0.55], ['#5a2010', 0.7], ['#3a140a', 0.85]];
+      layers.forEach(([col, y], li) => {
+        ctx.fillStyle = col;
+        for (let side = -1; side <= 1; side += 2) {
+          ctx.beginPath();
+          const edge = side < 0 ? 0 : w, inner = w / 2 + side * w * (0.08 + li * 0.06);
+          ctx.moveTo(edge, h); ctx.lineTo(edge, h * y);
+          for (let i = 0; i <= 8; i++) { const t = i / 8; ctx.lineTo(edge + (inner - edge) * t, h * y + (r() - 0.3) * h * 0.04 + t * t * h * 0.08); }
+          ctx.lineTo(inner, h); ctx.fill();
+        }
+        ctx.fillStyle = 'rgba(0,0,0,0.12)';
+        for (let s = 0; s < 18; s++) ctx.fillRect(r() * w, h * y + r() * h * 0.15, (40 + r() * 140) * (w / 1000), 3 * (w / 1000));
+      });
+    },
+  },
+  {
+    id: 'starTrails', label: 'مسارات النجوم',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#02040c'], [0.8, '#0e1630'], [1, '#05060c']]);
+      const cx = w * 0.5, cy = h * 0.2;
+      for (let i = 0; i < 420; i++) {
+        const R = r() * h * 0.95, a0 = r() * S_TAU, len = 0.25 + r() * 0.35;
+        ctx.strokeStyle = `rgba(${200 + r() * 55},${210 + r() * 45},255,${0.15 + r() * 0.5})`;
+        ctx.lineWidth = (0.6 + r() * 1.6) * (w / 1000);
+        ctx.beginPath(); ctx.arc(cx, cy, R, a0, a0 + len); ctx.stroke();
+      }
+      ridge(ctx, w, h, h * 0.82, h * 0.05, 1.5, '#03040a', r);
+      ctx.fillStyle = '#03040a';
+      const tx = w * 0.7, ty = h * 0.82;
+      ctx.beginPath(); ctx.moveTo(tx - 50, ty); ctx.lineTo(tx, ty - h * 0.2); ctx.lineTo(tx + 50, ty); ctx.fill();
+    },
+  },
+  {
+    id: 'castle', label: 'قلعة على تل',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#141a30'], [0.6, '#6a4a6a'], [0.75, '#e0905a']]);
+      glow(ctx, w * 0.3, h * 0.7, w * 0.35, 'rgba(255,190,130,0.5)');
+      const k = w / 1000, cx = w * 0.55, base = h * 0.55;
+      ridge(ctx, w, h, h * 0.62, h * 0.04, 1, '#2a1a28', r, true);
+      ctx.fillStyle = '#120a14';
+      ctx.beginPath(); ctx.moveTo(w * 0.2, h); ctx.quadraticCurveTo(cx, base - h * 0.02, w * 0.95, h); ctx.fill();
+      const tower = (x, tw, th) => {
+        ctx.fillRect(x - tw / 2, base - th, tw, th + 40 * k);
+        for (let i = 0; i < 4; i++) ctx.fillRect(x - tw / 2 + (i * tw) / 3.5, base - th - 18 * k, tw / 7, 18 * k);
+      };
+      ctx.fillRect(cx - 160 * k, base - 120 * k, 320 * k, 160 * k);
+      for (let i = 0; i < 9; i++) ctx.fillRect(cx - 160 * k + i * 38 * k, base - 140 * k, 20 * k, 20 * k);
+      tower(cx - 170 * k, 70 * k, 220 * k); tower(cx + 170 * k, 70 * k, 240 * k); tower(cx, 90 * k, 330 * k);
+      ctx.beginPath(); ctx.moveTo(cx - 55 * k, base - 330 * k); ctx.lineTo(cx, base - 420 * k); ctx.lineTo(cx + 55 * k, base - 330 * k); ctx.fill();
+      ctx.fillStyle = 'rgba(255,200,110,0.85)';
+      [[cx, base - 250 * k], [cx - 170 * k, base - 160 * k], [cx + 170 * k, base - 180 * k]].forEach(([x, y]) => ctx.fillRect(x - 6 * k, y, 12 * k, 22 * k));
+      stars(ctx, w, h, r, 150, h * 0.35);
+    },
+  },
+  {
+    id: 'sandstorm', label: 'عاصفة رملية',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#8a5a2a'], [0.5, '#c8904a'], [1, '#6a3e18']]);
+      for (let i = 0; i < 70; i++) {
+        const x = r() * w * 1.2 - w * 0.1, y = r() * h, R = w * (0.1 + r() * 0.25);
+        const g = ctx.createRadialGradient(x, y, 0, x, y, R);
+        g.addColorStop(0, `rgba(${200 + r() * 40},${150 + r() * 40},${90 + r() * 30},0.3)`); g.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = g; ctx.save(); ctx.translate(x, y); ctx.scale(2.5, 0.7); ctx.beginPath(); ctx.arc(0, 0, R, 0, S_TAU); ctx.fill(); ctx.restore();
+      }
+      ridge(ctx, w, h, h * 0.82, h * 0.05, 0.7, 'rgba(90,50,20,0.7)', r, true);
+      const k = w / 1000;
+      ctx.fillStyle = 'rgba(50,25,10,0.55)';
+      [[0.3, 1], [0.36, 0.85], [0.41, 0.75]].forEach(([fx, s]) => {
+        const x = w * fx, y = h * 0.8;
+        ctx.beginPath(); ctx.ellipse(x, y - 60 * k * s, 14 * k * s, 16 * k * s, 0, 0, S_TAU); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(x - 30 * k * s, y + 40 * k * s); ctx.lineTo(x - 18 * k * s, y - 44 * k * s); ctx.lineTo(x + 18 * k * s, y - 44 * k * s); ctx.lineTo(x + 34 * k * s, y + 40 * k * s); ctx.fill();
+      });
+      ctx.strokeStyle = 'rgba(255,220,170,0.25)'; ctx.lineWidth = 1.5 * k;
+      for (let i = 0; i < 400; i++) { const x = r() * w, y = r() * h; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 40 * k, y + 6 * k); ctx.stroke(); }
+    },
+  },
+  {
+    id: 'warplanes', label: 'طائرات فوق الغيوم', cat: 'military',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#1a2436'], [0.55, '#7a8aa0'], [0.7, '#d8c8b0']]);
+      for (let i = 0; i < 50; i++) { const x = r() * w, y = h * (0.6 + r() * 0.4), R = w * (0.1 + r() * 0.15); glow(ctx, x, y, R, 'rgba(240,240,245,0.5)'); }
+      const k = w / 1000;
+      const jet = (x, y, s) => {
+        ctx.fillStyle = '#14181f';
+        ctx.save(); ctx.translate(x, y); ctx.rotate(-0.35); ctx.scale(s, s);
+        ctx.beginPath(); ctx.moveTo(-90, 0); ctx.lineTo(80, -4); ctx.lineTo(100, 0); ctx.lineTo(80, 4); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(-10, 0); ctx.lineTo(-50, -70); ctx.lineTo(-30, -70); ctx.lineTo(25, -2); ctx.lineTo(25, 2); ctx.lineTo(-30, 70); ctx.lineTo(-50, 70); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(-80, 0); ctx.lineTo(-100, -28); ctx.lineTo(-88, -28); ctx.lineTo(-65, 0); ctx.lineTo(-88, 28); ctx.lineTo(-100, 28); ctx.closePath(); ctx.fill();
+        ctx.restore();
+        ctx.strokeStyle = 'rgba(255,255,255,0.5)'; ctx.lineWidth = 3 * k;
+        ctx.beginPath(); ctx.moveTo(x - 80 * s * Math.cos(0.35), y + 80 * s * Math.sin(0.35)); ctx.lineTo(x - w * 0.6 * Math.cos(0.35), y + w * 0.6 * Math.sin(0.35)); ctx.stroke();
+      };
+      jet(w * 0.62, h * 0.3, 1.2 * k); jet(w * 0.45, h * 0.42, 0.9 * k); jet(w * 0.78, h * 0.45, 0.8 * k);
+    },
+  },
+  {
+    id: 'tanks', label: 'مدرّعات عند الغروب', cat: 'military',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#2a1a1a'], [0.5, '#a04a2a'], [0.7, '#e8904a'], [0.72, '#4a2a18'], [1, '#140a06']]);
+      glow(ctx, w * 0.55, h * 0.68, w * 0.3, 'rgba(255,200,120,0.6)');
+      for (let i = 0; i < 30; i++) glow(ctx, r() * w, h * (0.4 + r() * 0.3), w * (0.08 + r() * 0.1), 'rgba(40,25,20,0.35)');
+      const k = w / 1000, gy = h * 0.74;
+      ctx.fillStyle = '#100805'; ctx.fillRect(0, gy, w, h);
+      const tank = (x, s, flip) => {
+        ctx.save(); ctx.translate(x, gy); ctx.scale(s * flip, s); ctx.fillStyle = '#100805';
+        ctx.beginPath(); ctx.moveTo(-120, 0); ctx.lineTo(-130, -30); ctx.lineTo(130, -30); ctx.lineTo(120, 0); ctx.closePath(); ctx.fill();
+        ctx.fillRect(-110, -60, 210, 32);
+        ctx.beginPath(); ctx.moveTo(-60, -60); ctx.lineTo(-40, -100); ctx.lineTo(50, -100); ctx.lineTo(70, -60); ctx.fill();
+        ctx.fillRect(50, -88, 160, 10);
+        ctx.restore();
+      };
+      tank(w * 0.3, 1.1 * k, 1); tank(w * 0.75, 0.8 * k, -1);
+      ctx.fillStyle = 'rgba(255,170,90,0.7)';
+      for (let i = 0; i < 80; i++) { ctx.globalAlpha = r(); ctx.fillRect(r() * w, r() * h * 0.7, 2 * k, 2 * k); }
+      ctx.globalAlpha = 1;
+    },
+  },
+  {
+    id: 'barbedWire', label: 'أسلاك شائكة', cat: 'security',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#6a7580'], [0.6, '#3a424c'], [1, '#14171b']]);
+      glow(ctx, w * 0.7, h * 0.2, w * 0.6, 'rgba(255,240,220,0.35)');
+      const k = w / 1000;
+      const wire = (y, amp, s) => {
+        ctx.strokeStyle = '#0a0b0d'; ctx.lineWidth = 4 * k * s;
+        ctx.beginPath(); for (let x = -20; x <= w + 20; x += 10) ctx.lineTo(x, y + Math.sin(x / (90 * s)) * amp); ctx.stroke();
+        ctx.strokeStyle = 'rgba(210,215,220,0.6)'; ctx.lineWidth = 1.4 * k * s;
+        ctx.beginPath(); for (let x = -20; x <= w + 20; x += 10) ctx.lineTo(x, y - 1.5 * k + Math.sin(x / (90 * s)) * amp); ctx.stroke();
+        for (let x = 30 * k; x < w; x += 70 * k * s) {
+          const yy = y + Math.sin(x / (90 * s)) * amp;
+          ctx.strokeStyle = '#0a0b0d'; ctx.lineWidth = 3 * k * s;
+          ctx.beginPath(); ctx.moveTo(x - 14 * k * s, yy - 14 * k * s); ctx.lineTo(x + 14 * k * s, yy + 14 * k * s); ctx.moveTo(x + 14 * k * s, yy - 14 * k * s); ctx.lineTo(x - 14 * k * s, yy + 14 * k * s); ctx.stroke();
+        }
+      };
+      wire(h * 0.3, 18 * k, 0.8); wire(h * 0.62, 26 * k, 1.2); wire(h * 0.86, 34 * k, 1.6);
+    },
+  },
+  {
+    id: 'terminal', label: 'شاشة أوامر', cat: 'security',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#030805'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000, fs = 20 * k;
+      ctx.font = `${fs}px monospace`;
+      const chars = '0123456789ABCDEF';
+      for (let y = fs * 2; y < h; y += fs * 1.5) {
+        let line = '';
+        const n = Math.floor(10 + r() * 34);
+        for (let i = 0; i < n; i++) line += r() < 0.15 ? ' ' : chars[Math.floor(r() * 16)];
+        ctx.fillStyle = r() < 0.08 ? 'rgba(255,80,80,0.8)' : `rgba(60,255,140,${0.25 + r() * 0.45})`;
+        ctx.fillText('> ' + line, 40 * k, y);
+      }
+      glow(ctx, w / 2, h / 2, w * 0.6, 'rgba(40,255,120,0.08)');
+      ctx.fillStyle = 'rgba(0,0,0,0.25)';
+      for (let y = 0; y < h; y += 4 * k) ctx.fillRect(0, y, w, 1.6 * k);
+      const v = ctx.createRadialGradient(w / 2, h / 2, w * 0.3, w / 2, h / 2, h * 0.7);
+      v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.8)'); ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'searchlights', label: 'كشافات ليلية', cat: 'security',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#03050c'], [1, '#121a2a']]);
+      stars(ctx, w, h, r, 200, h * 0.6);
+      ctx.globalCompositeOperation = 'lighter';
+      [[0.2, -0.35], [0.5, 0.15], [0.82, 0.45]].forEach(([fx, a]) => {
+        const x = w * fx, y = h * 0.88;
+        ctx.save(); ctx.translate(x, y); ctx.rotate(a);
+        const g = ctx.createLinearGradient(0, 0, 0, -h);
+        g.addColorStop(0, 'rgba(220,235,255,0.45)'); g.addColorStop(1, 'rgba(220,235,255,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(-10, 0); ctx.lineTo(10, 0); ctx.lineTo(w * 0.12, -h); ctx.lineTo(-w * 0.12, -h); ctx.fill();
+        ctx.restore();
+      });
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = '#02030a'; ctx.fillRect(0, h * 0.88, w, h);
+      const k = w / 1000;
+      for (let x = 0; x < w; x += 40 * k) ctx.fillRect(x, h * 0.84, 4 * k, h * 0.05);
+      ctx.fillRect(0, h * 0.85, w, 3 * k);
+    },
+  },
+  {
+    id: 'scope', label: 'منظار مراقبة', cat: 'security',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#3a4a3a'], [0.6, '#5a6a50'], [1, '#2a3022']]);
+      const k = w / 1000;
+      for (let i = 0; i < 12; i++) { ctx.fillStyle = `rgba(${30 + r() * 30},${40 + r() * 30},${30 + r() * 20},0.8)`; const bw = w * (0.05 + r() * 0.1); ctx.fillRect(r() * w, h * (0.5 + r() * 0.2), bw, h); }
+      const cx = w / 2, cy = h * 0.5, R = w * 0.42;
+      ctx.fillStyle = '#000';
+      ctx.beginPath(); ctx.rect(0, 0, w, h); ctx.moveTo(cx + R, cy); ctx.arc(cx, cy, R, 0, S_TAU, true); ctx.fill();
+      const v = ctx.createRadialGradient(cx, cy, R * 0.7, cx, cy, R); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.85)');
+      ctx.fillStyle = v; ctx.beginPath(); ctx.arc(cx, cy, R, 0, S_TAU); ctx.fill();
+      ctx.strokeStyle = 'rgba(10,10,10,0.9)'; ctx.lineWidth = 3 * k;
+      ctx.beginPath(); ctx.moveTo(cx - R, cy); ctx.lineTo(cx - 30 * k, cy); ctx.moveTo(cx + 30 * k, cy); ctx.lineTo(cx + R, cy); ctx.moveTo(cx, cy - R); ctx.lineTo(cx, cy - 30 * k); ctx.moveTo(cx, cy + 30 * k); ctx.lineTo(cx, cy + R); ctx.stroke();
+      ctx.lineWidth = 2 * k;
+      for (let i = 1; i <= 6; i++) { ctx.beginPath(); ctx.moveTo(cx + i * 50 * k, cy - 8 * k); ctx.lineTo(cx + i * 50 * k, cy + 8 * k); ctx.moveTo(cx - i * 50 * k, cy - 8 * k); ctx.lineTo(cx - i * 50 * k, cy + 8 * k); ctx.moveTo(cx - 8 * k, cy + i * 50 * k); ctx.lineTo(cx + 8 * k, cy + i * 50 * k); ctx.stroke(); }
+      ctx.fillStyle = 'rgba(255,40,30,0.9)'; ctx.beginPath(); ctx.arc(cx, cy, 5 * k, 0, S_TAU); ctx.fill();
+    },
+  },
+  {
+    id: 'marbleWhite', label: 'رخام أبيض',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#efece6'; ctx.fillRect(0, 0, w, h);
+      for (let i = 0; i < 18; i++) glow(ctx, r() * w, r() * h, w * (0.15 + r() * 0.3), 'rgba(200,195,185,0.18)');
+      const k = w / 1000;
+      for (let v = 0; v < 14; v++) {
+        let x = r() * w, y = -20;
+        const dx = (r() - 0.5) * 2.2;
+        ctx.strokeStyle = r() < 0.25 ? 'rgba(190,150,80,0.55)' : `rgba(90,90,95,${0.12 + r() * 0.25})`;
+        ctx.lineWidth = (0.6 + r() * 2.4) * k;
+        ctx.beginPath(); ctx.moveTo(x, y);
+        while (y < h + 20) { x += dx * 18 * k + (r() - 0.5) * 30 * k; y += (14 + r() * 26) * k; ctx.lineTo(x, y); }
+        ctx.stroke();
+      }
+    },
+  },
+  {
+    id: 'concreteWall', label: 'جدار إسمنتي',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#6e6c68'; ctx.fillRect(0, 0, w, h);
+      for (let i = 0; i < 30; i++) glow(ctx, r() * w, r() * h, w * (0.08 + r() * 0.2), `rgba(${r() < 0.5 ? '40,40,40' : '170,168,160'},0.15)`);
+      const img = ctx.getImageData(0, 0, w, h), d = img.data;
+      for (let i = 0; i < d.length; i += 4) { const n = (r() - 0.5) * 34; d[i] += n; d[i + 1] += n; d[i + 2] += n; }
+      ctx.putImageData(img, 0, 0);
+      const k = w / 1000;
+      ctx.strokeStyle = 'rgba(30,30,30,0.5)'; ctx.lineWidth = 2 * k;
+      for (let y = h / 3; y < h; y += h / 3) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      for (let x = w / 2; x < w; x += w / 2) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
+      ctx.fillStyle = 'rgba(30,30,30,0.55)';
+      [[0.25, 1 / 6], [0.75, 1 / 6], [0.25, 0.5], [0.75, 0.5], [0.25, 5 / 6], [0.75, 5 / 6]].forEach(([fx, fy]) => { ctx.beginPath(); ctx.arc(w * fx, h * fy, 8 * k, 0, S_TAU); ctx.fill(); });
+    },
+  },
+  {
+    id: 'goldBrush', label: 'ضربات فرشاة ذهبية',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#0e0c0a'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000;
+      for (let s = 0; s < 4; s++) {
+        const y0 = h * (0.15 + s * 0.22 + r() * 0.05), len = w * (0.6 + r() * 0.5), x0 = r() * w * 0.3 - w * 0.1, thick = (50 + r() * 90) * k;
+        for (let i = 0; i < 90; i++) {
+          const off = (r() - 0.5) * thick;
+          const g = ctx.createLinearGradient(x0, 0, x0 + len, 0);
+          g.addColorStop(0, 'rgba(240,200,110,0)'); g.addColorStop(0.15, `rgba(${230 + r() * 25},${180 + r() * 40},${80 + r() * 50},${0.2 + r() * 0.3})`); g.addColorStop(0.85, `rgba(${200 + r() * 40},${150 + r() * 40},60,${0.15 + r() * 0.3})`); g.addColorStop(1, 'rgba(240,200,110,0)');
+          ctx.strokeStyle = g; ctx.lineWidth = (1 + r() * 4) * k;
+          ctx.beginPath(); ctx.moveTo(x0, y0 + off); ctx.bezierCurveTo(x0 + len * 0.3, y0 + off - 20 * k, x0 + len * 0.7, y0 + off + 25 * k, x0 + len, y0 + off - 10 * k); ctx.stroke();
+        }
+      }
+    },
+  },
+  {
+    id: 'paperLayers', label: 'طبقات ورقية',
+    draw(ctx, w, h, r) {
+      const cols = ['#0e3a4a', '#155a6a', '#1e7a80', '#4aa89a', '#a8d8c8', '#f2ead6'];
+      ctx.fillStyle = cols[0]; ctx.fillRect(0, 0, w, h);
+      cols.slice(1).forEach((c, i) => {
+        const base = h * (0.35 + i * 0.13), amp = h * 0.05, ph = r() * 6;
+        ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 30 * (w / 1000); ctx.shadowOffsetY = -6 * (w / 1000);
+        ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(0, h);
+        for (let x = 0; x <= w; x += 10) ctx.lineTo(x, base + Math.sin(x / (w / 2.4) + ph) * amp + Math.sin(x / (w / 7) + ph) * amp * 0.3);
+        ctx.lineTo(w, h); ctx.fill();
+      });
+      ctx.shadowColor = 'transparent';
+      glow(ctx, w * 0.7, h * 0.18, w * 0.12, 'rgba(255,240,200,0.9)');
+    },
+  },
+  {
+    id: 'fluid', label: 'سائل لوني',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#120820'; ctx.fillRect(0, 0, w, h);
+      const cols = ['255,90,140', '120,80,255', '40,200,220', '255,180,80'];
+      for (let b = 0; b < 7; b++) {
+        const c = cols[b % 4], cx = r() * w, cy = r() * h;
+        ctx.fillStyle = `rgba(${c},0.5)`;
+        ctx.beginPath();
+        for (let i = 0; i <= 64; i++) { const a = (i / 64) * S_TAU, rr = w * (0.25 + 0.08 * Math.sin(a * 3 + b) + 0.05 * Math.sin(a * 5 + b * 2)); i ? ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * 1.3) : ctx.moveTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * 1.3); }
+        ctx.fill();
+      }
+      ctx.filter = 'blur(40px)';
+      const tmp = document.createElement('canvas'); tmp.width = w; tmp.height = h; tmp.getContext('2d').drawImage(ctx.canvas, 0, 0);
+      ctx.clearRect(0, 0, w, h); ctx.drawImage(tmp, 0, 0); ctx.filter = 'none';
+    },
+  },
+  {
+    id: 'pMashrabiya', label: 'مشربية', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#f0c070'; ctx.fillRect(0, 0, w, h);
+      const S = w / 8;
+      ctx.fillStyle = '#3a2210';
+      for (let y = 0; y < h + S; y += S) for (let x = 0; x < w + S; x += S) {
+        ctx.save(); ctx.translate(x, y);
+        ctx.beginPath(); ctx.rect(-S / 2, -S / 2, S, S);
+        ctx.moveTo(0, -S * 0.36); ctx.lineTo(S * 0.36, 0); ctx.lineTo(0, S * 0.36); ctx.lineTo(-S * 0.36, 0); ctx.closePath();
+        ctx.fill('evenodd');
+        ctx.beginPath(); ctx.arc(0, 0, S * 0.1, 0, S_TAU); ctx.fill();
+        ctx.restore();
+      }
+      const v = ctx.createRadialGradient(w / 2, h * 0.4, 0, w / 2, h * 0.4, h * 0.8);
+      v.addColorStop(0, 'rgba(255,230,160,0.25)'); v.addColorStop(1, 'rgba(20,10,0,0.7)');
+      ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'pGirih', label: 'نجوم متشابكة', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#0c1a2e'; ctx.fillRect(0, 0, w, h);
+      const S = w / 4, k = w / 1000;
+      ctx.lineWidth = 6 * k; ctx.strokeStyle = '#d4af6a'; ctx.lineJoin = 'round';
+      const star = (cx, cy, R, n) => { ctx.beginPath(); for (let i = 0; i <= n * 2; i++) { const a = (i * Math.PI) / n, rr = i % 2 ? R * 0.55 : R; ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } ctx.closePath(); };
+      for (let y = 0; y < h + S; y += S) for (let x = 0; x < w + S; x += S) {
+        star(x, y, S * 0.46, 8); ctx.fillStyle = '#16304e'; ctx.fill(); ctx.stroke();
+        star(x, y, S * 0.2, 8); ctx.fillStyle = '#d4af6a'; ctx.fill();
+        star(x + S / 2, y + S / 2, S * 0.2, 4); ctx.fillStyle = '#7a1c2a'; ctx.fill(); ctx.stroke();
+      }
+    },
+  },
+  {
+    id: 'pWaves', label: 'موجات خطية', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#0d0d12'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000;
+      for (let i = 0; i < 70; i++) {
+        const y0 = (h / 70) * i;
+        ctx.strokeStyle = `hsla(${20 + i * 2.2},80%,${45 + (i % 5) * 5}%,0.85)`; ctx.lineWidth = 3 * k;
+        ctx.beginPath();
+        for (let x = 0; x <= w; x += 8) ctx.lineTo(x, y0 + Math.sin(x / (w / 3) + i * 0.15) * 40 * k + Math.sin(x / (w / 9) + i * 0.3) * 10 * k);
+        ctx.stroke();
+      }
+    },
+  },
+  {
+    id: 'pArches', label: 'أقواس متكررة', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#e9dcc4'; ctx.fillRect(0, 0, w, h);
+      const cw = w / 4, ch = cw * 1.6, k = w / 1000;
+      const cols = ['#1f4a5a', '#c0623a', '#d9a648', '#2f6a4a'];
+      for (let row = 0, y = 0; y < h + ch; y += ch, row++) for (let col = 0, x = 0; x < w; x += cw, col++) {
+        const c = cols[(row + col) % 4], aw = cw * 0.7, ax = x + (cw - aw) / 2, ay = y + ch * 0.15;
+        ctx.fillStyle = c;
+        ctx.beginPath(); ctx.moveTo(ax, y + ch * 0.92); ctx.lineTo(ax, ay + aw / 2); ctx.arc(ax + aw / 2, ay + aw / 2, aw / 2, Math.PI, 0); ctx.lineTo(ax + aw, y + ch * 0.92); ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = '#e9dcc4'; ctx.lineWidth = 6 * k;
+        ctx.beginPath(); ctx.moveTo(ax + aw * 0.2, y + ch * 0.92); ctx.lineTo(ax + aw * 0.2, ay + aw / 2 + aw * 0.05); ctx.arc(ax + aw / 2, ay + aw / 2 + aw * 0.05, aw * 0.3, Math.PI, 0); ctx.lineTo(ax + aw * 0.8, y + ch * 0.92); ctx.stroke();
+      }
+    },
+  },
+  // ═════════════ أكاديمي وصحافة وكتابة ═════════════
+  {
+    id: 'newspaper', label: 'صفحة صحيفة', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#e9e2d2'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000, m = 50 * k;
+      ctx.fillStyle = '#1a1714';
+      ctx.fillRect(m, 60 * k, w - m * 2, 90 * k);
+      ctx.fillRect(m, 165 * k, w - m * 2, 4 * k); ctx.fillRect(m, 178 * k, w - m * 2, 1.5 * k);
+      const cols = 4, gap = 22 * k, cw = (w - m * 2 - gap * (cols - 1)) / cols;
+      let y0 = 210 * k;
+      // صورة رئيسية
+      ctx.fillStyle = '#9a948a'; ctx.fillRect(m, y0, cw * 2 + gap, 300 * k);
+      for (let i = 0; i < 400; i++) { ctx.fillStyle = `rgba(30,28,25,${r() * 0.25})`; ctx.fillRect(m + r() * (cw * 2 + gap), y0 + r() * 300 * k, 3 * k, 3 * k); }
+      for (let c = 0; c < cols; c++) {
+        const x = w - m - (c + 1) * cw - c * gap;
+        let y = c < 2 ? y0 : y0 + 320 * k;
+        if (c >= 2) { ctx.fillStyle = '#1a1714'; ctx.fillRect(x, y0, cw, 34 * k); y = y0 + 50 * k; }
+        while (y < h - m) {
+          if (r() < 0.06) { ctx.fillStyle = '#1a1714'; ctx.fillRect(x, y, cw * (0.5 + r() * 0.5), 18 * k); y += 34 * k; continue; }
+          const len = r() < 0.12 ? cw * (0.3 + r() * 0.4) : cw;
+          ctx.fillStyle = 'rgba(40,36,32,0.55)'; ctx.fillRect(x + cw - len, y, len, 5 * k);
+          y += 13 * k;
+        }
+        if (c < cols - 1) { ctx.fillStyle = 'rgba(26,23,20,0.4)'; ctx.fillRect(x - gap / 2, y0, 1.2 * k, h - y0 - m); }
+      }
+      const v = ctx.createRadialGradient(w / 2, h / 2, w * 0.3, w / 2, h / 2, h * 0.75);
+      v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(90,70,40,0.45)'); ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'journalPage', label: 'مجلة علمية', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#fbfaf6'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000, m = 70 * k;
+      ctx.fillStyle = '#1d3a5f'; ctx.fillRect(0, 0, w, 26 * k);
+      ctx.fillStyle = 'rgba(30,30,35,0.8)';
+      ctx.fillRect(m + 120 * k, 90 * k, w - m * 2 - 240 * k, 22 * k); ctx.fillRect(m + 200 * k, 126 * k, w - m * 2 - 400 * k, 22 * k);
+      ctx.fillStyle = 'rgba(30,30,35,0.45)'; ctx.fillRect(m + 300 * k, 175 * k, w - m * 2 - 600 * k, 9 * k);
+      ctx.fillStyle = '#eef1f5'; ctx.fillRect(m, 215 * k, w - m * 2, 170 * k);
+      for (let y = 235 * k; y < 370 * k; y += 14 * k) { ctx.fillStyle = 'rgba(40,40,50,0.45)'; ctx.fillRect(m + 20 * k, y, w - m * 2 - 40 * k, 5 * k); }
+      const cw = (w - m * 3) / 2;
+      for (let c = 0; c < 2; c++) {
+        const x = m + c * (cw + m);
+        let y = 420 * k;
+        while (y < h - m) {
+          if (c === 0 && y > 700 * k && y < 720 * k) {
+            ctx.strokeStyle = '#1d3a5f'; ctx.lineWidth = 2 * k; ctx.strokeRect(x, y, cw, 260 * k);
+            ctx.beginPath(); ctx.moveTo(x + 20 * k, y + 230 * k); for (let i = 0; i <= 10; i++) ctx.lineTo(x + 20 * k + (cw - 40 * k) * (i / 10), y + 230 * k - (i * i * 1.8 + r() * 20) * k); ctx.stroke();
+            ctx.fillStyle = 'rgba(29,58,95,0.25)'; for (let i = 0; i < 7; i++) ctx.fillRect(x + 30 * k + i * (cw / 8), y + 230 * k - (40 + r() * 120) * k, 18 * k, (40 + r() * 120) * k * 0 + 1);
+            y += 290 * k; continue;
+          }
+          if (r() < 0.05) { ctx.fillStyle = 'rgba(29,58,95,0.9)'; ctx.fillRect(x + cw * 0.4, y, cw * 0.6, 9 * k); y += 26 * k; continue; }
+          ctx.fillStyle = 'rgba(40,40,50,0.4)'; ctx.fillRect(x + (r() < 0.1 ? cw * 0.3 : 0), y, r() < 0.1 ? cw * 0.7 : cw, 5 * k);
+          y += 13 * k;
+        }
+      }
+    },
+  },
+  {
+    id: 'typewriter', label: 'آلة كاتبة', cat: 'academic',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#2a1d14'], [1, '#120c08']]);
+      glow(ctx, w * 0.5, h * 0.35, w * 0.7, 'rgba(255,200,130,0.2)');
+      const k = w / 1000;
+      // ورقة
+      ctx.save(); ctx.translate(w * 0.5, h * 0.36); ctx.rotate(-0.03);
+      ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 40 * k;
+      ctx.fillStyle = '#f2ead8'; ctx.fillRect(-w * 0.3, -h * 0.38, w * 0.6, h * 0.5); ctx.shadowBlur = 0;
+      ctx.font = `${24 * k}px "Courier New", monospace`; ctx.fillStyle = 'rgba(30,25,20,0.75)';
+      for (let i = 0; i < 5; i++) { let line = ''; const n = 16 + Math.floor(r() * 12); for (let j = 0; j < n; j++) line += r() < 0.18 ? ' ' : String.fromCharCode(97 + Math.floor(r() * 26)); ctx.fillText(line, -w * 0.25, -h * 0.1 + i * 34 * k); }
+      ctx.restore();
+      // جسم الآلة
+      ctx.fillStyle = '#0e0d0c';
+      ctx.beginPath(); ctx.moveTo(w * 0.1, h * 0.95); ctx.lineTo(w * 0.15, h * 0.55); ctx.lineTo(w * 0.85, h * 0.55); ctx.lineTo(w * 0.9, h * 0.95); ctx.fill();
+      ctx.fillStyle = '#1e1c1a'; ctx.fillRect(w * 0.12, h * 0.48, w * 0.76, h * 0.07);
+      const g = ctx.createLinearGradient(0, h * 0.48, 0, h * 0.55); g.addColorStop(0, 'rgba(255,255,255,0.2)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g; ctx.fillRect(w * 0.12, h * 0.48, w * 0.76, h * 0.07);
+      for (let row = 0; row < 4; row++) for (let i = 0; i < 10 - (row % 2); i++) {
+        const x = w * (0.22 + row * 0.015) + i * w * 0.062, y = h * (0.64 + row * 0.07);
+        ctx.fillStyle = '#2b2825'; ctx.beginPath(); ctx.arc(x, y, w * 0.024, 0, S_TAU); ctx.fill();
+        ctx.strokeStyle = 'rgba(210,180,120,0.6)'; ctx.lineWidth = 2 * k; ctx.stroke();
+        ctx.fillStyle = '#e8dcc0'; ctx.beginPath(); ctx.arc(x, y, w * 0.016, 0, S_TAU); ctx.fill();
+      }
+    },
+  },
+  {
+    id: 'linedNotebook', label: 'دفتر مسطّر', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#fbf8ef'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000;
+      ctx.strokeStyle = 'rgba(90,140,200,0.45)'; ctx.lineWidth = 2 * k;
+      for (let y = 150 * k; y < h; y += 46 * k) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      ctx.strokeStyle = 'rgba(220,70,70,0.6)'; ctx.lineWidth = 3 * k;
+      ctx.beginPath(); ctx.moveTo(w - 120 * k, 0); ctx.lineTo(w - 120 * k, h); ctx.stroke();
+      ctx.strokeStyle = 'rgba(30,50,110,0.55)'; ctx.lineWidth = 3 * k; ctx.lineCap = 'round';
+      for (let line = 0; line < 9; line++) {
+        const y = 150 * k + (line + 4) * 46 * k - 10 * k;
+        let x = w - 160 * k; const end = 120 * k + r() * 300 * k;
+        ctx.beginPath(); ctx.moveTo(x, y);
+        while (x > end) { const step = (8 + r() * 16) * k; x -= step; ctx.lineTo(x, y - (r() * 14) * k * (r() < 0.3 ? 1.6 : 1)); }
+        ctx.stroke();
+      }
+      ctx.fillStyle = '#2a2622';
+      for (let y = 60 * k; y < h; y += 90 * k) { ctx.beginPath(); ctx.arc(w - 50 * k, y, 14 * k, 0, S_TAU); ctx.fill(); }
+    },
+  },
+  {
+    id: 'chalkboard', label: 'سبّورة ومعادلات', cat: 'academic',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#1f3a2c'], [1, '#132a1f']]);
+      for (let i = 0; i < 30; i++) glow(ctx, r() * w, r() * h, w * (0.1 + r() * 0.2), 'rgba(220,230,220,0.05)');
+      const k = w / 1000;
+      const eqs = ['E = mc²', '∫ f(x) dx', 'a² + b² = c²', 'Σ n = n(n+1)/2', 'F = ma', 'π ≈ 3.1416', 'Δx · Δp ≥ ħ/2', 'lim x→∞', 'sin²θ + cos²θ = 1', 'PV = nRT'];
+      for (let i = 0; i < 16; i++) {
+        ctx.save(); ctx.translate(r() * w * 0.8 + w * 0.05, r() * h * 0.9 + h * 0.05); ctx.rotate((r() - 0.5) * 0.15);
+        ctx.font = `${(30 + r() * 30) * k}px Georgia, serif`; ctx.fillStyle = `rgba(240,240,230,${0.35 + r() * 0.45})`;
+        ctx.fillText(eqs[Math.floor(r() * eqs.length)], 0, 0); ctx.restore();
+      }
+      ctx.strokeStyle = 'rgba(240,240,230,0.4)'; ctx.lineWidth = 3 * k;
+      ctx.beginPath(); ctx.arc(w * 0.7, h * 0.7, w * 0.12, 0, S_TAU); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(w * 0.58, h * 0.7); ctx.lineTo(w * 0.82, h * 0.7); ctx.moveTo(w * 0.7, h * 0.7); ctx.lineTo(w * 0.78, h * 0.62); ctx.stroke();
+      ctx.fillStyle = '#5a3a20'; ctx.fillRect(0, h - 40 * k, w, 40 * k); ctx.fillRect(0, 0, w, 24 * k);
+    },
+  },
+  {
+    id: 'openBook', label: 'كتاب مفتوح', cat: 'academic',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#2a1c12'], [1, '#0e0905']]);
+      glow(ctx, w * 0.5, h * 0.55, w * 0.7, 'rgba(255,210,150,0.25)');
+      const k = w / 1000, cx = w / 2, top = h * 0.42, bot = h * 0.88, pw = w * 0.44;
+      ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 50 * k; ctx.shadowOffsetY = 20 * k;
+      ctx.fillStyle = '#4a2a16'; ctx.fillRect(cx - pw - 14 * k, top + 10 * k, pw * 2 + 28 * k, bot - top);
+      ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      for (let side = -1; side <= 1; side += 2) {
+        ctx.fillStyle = '#f2e8d2';
+        ctx.beginPath(); ctx.moveTo(cx, top + 20 * k); ctx.quadraticCurveTo(cx + side * pw * 0.5, top - 30 * k, cx + side * pw, top); ctx.lineTo(cx + side * pw, bot - 10 * k); ctx.quadraticCurveTo(cx + side * pw * 0.5, bot - 30 * k, cx, bot); ctx.closePath(); ctx.fill();
+        const g = ctx.createLinearGradient(cx, 0, cx + side * pw * 0.25, 0); g.addColorStop(0, 'rgba(0,0,0,0.35)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = g; ctx.fill();
+        for (let y = top + 50 * k; y < bot - 50 * k; y += 18 * k) { const inset = 40 * k; ctx.fillStyle = 'rgba(60,45,30,0.4)'; const len = pw - inset * 2 - (r() < 0.1 ? r() * pw * 0.4 : 0); ctx.fillRect(side < 0 ? cx - inset - len : cx + inset, y + (Math.abs(y - (top + bot) / 2) / h) * 0, len, 5 * k); }
+      }
+      ctx.fillStyle = 'rgba(255,240,200,0.5)';
+      for (let i = 0; i < 60; i++) { ctx.globalAlpha = r() * 0.8; ctx.beginPath(); ctx.arc(cx + (r() - 0.5) * w * 0.6, top - r() * h * 0.35, (1 + r() * 3) * k, 0, S_TAU); ctx.fill(); }
+      ctx.globalAlpha = 1;
+    },
+  },
+  {
+    id: 'quill', label: 'ريشة ومحبرة', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#d9c49a'; ctx.fillRect(0, 0, w, h);
+      for (let i = 0; i < 25; i++) glow(ctx, r() * w, r() * h, w * (0.08 + r() * 0.2), `rgba(120,80,30,${0.06 + r() * 0.08})`);
+      const k = w / 1000;
+      ctx.strokeStyle = 'rgba(40,25,10,0.55)'; ctx.lineWidth = 3 * k; ctx.lineCap = 'round';
+      for (let line = 0; line < 10; line++) { const y = h * 0.12 + line * 46 * k; let x = w * 0.88; ctx.beginPath(); ctx.moveTo(x, y); while (x > w * (0.2 + r() * 0.1)) { x -= (10 + r() * 20) * k; ctx.quadraticCurveTo(x + 6 * k, y - r() * 20 * k, x, y - r() * 6 * k); } ctx.stroke(); }
+      const ix = w * 0.3, iy = h * 0.8;
+      ctx.fillStyle = '#121010'; ctx.beginPath(); ctx.ellipse(ix, iy, 90 * k, 26 * k, 0, 0, S_TAU); ctx.fill();
+      ctx.fillRect(ix - 90 * k, iy - 110 * k, 180 * k, 110 * k);
+      ctx.beginPath(); ctx.ellipse(ix, iy - 110 * k, 90 * k, 26 * k, 0, 0, S_TAU); ctx.fillStyle = '#2a2622'; ctx.fill();
+      ctx.fillStyle = '#121010'; ctx.fillRect(ix - 40 * k, iy - 150 * k, 80 * k, 40 * k);
+      ctx.save(); ctx.translate(ix + 10 * k, iy - 140 * k); ctx.rotate(0.55);
+      const fl = h * 0.5;
+      ctx.fillStyle = '#f4efe4'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(70 * k, -fl * 0.4, 30 * k, -fl); ctx.quadraticCurveTo(-30 * k, -fl * 0.5, 0, 0); ctx.fill();
+      ctx.strokeStyle = 'rgba(120,100,70,0.6)'; ctx.lineWidth = 1.5 * k;
+      for (let i = 0; i < 40; i++) { const t = i / 40; ctx.beginPath(); ctx.moveTo(8 * k * t, -fl * t); ctx.lineTo(40 * k * Math.sin(t * 3), -fl * t - 30 * k); ctx.stroke(); }
+      ctx.strokeStyle = '#3a2a1a'; ctx.lineWidth = 3 * k; ctx.beginPath(); ctx.moveTo(0, 30 * k); ctx.quadraticCurveTo(20 * k, -fl * 0.5, 30 * k, -fl); ctx.stroke();
+      ctx.restore();
+    },
+  },
+  {
+    id: 'graphPaper', label: 'ورق بياني ورسوم', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#f7fafc'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000;
+      for (let x = 0; x < w; x += 20 * k) { ctx.strokeStyle = (Math.round(x / (20 * k)) % 5 === 0) ? 'rgba(60,140,180,0.35)' : 'rgba(60,140,180,0.15)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
+      for (let y = 0; y < h; y += 20 * k) { ctx.strokeStyle = (Math.round(y / (20 * k)) % 5 === 0) ? 'rgba(60,140,180,0.35)' : 'rgba(60,140,180,0.15)'; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      const ox = 100 * k, oy = h * 0.88;
+      ctx.strokeStyle = '#1a2a3a'; ctx.lineWidth = 3 * k;
+      ctx.beginPath(); ctx.moveTo(ox, h * 0.45); ctx.lineTo(ox, oy); ctx.lineTo(w - 60 * k, oy); ctx.stroke();
+      const series = [['#d9534f', 0], ['#2a7ab8', 1], ['#3a9a5a', 2]];
+      series.forEach(([c, s]) => {
+        ctx.strokeStyle = c; ctx.lineWidth = 4 * k; ctx.beginPath();
+        let y = oy - (60 + s * 40) * k;
+        for (let i = 0; i <= 14; i++) { const x = ox + i * ((w - 180 * k) / 14); y -= (r() - 0.35 + s * 0.05) * 50 * k; y = Math.max(h * 0.48, Math.min(oy - 10 * k, y)); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); ctx.fillStyle = c; ctx.fillRect(x - 4 * k, y - 4 * k, 8 * k, 8 * k); }
+        ctx.stroke();
+      });
+      for (let i = 0; i < 6; i++) { const bh = (60 + r() * 220) * k; ctx.fillStyle = ['rgba(42,122,184,0.6)', 'rgba(217,83,79,0.6)'][i % 2]; ctx.fillRect(ox + 40 * k + i * 120 * k, h * 0.35 - bh, 60 * k, bh); }
+      ctx.strokeStyle = '#1a2a3a'; ctx.beginPath(); ctx.moveTo(ox, h * 0.08); ctx.lineTo(ox, h * 0.35); ctx.lineTo(w - 60 * k, h * 0.35); ctx.stroke();
+    },
+  },
+  {
+    id: 'deskTop', label: 'مكتب باحث', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#5a3820'; ctx.fillRect(0, 0, w, h);
+      for (let i = 0; i < 80; i++) { ctx.strokeStyle = `rgba(${r() < 0.5 ? '40,20,8' : '150,100,60'},${0.1 + r() * 0.15})`; ctx.lineWidth = 1 + r() * 3; const y = r() * h; ctx.beginPath(); ctx.moveTo(0, y); for (let x = 0; x <= w; x += 50) ctx.lineTo(x, y + Math.sin(x / 200 + i) * 4); ctx.stroke(); }
+      const k = w / 1000;
+      const paper = (x, y, pw, ph, rot, col) => {
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24 * k; ctx.shadowOffsetY = 8 * k;
+        ctx.fillStyle = col; ctx.fillRect(-pw / 2, -ph / 2, pw, ph); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+        for (let yy = -ph / 2 + 40 * k; yy < ph / 2 - 30 * k; yy += 16 * k) { ctx.fillStyle = 'rgba(40,40,40,0.35)'; ctx.fillRect(-pw / 2 + 30 * k, yy, pw - 60 * k - (r() < 0.15 ? r() * pw * 0.4 : 0), 5 * k); }
+        ctx.restore();
+      };
+      paper(w * 0.35, h * 0.3, w * 0.5, h * 0.42, -0.12, '#f4f1ea');
+      paper(w * 0.62, h * 0.5, w * 0.5, h * 0.42, 0.08, '#fbfaf6');
+      paper(w * 0.4, h * 0.78, w * 0.45, h * 0.35, -0.04, '#efe8d6');
+      ctx.save(); ctx.translate(w * 0.8, h * 0.82); ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 20 * k;
+      ctx.fillStyle = '#e8e2d6'; ctx.beginPath(); ctx.arc(0, 0, 80 * k, 0, S_TAU); ctx.fill(); ctx.shadowBlur = 0;
+      ctx.fillStyle = '#3a1e0e'; ctx.beginPath(); ctx.arc(0, 0, 64 * k, 0, S_TAU); ctx.fill(); ctx.restore();
+      ctx.save(); ctx.translate(w * 0.75, h * 0.25); ctx.rotate(-0.7); ctx.fillStyle = '#1a1a1c'; ctx.fillRect(-10 * k, -170 * k, 20 * k, 340 * k); ctx.fillStyle = '#c9a04a'; ctx.fillRect(-10 * k, -100 * k, 20 * k, 10 * k); ctx.restore();
+      ctx.save(); ctx.translate(w * 0.15, h * 0.62); ctx.rotate(0.3); ctx.strokeStyle = '#c9a04a'; ctx.lineWidth = 6 * k; ctx.beginPath(); ctx.arc(-40 * k, 0, 36 * k, 0, S_TAU); ctx.arc(40 * k, 0, 36 * k, 0, S_TAU); ctx.stroke(); ctx.restore();
+    },
+  },
+  {
+    id: 'metalType', label: 'حروف طباعة', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#121212'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000, s = 78 * k;
+      const letters = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      for (let y = 0; y < h + s; y += s) for (let x = 0; x < w + s; x += s) {
+        const sh = 0.3 + r() * 0.4;
+        const g = ctx.createLinearGradient(x, y, x + s, y + s); g.addColorStop(0, `rgba(${150 * sh + 60},${150 * sh + 60},${150 * sh + 60},1)`); g.addColorStop(1, `rgba(${70 * sh},${70 * sh},${70 * sh},1)`);
+        ctx.fillStyle = g; ctx.fillRect(x + 3 * k, y + 3 * k, s - 6 * k, s - 6 * k);
+        ctx.font = `bold ${s * 0.55}px "Amiri", serif`;
+        ctx.fillStyle = r() < 0.08 ? '#c9302c' : 'rgba(20,20,20,0.85)';
+        ctx.save(); ctx.translate(x + s / 2, y + s / 2); ctx.scale(-1, 1); ctx.fillText(letters[Math.floor(r() * letters.length)], 0, 0); ctx.restore();
+      }
+      const v = ctx.createRadialGradient(w / 2, h / 2, w * 0.2, w / 2, h / 2, h * 0.7); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.75)');
+      ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'magazineCollage', label: 'قصاصات مجلات', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#ece4d4'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000, cols = ['#c0392b', '#1f3a5f', '#e8b84a', '#2f6a4a', '#111111', '#f4f0e8', '#8a3a6a'];
+      for (let i = 0; i < 26; i++) {
+        const pw = (140 + r() * 260) * k, ph = (100 + r() * 300) * k;
+        ctx.save(); ctx.translate(r() * w, r() * h); ctx.rotate((r() - 0.5) * 0.6);
+        ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 12 * k; ctx.shadowOffsetY = 4 * k;
+        const c = cols[Math.floor(r() * cols.length)]; ctx.fillStyle = c; ctx.fillRect(-pw / 2, -ph / 2, pw, ph); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+        const light = c === '#f4f0e8' || c === '#e8b84a';
+        ctx.fillStyle = light ? 'rgba(20,20,20,0.55)' : 'rgba(255,255,255,0.55)';
+        if (r() < 0.5) ctx.fillRect(-pw / 2 + 14 * k, -ph / 2 + 14 * k, pw * 0.7, 18 * k);
+        for (let yy = -ph / 2 + 44 * k; yy < ph / 2 - 10 * k; yy += 12 * k) ctx.fillRect(-pw / 2 + 14 * k, yy, pw - 28 * k, 4 * k);
+        ctx.restore();
+      }
+      ctx.fillStyle = 'rgba(236,228,212,0.35)'; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'manuscript', label: 'مخطوطة عربية', cat: 'academic',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#d8bf8a'; ctx.fillRect(0, 0, w, h);
+      for (let i = 0; i < 30; i++) glow(ctx, r() * w, r() * h, w * (0.06 + r() * 0.2), `rgba(110,70,25,${0.05 + r() * 0.1})`);
+      const k = w / 1000, m = 90 * k;
+      ctx.strokeStyle = '#7a1c1c'; ctx.lineWidth = 5 * k; ctx.strokeRect(m, m, w - m * 2, h - m * 2);
+      ctx.strokeStyle = '#c9a04a'; ctx.lineWidth = 2 * k; ctx.strokeRect(m + 14 * k, m + 14 * k, w - m * 2 - 28 * k, h - m * 2 - 28 * k);
+      ctx.strokeStyle = 'rgba(30,18,8,0.75)'; ctx.lineCap = 'round';
+      for (let line = 0; line < 22; line++) {
+        const y = m + 70 * k + line * 52 * k; if (y > h - m - 40 * k) break;
+        let x = w - m - 40 * k;
+        ctx.lineWidth = (2.5 + r()) * k;
+        ctx.beginPath(); ctx.moveTo(x, y);
+        while (x > m + 40 * k) {
+          const word = (40 + r() * 90) * k;
+          const xe = Math.max(m + 40 * k, x - word);
+          for (let xx = x; xx > xe; xx -= 10 * k) ctx.lineTo(xx, y - Math.abs(Math.sin(xx * 0.08)) * (r() < 0.2 ? 26 : 9) * k);
+          ctx.stroke(); x = xe - 18 * k; ctx.beginPath(); ctx.moveTo(x, y);
+          if (r() < 0.08) { ctx.fillStyle = '#7a1c1c'; ctx.beginPath(); ctx.arc(x + 9 * k, y - 8 * k, 6 * k, 0, S_TAU); ctx.fill(); ctx.beginPath(); ctx.moveTo(x, y); }
+        }
+      }
+      const v = ctx.createRadialGradient(w / 2, h / 2, w * 0.3, w / 2, h / 2, h * 0.75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(70,40,10,0.6)');
+      ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'graduation', label: 'قبعة التخرج', cat: 'academic',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#0d1a33'], [1, '#05080f']]);
+      glow(ctx, w * 0.5, h * 0.45, w * 0.55, 'rgba(212,175,106,0.25)');
+      const k = w / 1000, cx = w / 2, cy = h * 0.45;
+      ctx.fillStyle = '#0a0a0c';
+      ctx.beginPath(); ctx.moveTo(cx - 140 * k, cy + 40 * k); ctx.lineTo(cx - 140 * k, cy + 130 * k); ctx.quadraticCurveTo(cx, cy + 190 * k, cx + 140 * k, cy + 130 * k); ctx.lineTo(cx + 140 * k, cy + 40 * k); ctx.fill();
+      ctx.fillStyle = '#16161a';
+      ctx.beginPath(); ctx.moveTo(cx, cy - 110 * k); ctx.lineTo(cx + 300 * k, cy); ctx.lineTo(cx, cy + 110 * k); ctx.lineTo(cx - 300 * k, cy); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = 'rgba(212,175,106,0.5)'; ctx.lineWidth = 2 * k; ctx.stroke();
+      ctx.strokeStyle = '#d4af6a'; ctx.lineWidth = 6 * k;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.quadraticCurveTo(cx + 180 * k, cy + 20 * k, cx + 220 * k, cy + 160 * k); ctx.stroke();
+      ctx.fillStyle = '#d4af6a'; ctx.beginPath(); ctx.arc(cx, cy, 14 * k, 0, S_TAU); ctx.fill();
+      for (let i = 0; i < 12; i++) ctx.fillRect(cx + 210 * k + i * 2 * k, cy + 160 * k, 2 * k, (50 + r() * 20) * k);
+      for (let i = 0; i < 90; i++) { ctx.fillStyle = ['#d4af6a', '#f0e0b0', '#8ab4ff'][Math.floor(r() * 3)]; ctx.globalAlpha = 0.6; ctx.save(); ctx.translate(r() * w, r() * h); ctx.rotate(r() * 3); ctx.fillRect(0, 0, 10 * k, 4 * k); ctx.restore(); }
+      ctx.globalAlpha = 1;
+    },
+  },
+  {
+    id: 'researchLab', label: 'مختبر أبحاث', cat: 'academic',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#0a1a24'], [1, '#04090d']]);
+      const k = w / 1000;
+      glow(ctx, w * 0.5, h * 0.4, w * 0.6, 'rgba(80,200,255,0.15)');
+      const flask = (x, y, s, c) => {
+        ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+        ctx.strokeStyle = 'rgba(200,240,255,0.85)'; ctx.lineWidth = 4;
+        ctx.beginPath(); ctx.moveTo(-18, -160); ctx.lineTo(-18, -60); ctx.lineTo(-90, 60); ctx.quadraticCurveTo(-96, 80, -70, 80); ctx.lineTo(70, 80); ctx.quadraticCurveTo(96, 80, 90, 60); ctx.lineTo(18, -60); ctx.lineTo(18, -160); ctx.stroke();
+        ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(-62, 14); ctx.lineTo(62, 14); ctx.lineTo(90, 60); ctx.quadraticCurveTo(96, 80, 70, 80); ctx.lineTo(-70, 80); ctx.quadraticCurveTo(-96, 80, -90, 60); ctx.closePath(); ctx.fill();
+        ctx.restore();
+        glow(ctx, x, y + 50 * s, 120 * s, c.replace('0.75', '0.35'));
+      };
+      flask(w * 0.3, h * 0.7, 1.3 * k, 'rgba(60,220,170,0.75)');
+      flask(w * 0.65, h * 0.72, 1.6 * k, 'rgba(80,160,255,0.75)');
+      flask(w * 0.85, h * 0.76, 0.9 * k, 'rgba(255,90,140,0.75)');
+      ctx.fillStyle = '#0e1a20'; ctx.fillRect(0, h * 0.82, w, h);
+      ctx.strokeStyle = 'rgba(120,200,255,0.25)'; ctx.lineWidth = 2 * k;
+      for (let i = 0; i < 6; i++) { const cx = r() * w, cy = r() * h * 0.45, R = (20 + r() * 40) * k; for (let j = 0; j < 6; j++) { const a = (j * Math.PI) / 3; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R); ctx.lineTo(cx + Math.cos(a + Math.PI / 3) * R, cy + Math.sin(a + Math.PI / 3) * R); ctx.stroke(); } }
+    },
+  },
 ];
 
 const sceneCache = new Map();
@@ -8999,7 +10113,10 @@ const GEN_WORDS = [
   ['امن امني امنيه استخبارات جاسوس تجسس مخابرات سري سريه مراقبه رصد', 'security mystery'],
   ['عسكري عسكريه جيش حرب حروب معركه معارك قتال جنود جندي سلاح عمليات', 'war military'],
   ['سيبراني اختراق هاكر برمجه تقنيه تكنولوجيا رقمي حاسوب انترنت بيانات', 'tech scifi'],
-  ['بحث ابحاث علم علوم علمي دراسه اكاديمي جامعه اطروحه', 'research'],
+  ['بحث ابحاث علم علوم علمي دراسه دراسات اكاديمي جامعه اطروحه ماجستير دكتوراه تخرج', 'research academic'],
+  ['صحيفه صحف جريده جرائد صحافه صحفي اعلام خبر اخبار مجله مجلات', 'press essay'],
+  ['كتابه كاتب مذكرات يوميات تحرير', 'essay'],
+  ['مخطوط مخطوطات تراث', 'classic history'],
   ['طب طبي جينات وراثه احياء خليه كيمياء فيزياء', 'science research'],
   ['هندسه عماره معمار مخطط', 'engineering research'],
   ['فضاء كوكب كواكب نجوم مجره كون فلك مدار', 'space scifi night'],
@@ -9072,7 +10189,16 @@ const SCENE_TAGS = {
   satellite: 'security military', underwater: 'sea calm mystery adventure', volcano: 'fire horror', lighthouse: 'sea storm night novel',
   loneTree: 'sad poetry night calm', cave: 'mystery adventure', earthSpace: 'space scifi research', moonLake: 'night calm poetry romance',
   skylineDawn: 'city modern selfdev', wheatField: 'dawn calm selfdev', blackHole: 'space scifi', autumnForest: 'autumn sad poetry forest',
-  desertRoad: 'desert selfdev adventure', pChevron: 'pattern modern', pParquet: 'pattern classic', pTerrazzo: 'pattern modern light',
+  desertRoad: 'desert selfdev adventure', newspaper: 'press essay research light', journalPage: 'research academic light essay', typewriter: 'essay novel classic press',
+  linedNotebook: 'essay kids light academic', chalkboard: 'research academic science kids', openBook: 'essay classic novel religious academic', quill: 'poetry classic essay history',
+  graphPaper: 'research academic science light', deskTop: 'research academic essay', metalType: 'press essay classic', magazineCollage: 'press modern essay',
+  manuscript: 'religious history classic', graduation: 'academic research selfdev', researchLab: 'research science tech', damascusAlley: 'history night classic city religious', pyramids: 'history desert night ruins',
+  waterfall: 'forest calm adventure', beachSunset: 'sea dawn calm romance', mountainLake: 'mountain calm light selfdev', neonCity: 'city night scifi tech crime',
+  canyon: 'desert adventure mountain', starTrails: 'night space calm', castle: 'history mountain novel', sandstorm: 'desert storm adventure war',
+  warplanes: 'war military', tanks: 'war military desert', barbedWire: 'war security military', terminal: 'tech security scifi', searchlights: 'war security night',
+  scope: 'security military', marbleWhite: 'luxury light minimal essay', concreteWall: 'modern minimal security', goldBrush: 'luxury modern',
+  paperLayers: 'sea calm modern', fluid: 'modern romance', pMashrabiya: 'pattern religious history', pGirih: 'pattern religious luxury',
+  pWaves: 'pattern modern', pArches: 'pattern modern religious light', pChevron: 'pattern modern', pParquet: 'pattern classic', pTerrazzo: 'pattern modern light',
   pHalftone: 'pattern modern', pStripes: 'pattern modern classic', pPolka: 'pattern kids fun', pZellige: 'pattern andalus religious light',
   pKufi: 'pattern religious', pScales: 'pattern calm', pLowPoly: 'pattern modern scifi', pPlaid: 'pattern classic', pMemphis: 'pattern kids fun light',
 };
@@ -10547,11 +11673,12 @@ function ScenePreview({ id }) {
 }
 
 /** خلفيات جاهزة مرسومة داخل التطبيق — تعمل دون إنترنت */
-const TEXTURE_SCENES = new Set(['marble', 'goldMarble', 'wood', 'leather', 'tiles', 'hexagons', 'watercolor', 'mesh', 'abstractWaves', 'velvet', 'goldFoil', 'artDeco', 'smoke', 'papyrus', 'arabesque', 'grainGradient', 'oldPaper', 'bokeh', 'inkSplash']);
+const TEXTURE_SCENES = new Set(['marble', 'goldMarble', 'wood', 'leather', 'tiles', 'hexagons', 'watercolor', 'mesh', 'abstractWaves', 'velvet', 'goldFoil', 'artDeco', 'smoke', 'papyrus', 'arabesque', 'grainGradient', 'oldPaper', 'bokeh', 'inkSplash', 'marbleWhite', 'concreteWall', 'goldBrush', 'paperLayers', 'fluid']);
 const SCENE_TABS = [
   { id: 'scenes', label: 'مشاهد' },
   { id: 'security', label: 'أمني وعسكري' },
   { id: 'textures', label: 'أنسجة وفن' },
+  { id: 'academic', label: 'أكاديمي وصحافة' },
   { id: 'pattern', label: 'أنماط هندسية' },
   { id: 'all', label: 'الكل' },
 ];
@@ -10562,7 +11689,8 @@ function SceneGallery({ onPick, activeScene }) {
   const list = SCENES.filter((sc) => {
     if (tab === 'all') return true;
     if (tab === 'pattern') return sc.cat === 'pattern';
-    if (tab === 'security') return !!sc.cat && sc.cat !== 'pattern';
+    if (tab === 'academic') return sc.cat === 'academic';
+    if (tab === 'security') return !!sc.cat && sc.cat !== 'pattern' && sc.cat !== 'academic';
     if (sc.cat) return false;
     return (tab === 'textures') === TEXTURE_SCENES.has(sc.id);
   });
