@@ -64,6 +64,31 @@ const PALETTES = [
   { id: 'sky-light', name: 'سماء صافية', type: 'horizon', colors: ['#2f6fb5', '#cfe6f7', '#7fb2dc'] },
   { id: 'mint-light', name: 'نعناعي', type: 'radial', colors: ['#bfe3d0', '#eefaf3', '#8cc7aa'] },
   { id: 'peach', name: 'خوخي', type: 'linear', colors: ['#f2b08c', '#ffe0cc', '#e08060'] },
+  // ── الإصدار 2.6 ──
+  { id: 'royal-purple', name: 'أرجواني ملكي', type: 'radial', colors: ['#1e0b33', '#5a2a8a', '#09030f'] },
+  { id: 'wine', name: 'نبيذي', type: 'spot', colors: ['#2a0710', '#8a1a35', '#0c0205'] },
+  { id: 'deep-sea', name: 'أعماق البحر', type: 'horizon', colors: ['#03141f', '#1f7a8c', '#010a10'] },
+  { id: 'copper', name: 'نحاسي', type: 'corner', colors: ['#2a140a', '#b86a3a', '#0e0603'] },
+  { id: 'jade', name: 'يشم', type: 'radial', colors: ['#06241c', '#2f9a78', '#020d09'] },
+  { id: 'steel-blue', name: 'فولاذي', type: 'linear', colors: ['#141c26', '#5a7088', '#070a0e'] },
+  { id: 'amber-night', name: 'كهرماني', type: 'spot', colors: ['#1f1205', '#c8862a', '#0a0602'] },
+  { id: 'crimson-gold', name: 'قرمزي وذهبي', type: 'corner', colors: ['#3a0610', '#d9a048', '#120205'] },
+  { id: 'twilight', name: 'شفق بنفسجي', type: 'horizon', colors: ['#120d2e', '#c76aa0', '#2a1640'] },
+  { id: 'cosmic', name: 'كوني', type: 'radial', colors: ['#0a0620', '#3a2a9a', '#02010a'] },
+  { id: 'terracotta', name: 'تيراكوتا', type: 'linear', colors: ['#4a1e12', '#c0623a', '#1e0a05'] },
+  { id: 'pine', name: 'صنوبري', type: 'horizon', colors: ['#06140e', '#3a6a4a', '#0d2016'] },
+  { id: 'charcoal-red', name: 'فحم وأحمر', type: 'spot', colors: ['#141212', '#a8282a', '#050404'] },
+  { id: 'teal-orange', name: 'سينمائي (أزرق وبرتقالي)', type: 'corner', colors: ['#0a2a33', '#e07a3a', '#03121a'] },
+  { id: 'neon-violet', name: 'نيون بنفسجي', type: 'radial', colors: ['#14052a', '#b030ff', '#05010d'] },
+  { id: 'cyber-green', name: 'أخضر رقمي', type: 'spot', colors: ['#021008', '#1ec46a', '#010603'] },
+  { id: 'military-olive', name: 'زيتي عسكري', type: 'linear', colors: ['#1f2414', '#5a6438', '#0b0d07'] },
+  { id: 'khaki', name: 'كاكي', type: 'radial', colors: ['#5a4a2e', '#a8916a', '#2a2014'] },
+  { id: 'lavender-light', name: 'خزامى فاتح', type: 'radial', colors: ['#d8cdea', '#f5f0fb', '#b4a2d2'] },
+  { id: 'rose-light', name: 'وردي فاتح', type: 'linear', colors: ['#f0c4cc', '#fde8ec', '#d88a98'] },
+  { id: 'paper-cream', name: 'ورقي كريمي', type: 'corner', colors: ['#efe4cc', '#fffaf0', '#d6c29a'] },
+  { id: 'sage-light', name: 'مريمية', type: 'horizon', colors: ['#a8b89a', '#e8efe0', '#c4d1b6'] },
+  { id: 'sunny', name: 'مشمس', type: 'radial', colors: ['#f2c94c', '#fff4c4', '#e09a2a'] },
+  { id: 'ice-light', name: 'جليدي فاتح', type: 'linear', colors: ['#cfe3f2', '#f4fbff', '#9cc2de'] },
 ];
 
 const getPalette = (id, custom) =>
@@ -150,6 +175,19 @@ const ARABIC_FONTS = [
   { family: 'Marhey', label: 'مرحي', weights: [400, 700], category: 'hand', pkg: 'marhey' },
   { family: 'Lemonada', label: 'ليمونادة', weights: [400, 700], category: 'hand', pkg: 'lemonada' },
   { family: 'Vibes', label: 'فايبز', weights: [400], category: 'hand', pkg: 'vibes' },
+  // ── الإصدار 2.6 ──
+  { family: 'Ruwudu', label: 'رُوُدو — ديواني', weights: [400, 700], category: 'calligraphy', pkg: 'ruwudu' },
+  { family: 'Noto Sans Arabic', label: 'نوتو سانس', weights: [400, 700, 900], category: 'modern', pkg: 'noto-sans-arabic' },
+  { family: 'Alexandria', label: 'الإسكندرية', weights: [400, 700, 900], category: 'modern', pkg: 'alexandria' },
+  { family: 'Zain', label: 'زين', weights: [400, 700, 900], category: 'modern', pkg: 'zain' },
+  { family: 'Beiruti', label: 'بيروتي', weights: [400, 700, 900], category: 'modern', pkg: 'beiruti' },
+  { family: 'Rubik', label: 'روبيك', weights: [400, 700, 900], category: 'modern', pkg: 'rubik' },
+  { family: 'Vazirmatn', label: 'وزيرمتن', weights: [400, 700, 900], category: 'modern', pkg: 'vazirmatn' },
+  { family: 'Cairo Play', label: 'القاهرة — ملوّن', weights: [400, 700, 900], category: 'display', pkg: 'cairo-play' },
+  { family: 'Handjet', label: 'هاندجت — نقطي', weights: [400, 700], category: 'display', pkg: 'handjet' },
+  { family: 'Blaka Hollow', label: 'بلاكا — مفرّغ', weights: [400], category: 'display', pkg: 'blaka-hollow' },
+  { family: 'Blaka Ink', label: 'بلاكا — حبر', weights: [400], category: 'display', pkg: 'blaka-ink' },
+  { family: 'Playpen Sans Arabic', label: 'قلم مرح', weights: [400, 700], category: 'hand', pkg: 'playpen-sans-arabic' },
 ];
 
 const WEIGHT_LABELS = {
@@ -3172,7 +3210,7 @@ const TEMPLATES = [
     id: 'scene-ink', category: 'essay', name: 'بقعة حبر', sample: 'الكتابة',
     frame: { style: 'film', color: '#efe6d4', color2: '#0d0b0a', width: 6, margin: 0 },
     paletteId: 'ivory', background: { scene: 'inkSplash', dim: 0 },
-    title: { font: 'Lalezar', weight: 400, size: 170, color: '#f5efe2', effect: 'none', y: 820, shadow: false },
+    title: { font: 'Lalezar', weight: 400, size: 160, color: '#0d0b0a', effect: 'none', y: 110, shadow: false },
     subtitle: { font: 'Tajawal', weight: 700, size: 44, color: '#0d0b0a', y: 1360, shadow: false },
     layers: { grain: 0.25 },
     textAboveLayers: true,
@@ -3347,12 +3385,119 @@ const TEMPLATES = [
     layers: { grain: 0.15 },
     textAboveLayers: true,
   },
+  // ── الإصدار 2.6 ──
+  {
+    id: 'v26-deep', category: 'novel', name: 'الأعماق', sample: 'في قاع المحيط',
+    paletteId: 'deep-sea', background: { scene: 'underwater', dim: 0 },
+    title: { font: 'Alexandria', weight: 900, size: 140, color: '#e6fbff', effect: 'ice', y: 150, shadow: true },
+    subtitle: { font: 'Alexandria', weight: 400, size: 40, color: '#bfefff', y: 1340 },
+    layers: { grain: 0.15 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v26-volcano', category: 'horror', name: 'الثوران', sample: 'يوم الرماد',
+    paletteId: 'charcoal-red', background: { scene: 'volcano', dim: 0 },
+    title: { font: 'Blaka Ink', weight: 400, size: 170, color: '#ffe0c0', effect: 'fire', y: 120, shadow: true },
+    subtitle: { font: 'Zain', weight: 700, size: 44, color: '#ffc8a0', y: 1350 },
+    layers: { embers: 0.5, grain: 0.3 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v26-lighthouse', category: 'novel', name: 'المنارة', sample: 'ضوء أخير',
+    paletteId: 'steel-blue', background: { scene: 'lighthouse', dim: 0 },
+    title: { font: 'Beiruti', weight: 900, size: 150, color: '#fff3d0', effect: 'glow', glowColor: '#ffd890', y: 980, shadow: false },
+    subtitle: { font: 'Beiruti', weight: 400, size: 40, color: '#d8e4f0', y: 1350 },
+    layers: { rain: 0.3, grain: 0.2 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'v26-tree', category: 'poetry', name: 'الشجرة الوحيدة', sample: 'وحيدٌ كالشجر',
+    paletteId: 'twilight', background: { scene: 'loneTree', dim: 0 },
+    title: { font: 'Ruwudu', weight: 700, size: 130, color: '#fff2e0', effect: 'cinematic', y: 200, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 44, color: '#ffe0c8', y: 1360 },
+    layers: { stars: 0.3, grain: 0.15 },
+  },
+  {
+    id: 'v26-space', category: 'research', name: 'الكوكب الأزرق', sample: 'رحلة إلى المدار',
+    paletteId: 'cosmic', background: { scene: 'earthSpace', dim: 0 },
+    title: { font: 'Vazirmatn', weight: 900, size: 140, color: '#ffffff', effect: 'chrome', y: 170, shadow: true },
+    subtitle: { font: 'Vazirmatn', weight: 400, size: 40, color: '#cfe6ff', y: 560 },
+  },
+  {
+    id: 'v26-blackhole', category: 'research', name: 'الثقب الأسود', sample: 'ما وراء الأفق',
+    paletteId: 'amber-night', background: { scene: 'blackHole', dim: 0 },
+    title: { font: 'Handjet', weight: 700, size: 150, color: '#ffe2b0', effect: 'goldFoil', y: 1020, shadow: true },
+    subtitle: { font: 'Rubik', weight: 400, size: 40, color: '#ffd8a0', y: 1350 },
+    frame: { style: 'line', color: '#d9a048', width: 3, margin: 40, opacity: 0.8 },
+  },
+  {
+    id: 'v26-skyline', category: 'selfdev', name: 'مدينة الطموح', sample: 'ابنِ مستقبلك',
+    paletteId: 'teal-orange', background: { scene: 'skylineDawn', dim: 0 },
+    title: { font: 'Noto Sans Arabic', weight: 900, size: 145, color: '#ffffff', effect: 'longShadow', y: 150, shadow: false },
+    subtitle: { font: 'Noto Sans Arabic', weight: 400, size: 42, color: '#fff0e0', y: 1360 },
+  },
+  {
+    id: 'v26-zellige', category: 'religious', name: 'الزليج', sample: 'من تراث الأندلس',
+    paletteId: 'paper-cream', background: { scene: 'pZellige', dim: 0.15 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 135, color: '#1a2a3a', effect: 'none', y: 560, shadow: false, bg: 'plaque', bgColor: '#f6eedc', bgStroke: '#1f6a6a', bgOpacity: 0.97, bgPadding: 40 },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#1a2a3a', y: 1320, shadow: false, bg: 'box', bgColor: '#f6eedc', bgOpacity: 0.95, bgPadding: 16, bgRadius: 6 },
+    frame: { style: 'islamic', color: '#1f6a6a', width: 5, margin: 26 },
+  },
+  {
+    id: 'v26-memphis', category: 'kids', name: 'ألوان مرحة', sample: 'لنتعلّم معاً',
+    paletteId: 'sunny', background: { scene: 'pMemphis', dim: 0 },
+    title: { font: 'Playpen Sans Arabic', weight: 700, size: 140, color: '#ffffff', effect: 'retro', color2: '#ff5a5f', y: 520, shadow: false },
+    subtitle: { font: 'Playpen Sans Arabic', weight: 400, size: 42, color: '#111111', y: 1330, shadow: false },
+  },
+  {
+    id: 'v26-kufi', category: 'essay', name: 'الكوفي المربّع', sample: 'أصول الحكمة',
+    paletteId: 'jade', background: { scene: 'pKufi', dim: 0.35 },
+    title: { font: 'Cairo Play', weight: 900, size: 140, color: '#f0dfb5', effect: 'gold', y: 560, shadow: true, bg: 'fade', bgColor: '#0d1414', bgOpacity: 0.9, bgPadding: 30 },
+    subtitle: { font: 'Cairo Play', weight: 400, size: 42, color: '#d4af6a', y: 1330 },
+  },
+  {
+    id: 'v26-autumn', category: 'poetry', name: 'خريف', sample: 'أوراق متساقطة',
+    paletteId: 'copper', background: { scene: 'autumnForest', dim: 0.1 },
+    title: { font: 'Aref Ruqaa Ink', weight: 700, size: 140, color: '#fff0d8', effect: 'embossed', y: 160, shadow: true },
+    subtitle: { font: 'Zain', weight: 400, size: 44, color: '#ffe0b8', y: 1350 },
+    layers: { grain: 0.2 },
+  },
+  {
+    id: 'v26-road', category: 'selfdev', name: 'الطريق', sample: 'الرحلة أهم من الوصول',
+    paletteId: 'sand-light', background: { scene: 'desertRoad', dim: 0 },
+    title: { font: 'Zain', weight: 900, size: 150, color: '#1a1206', effect: 'none', y: 150, shadow: false },
+    subtitle: { font: 'Zain', weight: 700, size: 44, color: '#ffffff', y: 1350, bg: 'bars', bgColor: '#1a1206', bgOpacity: 0.9, bgPadding: 14 },
+  },
 ];
 
 const STYLE_RESET = { effect: 'none', bg: 'none', secondColor: '', rotation: 0, letterSpacing: 0, ring: false, ring2: false };
 
 /** تطبيق القالب على المستند مع الاحتفاظ بنص المستخدم وصوره */
 function applyTemplateToDoc(doc, tpl) {
+  return fitTemplateDoc(doc, buildTemplateDoc(doc, tpl), tpl);
+}
+
+// نصوص ثانوية يضيفها القالب (وسم، ناشر، تاريخ): تُخفى عند الانتقال لقالب لا يستخدمها
+const TEMPLATE_SLOTS = ['tag', 'publisher', 'date'];
+
+function fitTemplateDoc(prev, next, tpl) {
+  const texts = { ...next.texts };
+  for (const k of TEMPLATE_SLOTS) {
+    if (!texts[k]) continue;
+    if (tpl[k]) texts[k] = { ...texts[k], fromTemplate: true };
+    else if (prev.texts[k]?.fromTemplate) texts[k] = { ...texts[k], visible: false, fromTemplate: false };
+  }
+  // العنوان الطويل لا يخرج من أسفل الغلاف: يُرفع حتى يتسع
+  const t = texts.title;
+  if (t && t.visible !== false) {
+    const h = measureLines(t).length * t.size * (t.lineHeight || 1.2);
+    const limit = COVER_H - 170;
+    if (t.y + h > limit) texts.title = { ...t, y: Math.max(50, limit - h) };
+  }
+  return { ...next, texts };
+}
+
+function buildTemplateDoc(doc, tpl) {
   const layers = {};
   for (const o of ALL_OVERLAYS) {
     const v = tpl.layers?.[o.id];
@@ -3402,6 +3547,13 @@ function applyTemplateToDoc(doc, tpl) {
     textAboveLayers: !!tpl.textAboveLayers,
     grade: tpl.grade ? { preset: tpl.grade, amount: tpl.gradeAmount ?? 0.6 } : { preset: 'none', amount: doc.grade?.amount ?? 0.6 },
   };
+}
+
+/** رسالة خطأ مفهومة بالعربية (انقطاع الشبكة يظهر بالإنجليزية من المتصفح) */
+function friendlyError(err) {
+  const m = String((err && err.message) || err || '');
+  if (/Failed to fetch|NetworkError|Load failed|network|ERR_/i.test(m)) return 'لا يوجد اتصال بالإنترنت أو الخدمة غير متاحة الآن. تحقق من الاتصال وأعد المحاولة';
+  return m || 'حدث خطأ غير متوقع';
 }
 
 // ===== lib/aiBackground.js =====
@@ -5924,6 +6076,470 @@ const SCENES = [
       ctx.beginPath(); ctx.moveTo(w / 2, 0); ctx.lineTo(w / 2, h); ctx.moveTo(0, h / 2); ctx.lineTo(w, h / 2); ctx.stroke();
     },
   },
+  // ═════════════ الإصدار 2.6: مشاهد جديدة ═════════════
+  {
+    id: 'underwater', label: 'أعماق البحر',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#0f5a6e'], [0.45, '#06303f'], [1, '#010a10']]);
+      const k = w / 1000;
+      ctx.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < 14; i++) {
+        const x = w * (0.1 + r() * 0.8), sw = (30 + r() * 90) * k;
+        const g = ctx.createLinearGradient(0, 0, 0, h * 0.8);
+        g.addColorStop(0, 'rgba(150,230,255,0.16)'); g.addColorStop(1, 'rgba(150,230,255,0)');
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.moveTo(x - sw * 0.3, 0); ctx.lineTo(x + sw * 0.3, 0); ctx.lineTo(x + sw * 2 + (r() - 0.5) * 200 * k, h * 0.8); ctx.lineTo(x - sw * 2 + (r() - 0.5) * 200 * k, h * 0.8); ctx.fill();
+      }
+      ctx.globalCompositeOperation = 'source-over';
+      for (let i = 0; i < 90; i++) {
+        const R = (2 + r() * r() * 14) * k;
+        ctx.strokeStyle = `rgba(200,245,255,${0.15 + r() * 0.35})`; ctx.lineWidth = 1.5 * k;
+        ctx.beginPath(); ctx.arc(r() * w, r() * h * 0.85, R, 0, S_TAU); ctx.stroke();
+      }
+      ridge(ctx, w, h, h * 0.9, h * 0.04, 1.3, '#020c12', r, true);
+      for (let i = 0; i < 9; i++) {
+        const x = r() * w, y0 = h * 0.92, len = h * (0.1 + r() * 0.2);
+        ctx.strokeStyle = 'rgba(10,40,30,0.95)'; ctx.lineWidth = (6 + r() * 8) * k; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(x, y0);
+        for (let j = 1; j <= 8; j++) ctx.lineTo(x + Math.sin(j * 0.9 + i) * 26 * k, y0 - (len * j) / 8);
+        ctx.stroke();
+      }
+    },
+  },
+  {
+    id: 'volcano', label: 'بركان ثائر',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#120606'], [0.5, '#3a0e08'], [0.75, '#7a2408'], [1, '#1a0603']]);
+      const cx = w * 0.5, top = h * 0.5;
+      for (let i = 0; i < 60; i++) {
+        const x = cx + (r() - 0.5) * w * 0.4 * (1 + i / 30), y = top - h * (0.05 + i * 0.006), R = w * (0.06 + r() * 0.08);
+        const g = ctx.createRadialGradient(x, y, 0, x, y, R);
+        g.addColorStop(0, `rgba(${40 + r() * 30},${25 + r() * 15},${20 + r() * 10},0.55)`); g.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, R, 0, S_TAU); ctx.fill();
+      }
+      glow(ctx, cx, top, w * 0.35, 'rgba(255,110,20,0.55)');
+      ctx.fillStyle = '#0d0403';
+      ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(w * 0.1, h * 0.85); ctx.lineTo(cx - w * 0.08, top); ctx.lineTo(cx + w * 0.08, top); ctx.lineTo(w * 0.92, h * 0.82); ctx.lineTo(w, h); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,120,30,0.9)'; ctx.lineCap = 'round';
+      for (let i = 0; i < 5; i++) {
+        let x = cx + (r() - 0.5) * w * 0.1, y = top;
+        ctx.lineWidth = (4 + r() * 6) * (w / 1000);
+        ctx.beginPath(); ctx.moveTo(x, y);
+        for (let j = 0; j < 14; j++) { x += (r() - 0.5 + (i - 2) * 0.25) * w * 0.03; y += h * 0.028; ctx.lineTo(x, y); }
+        ctx.stroke();
+      }
+      ctx.fillStyle = 'rgba(255,170,60,0.9)';
+      for (let i = 0; i < 120; i++) { const a = r(); ctx.globalAlpha = a; ctx.beginPath(); ctx.arc(cx + (r() - 0.5) * w * 0.6, top - r() * h * 0.45, (1 + r() * 3) * (w / 1000), 0, S_TAU); ctx.fill(); }
+      ctx.globalAlpha = 1;
+    },
+  },
+  {
+    id: 'lighthouse', label: 'منارة في العاصفة',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#05080f'], [0.6, '#132033'], [1, '#03060b']]);
+      const k = w / 1000, lx = w * 0.7, ly = h * 0.38;
+      ctx.globalCompositeOperation = 'lighter';
+      const beam = ctx.createLinearGradient(lx, ly, 0, ly - h * 0.1);
+      beam.addColorStop(0, 'rgba(255,240,190,0.55)'); beam.addColorStop(1, 'rgba(255,240,190,0)');
+      ctx.fillStyle = beam;
+      ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(0, ly - h * 0.2); ctx.lineTo(0, ly + h * 0.02); ctx.fill();
+      glow(ctx, lx, ly, 90 * k, 'rgba(255,235,170,0.9)');
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = '#0a0d12';
+      ctx.beginPath(); ctx.moveTo(lx - 28 * k, ly + 20 * k); ctx.lineTo(lx + 28 * k, ly + 20 * k); ctx.lineTo(lx + 50 * k, h * 0.72); ctx.lineTo(lx - 50 * k, h * 0.72); ctx.fill();
+      ctx.fillRect(lx - 36 * k, ly - 4 * k, 72 * k, 26 * k);
+      ctx.beginPath(); ctx.moveTo(lx - 34 * k, ly - 4 * k); ctx.lineTo(lx, ly - 46 * k); ctx.lineTo(lx + 34 * k, ly - 4 * k); ctx.fill();
+      ctx.fillStyle = 'rgba(160,40,30,0.8)';
+      for (let i = 0; i < 3; i++) ctx.fillRect(lx - (34 + i * 6) * k, ly + (70 + i * 90) * k, (68 + i * 12) * k, 24 * k);
+      ridge(ctx, w, h, h * 0.73, h * 0.03, 2, '#06080b', r);
+      for (let i = 0; i < 6; i++) ridge(ctx, w, h, h * (0.78 + i * 0.04), h * 0.03, 0.6 + i * 0.2, `rgba(${10 + i * 4},${20 + i * 6},${32 + i * 8},0.9)`, r, true);
+      ctx.strokeStyle = 'rgba(190,210,235,0.22)'; ctx.lineWidth = 1.2 * k;
+      for (let i = 0; i < 420; i++) { const x = r() * w, y = r() * h; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 8 * k, y + 26 * k); ctx.stroke(); }
+    },
+  },
+  {
+    id: 'loneTree', label: 'شجرة وحيدة',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#0a0f24'], [0.55, '#2c2a55'], [0.75, '#a0577a'], [0.82, '#f0a36a']]);
+      stars(ctx, w, h, r, 300, h * 0.5);
+      glow(ctx, w * 0.5, h * 0.8, w * 0.5, 'rgba(255,170,110,0.35)');
+      ridge(ctx, w, h, h * 0.82, h * 0.015, 1, '#07060c', r, true);
+      const k = w / 1000;
+      const branch = (x, y, len, ang, wd, depth) => {
+        const x2 = x + Math.cos(ang) * len, y2 = y + Math.sin(ang) * len;
+        ctx.strokeStyle = '#07060c'; ctx.lineWidth = wd; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x2, y2); ctx.stroke();
+        if (depth <= 0) return;
+        const n = depth > 6 ? 2 : 2 + (r() < 0.4 ? 1 : 0);
+        for (let i = 0; i < n; i++) branch(x2, y2, len * (0.66 + r() * 0.12), ang + (r() - 0.5) * 1.1 + (i - (n - 1) / 2) * 0.45, wd * 0.68, depth - 1);
+      };
+      branch(w * 0.5, h * 0.83, 170 * k, -Math.PI / 2, 26 * k, 9);
+    },
+  },
+  {
+    id: 'cave', label: 'ضوء في كهف',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#050403'; ctx.fillRect(0, 0, w, h);
+      const cx = w * 0.5, cy = h * 0.42;
+      const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, w * 0.42);
+      g.addColorStop(0, '#fff6dc'); g.addColorStop(0.25, '#e8b878'); g.addColorStop(0.6, '#5a3a20'); g.addColorStop(1, '#050403');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      for (let i = 0; i <= 60; i++) {
+        const a = (i / 60) * S_TAU, rr = w * (0.3 + 0.05 * Math.sin(a * 5 + 1) + 0.03 * Math.sin(a * 11) + (r() - 0.5) * 0.02);
+        const x = cx + Math.cos(a) * rr, y = cy + Math.sin(a) * rr * 1.35;
+        i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }
+      ctx.closePath(); ctx.fill();
+      ctx.globalCompositeOperation = 'lighter';
+      const beam = ctx.createLinearGradient(0, cy, 0, h);
+      beam.addColorStop(0, 'rgba(255,230,180,0.3)'); beam.addColorStop(1, 'rgba(255,230,180,0)');
+      ctx.fillStyle = beam;
+      ctx.beginPath(); ctx.moveTo(cx - w * 0.15, cy); ctx.lineTo(cx + w * 0.15, cy); ctx.lineTo(cx + w * 0.45, h); ctx.lineTo(cx - w * 0.45, h); ctx.fill();
+      ctx.globalCompositeOperation = 'source-over';
+      ridge(ctx, w, h, h * 0.86, h * 0.05, 2.2, '#070504', r);
+      ctx.fillStyle = '#0a0705';
+      ctx.fillRect(cx - 8 * (w / 1000), h * 0.72, 16 * (w / 1000), h * 0.14);
+      ctx.beginPath(); ctx.arc(cx, h * 0.71, 12 * (w / 1000), 0, S_TAU); ctx.fill();
+    },
+  },
+  {
+    id: 'earthSpace', label: 'الأرض من الفضاء',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#01030a'; ctx.fillRect(0, 0, w, h);
+      stars(ctx, w, h, r, 600, h);
+      const cx = w * 0.5, cy = h * 1.32, R = w * 1.05;
+      glow(ctx, cx, cy, R * 1.12, 'rgba(90,170,255,0.45)');
+      const g = ctx.createRadialGradient(cx - R * 0.3, cy - R * 0.6, R * 0.1, cx, cy, R);
+      g.addColorStop(0, '#5fa8e8'); g.addColorStop(0.5, '#1a4f8a'); g.addColorStop(1, '#04121f');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R, 0, S_TAU); ctx.fill();
+      ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, R, 0, S_TAU); ctx.clip();
+      for (let i = 0; i < 40; i++) { ctx.fillStyle = `rgba(60,110,60,${0.3 + r() * 0.3})`; ctx.beginPath(); ctx.ellipse(cx + (r() - 0.5) * R * 1.4, cy - R + r() * R * 0.5, R * (0.04 + r() * 0.12), R * (0.02 + r() * 0.05), r() * 3, 0, S_TAU); ctx.fill(); }
+      for (let i = 0; i < 60; i++) { ctx.fillStyle = `rgba(255,255,255,${0.15 + r() * 0.3})`; ctx.beginPath(); ctx.ellipse(cx + (r() - 0.5) * R * 1.6, cy - R + r() * R * 0.4, R * (0.05 + r() * 0.15), R * 0.012, r() * 0.4 - 0.2, 0, S_TAU); ctx.fill(); }
+      ctx.restore();
+      ctx.strokeStyle = 'rgba(140,210,255,0.8)'; ctx.lineWidth = 3 * (w / 1000);
+      ctx.beginPath(); ctx.arc(cx, cy, R, Math.PI * 1.1, Math.PI * 1.9); ctx.stroke();
+      glow(ctx, w * 0.12, h * 0.6, w * 0.12, 'rgba(255,250,230,0.8)');
+    },
+  },
+  {
+    id: 'moonLake', label: 'بحيرة القمر',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#040814'], [0.55, '#17284a'], [0.56, '#0a1426'], [1, '#02050c']]);
+      stars(ctx, w, h, r, 260, h * 0.45);
+      moon(ctx, w * 0.5, h * 0.24, w * 0.09);
+      ridge(ctx, w, h, h * 0.52, h * 0.06, 1.6, '#050a16', r);
+      ctx.fillStyle = '#060c18'; ctx.fillRect(0, h * 0.555, w, h);
+      for (let i = 0; i < 70; i++) {
+        const y = h * 0.57 + r() * h * 0.4, spread = (y - h * 0.56) / (h * 0.44), len = w * (0.02 + r() * 0.08) * (1 + spread);
+        ctx.fillStyle = `rgba(240,232,205,${0.55 - spread * 0.4})`;
+        ctx.fillRect(w * 0.5 + (r() - 0.5) * w * (0.08 + spread * 0.3) - len / 2, y, len, (1.5 + spread * 2) * (w / 1000));
+      }
+      const k = w / 1000;
+      ctx.fillStyle = '#030509';
+      ctx.beginPath(); ctx.moveTo(w * 0.3, h * 0.78); ctx.quadraticCurveTo(w * 0.36, h * 0.8, w * 0.44, h * 0.78); ctx.lineTo(w * 0.42, h * 0.775); ctx.lineTo(w * 0.32, h * 0.775); ctx.fill();
+      ctx.fillRect(w * 0.37, h * 0.74, 5 * k, h * 0.035);
+    },
+  },
+  {
+    id: 'skylineDawn', label: 'أفق مدينة حديثة',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#1a2a4a'], [0.45, '#e08a6a'], [0.62, '#ffd2a0'], [1, '#0a0e18']]);
+      glow(ctx, w * 0.45, h * 0.62, w * 0.35, 'rgba(255,220,160,0.7)');
+      const k = w / 1000, base = h * 0.78;
+      const layer = (col, minH, maxH, lit) => {
+        let x = -20 * k;
+        while (x < w) {
+          const bw = (40 + r() * 90) * k, bh = (minH + r() * (maxH - minH)) * h;
+          ctx.fillStyle = col; ctx.fillRect(x, base - bh, bw, bh + h);
+          if (r() < 0.25) { ctx.fillRect(x + bw * 0.45, base - bh - 60 * k, 4 * k, 60 * k); }
+          if (lit) for (let wy = base - bh + 12 * k; wy < base; wy += 18 * k) for (let wx = x + 8 * k; wx < x + bw - 8 * k; wx += 14 * k) if (r() < 0.18) { ctx.fillStyle = 'rgba(255,215,140,0.8)'; ctx.fillRect(wx, wy, 6 * k, 8 * k); ctx.fillStyle = col; }
+          x += bw + r() * 10 * k;
+        }
+      };
+      layer('rgba(70,60,90,0.8)', 0.2, 0.45, false);
+      layer('#141826', 0.1, 0.32, true);
+      ctx.fillStyle = '#0a0e18'; ctx.fillRect(0, base, w, h - base);
+      for (let i = 0; i < 50; i++) { ctx.fillStyle = `rgba(255,200,140,${0.1 + r() * 0.25})`; ctx.fillRect(r() * w, base + r() * (h - base), (20 + r() * 80) * k, 2 * k); }
+    },
+  },
+  {
+    id: 'wheatField', label: 'حقل قمح',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#2a3a6a'], [0.4, '#e9a25a'], [0.55, '#ffd890']]);
+      glow(ctx, w * 0.6, h * 0.52, w * 0.3, 'rgba(255,240,190,0.9)');
+      ctx.fillStyle = '#b8782a'; ctx.fillRect(0, h * 0.56, w, h);
+      const k = w / 1000;
+      for (let i = 0; i < 1800; i++) {
+        const y = h * 0.56 + Math.pow(r(), 0.7) * h * 0.46, d = (y - h * 0.56) / (h * 0.44);
+        const x = r() * w, len = (8 + d * 70) * k;
+        ctx.strokeStyle = `rgba(${200 + r() * 55},${140 + r() * 60},${50 + r() * 40},${0.5 + d * 0.5})`;
+        ctx.lineWidth = (0.6 + d * 2.4) * k;
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + (r() - 0.3) * len * 0.3, y - len); ctx.stroke();
+      }
+      const v = ctx.createLinearGradient(0, h * 0.7, 0, h);
+      v.addColorStop(0, 'rgba(60,25,5,0)'); v.addColorStop(1, 'rgba(40,15,3,0.75)');
+      ctx.fillStyle = v; ctx.fillRect(0, h * 0.7, w, h * 0.3);
+    },
+  },
+  {
+    id: 'blackHole', label: 'ثقب أسود',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#010104'; ctx.fillRect(0, 0, w, h);
+      stars(ctx, w, h, r, 700, h);
+      const cx = w * 0.5, cy = h * 0.45, R = w * 0.16;
+      ctx.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < 240; i++) {
+        const t = i / 240, rr = R * (1.3 + t * 1.6);
+        ctx.strokeStyle = `rgba(255,${150 + 80 * (1 - t)},${60 + 60 * (1 - t)},${0.05 * (1 - t) + 0.01})`;
+        ctx.lineWidth = 6 * (w / 1000);
+        ctx.beginPath(); ctx.ellipse(cx, cy, rr, rr * 0.22, -0.18, 0, S_TAU); ctx.stroke();
+      }
+      glow(ctx, cx, cy, R * 2.2, 'rgba(255,170,80,0.35)');
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = '#000';
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, S_TAU); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,210,150,0.9)'; ctx.lineWidth = 3 * (w / 1000);
+      ctx.beginPath(); ctx.arc(cx, cy, R * 1.02, 0, S_TAU); ctx.stroke();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.strokeStyle = 'rgba(255,200,120,0.5)'; ctx.lineWidth = 10 * (w / 1000);
+      ctx.beginPath(); ctx.ellipse(cx, cy, R * 1.9, R * 0.35, -0.18, Math.PI * 0.02, Math.PI * 0.98); ctx.stroke();
+      ctx.globalCompositeOperation = 'source-over';
+    },
+  },
+  {
+    id: 'autumnForest', label: 'غابة الخريف',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#f2c27a'], [0.5, '#b0502a'], [1, '#2a0f08']]);
+      glow(ctx, w * 0.5, h * 0.35, w * 0.5, 'rgba(255,230,170,0.6)');
+      const k = w / 1000;
+      for (let layer = 0; layer < 4; layer++) {
+        const a = 0.35 + layer * 0.2;
+        for (let i = 0; i < 9; i++) {
+          const x = r() * w, tw = (10 + layer * 10) * k;
+          ctx.fillStyle = `rgba(${40 - layer * 8},${18 - layer * 3},${10 - layer * 2},${a})`;
+          ctx.fillRect(x, 0, tw, h);
+        }
+        for (let i = 0; i < 70; i++) {
+          const cols = ['230,120,40', '200,60,30', '240,180,60', '160,50,20'];
+          glow(ctx, r() * w, r() * h * 0.6, (40 + r() * 90) * k * (1 + layer * 0.3), `rgba(${cols[Math.floor(r() * 4)]},${0.18 + layer * 0.1})`);
+        }
+      }
+      ctx.fillStyle = 'rgba(190,80,30,0.9)';
+      for (let i = 0; i < 160; i++) { ctx.save(); ctx.translate(r() * w, h * 0.6 + r() * h * 0.4); ctx.rotate(r() * 3); ctx.beginPath(); ctx.ellipse(0, 0, 10 * k, 5 * k, 0, 0, S_TAU); ctx.fill(); ctx.restore(); }
+      const v = ctx.createLinearGradient(0, h * 0.6, 0, h);
+      v.addColorStop(0, 'rgba(30,10,4,0)'); v.addColorStop(1, 'rgba(30,10,4,0.8)');
+      ctx.fillStyle = v; ctx.fillRect(0, h * 0.6, w, h * 0.4);
+    },
+  },
+  {
+    id: 'desertRoad', label: 'طريق صحراوي',
+    draw(ctx, w, h, r) {
+      vGrad(ctx, w, h, [[0, '#4a7ab0'], [0.4, '#a9c6de'], [0.46, '#f2d4a8']]);
+      const vy = h * 0.46;
+      ctx.fillStyle = '#d6a868'; ctx.fillRect(0, vy, w, h);
+      ridge(ctx, w, h, vy, h * 0.03, 0.9, '#9a6a42', r, true);
+      ctx.fillStyle = '#d6a868'; ctx.fillRect(0, vy + h * 0.025, w, h);
+      ctx.fillStyle = '#2a2420';
+      ctx.beginPath(); ctx.moveTo(w * 0.49, vy + h * 0.02); ctx.lineTo(w * 0.51, vy + h * 0.02); ctx.lineTo(w * 0.85, h); ctx.lineTo(w * 0.15, h); ctx.fill();
+      ctx.fillStyle = '#f2e6b0';
+      for (let i = 0; i < 14; i++) {
+        const t0 = Math.pow(i / 14, 1.8), t1 = Math.pow((i + 0.45) / 14, 1.8);
+        const y0 = vy + h * 0.02 + (h - vy) * t0, y1 = vy + h * 0.02 + (h - vy) * t1;
+        const a = w * 0.002 * (1 + t0 * 5), b = w * 0.002 * (1 + t1 * 5);
+        ctx.beginPath(); ctx.moveTo(w / 2 - a, y0); ctx.lineTo(w / 2 + a, y0); ctx.lineTo(w / 2 + b, y1); ctx.lineTo(w / 2 - b, y1); ctx.fill();
+      }
+      for (let i = 0; i < 400; i++) { ctx.fillStyle = `rgba(${r() < 0.5 ? '160,110,60' : '240,210,160'},0.3)`; ctx.fillRect(r() * w, vy + r() * (h - vy), 3, 2); }
+    },
+  },
+
+  // ═════════════ أنماط هندسية ═════════════
+  {
+    id: 'pChevron', label: 'متعرّج', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#14201f'; ctx.fillRect(0, 0, w, h);
+      const s = w / 10;
+      ctx.lineWidth = s * 0.22; ctx.lineJoin = 'miter';
+      for (let row = -1; row * s * 0.6 < h + s; row++) {
+        ctx.strokeStyle = row % 2 ? '#c9a04a' : '#2a4440';
+        ctx.beginPath();
+        for (let x = -s, i = 0; x <= w + s; x += s / 2, i++) ctx.lineTo(x, row * s * 0.6 + (i % 2 ? s * 0.25 : 0));
+        ctx.stroke();
+      }
+    },
+  },
+  {
+    id: 'pParquet', label: 'باركيه خشبي', cat: 'pattern',
+    draw(ctx, w, h, r) {
+      const S = w / 6, t = S / 3;
+      const cols = ['#5a3a22', '#6a4628', '#4e321d', '#734c2c', '#634024'];
+      for (let j = 0; j * S < h; j++) for (let i = 0; i * S < w; i++) {
+        for (let p = 0; p < 3; p++) {
+          const horiz = (i + j) % 2 === 0;
+          const x = i * S + (horiz ? 0 : p * t), y = j * S + (horiz ? p * t : 0), pw = horiz ? S : t, ph = horiz ? t : S;
+          ctx.fillStyle = cols[Math.floor(r() * cols.length)];
+          ctx.fillRect(x, y, pw, ph);
+          ctx.strokeStyle = 'rgba(30,15,5,0.35)'; ctx.lineWidth = 1;
+          for (let g = 0; g < 4; g++) {
+            ctx.beginPath();
+            if (horiz) { const yy = y + ph * (0.2 + r() * 0.6); ctx.moveTo(x, yy); ctx.lineTo(x + pw, yy + (r() - 0.5) * 3); }
+            else { const xx = x + pw * (0.2 + r() * 0.6); ctx.moveTo(xx, y); ctx.lineTo(xx + (r() - 0.5) * 3, y + ph); }
+            ctx.stroke();
+          }
+          ctx.strokeStyle = 'rgba(15,8,3,0.8)'; ctx.lineWidth = Math.max(1, w / 500); ctx.strokeRect(x, y, pw, ph);
+        }
+      }
+      const v = ctx.createRadialGradient(w / 2, h / 2, w * 0.2, w / 2, h / 2, h * 0.75);
+      v.addColorStop(0, 'rgba(255,220,170,0.08)'); v.addColorStop(1, 'rgba(0,0,0,0.6)');
+      ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'pTerrazzo', label: 'تيرازو', cat: 'pattern',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#ece6dc'; ctx.fillRect(0, 0, w, h);
+      const cols = ['#c9703a', '#2f4a5a', '#d9b45a', '#8a9a8a', '#b84a4a', '#3a3a3a'];
+      for (let i = 0; i < 520; i++) {
+        const x = r() * w, y = r() * h, s = w * (0.004 + r() * r() * 0.03);
+        ctx.fillStyle = cols[Math.floor(r() * cols.length)];
+        ctx.beginPath();
+        const n = 5 + Math.floor(r() * 3);
+        for (let j = 0; j < n; j++) { const a = (j / n) * S_TAU + r() * 0.5, rr = s * (0.6 + r() * 0.6); j ? ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr) : ctx.moveTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); }
+        ctx.closePath(); ctx.fill();
+      }
+    },
+  },
+  {
+    id: 'pHalftone', label: 'نقاط متدرّجة', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#0e0e14'; ctx.fillRect(0, 0, w, h);
+      const s = w / 40;
+      for (let y = 0; y < h + s; y += s) for (let x = 0; x < w + s; x += s) {
+        const d = Math.hypot(x - w * 0.8, y - h * 0.2) / (h * 1.1);
+        const R = s * 0.48 * Math.max(0, 1 - d);
+        if (R < 0.4) continue;
+        ctx.fillStyle = `hsl(${350 - d * 60},80%,${55 - d * 15}%)`;
+        ctx.beginPath(); ctx.arc(x + ((y / s) % 2 ? s / 2 : 0), y, R, 0, S_TAU); ctx.fill();
+      }
+    },
+  },
+  {
+    id: 'pStripes', label: 'خطوط قطرية', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#0f1a2a'; ctx.fillRect(0, 0, w, h);
+      const s = w / 14;
+      ctx.save(); ctx.translate(w / 2, h / 2); ctx.rotate(-Math.PI / 4);
+      const D = Math.hypot(w, h);
+      for (let x = -D, i = 0; x < D; x += s, i++) { ctx.fillStyle = ['#1c2f4a', '#0f1a2a', '#c9a04a', '#0f1a2a'][i % 4]; ctx.fillRect(x, -D, i % 4 === 2 ? s * 0.25 : s, D * 2); }
+      ctx.restore();
+    },
+  },
+  {
+    id: 'pPolka', label: 'نقاط', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#7a1c2a'; ctx.fillRect(0, 0, w, h);
+      const s = w / 9;
+      ctx.fillStyle = '#f2e3c8';
+      for (let y = 0, row = 0; y < h + s; y += s * 0.866, row++) for (let x = row % 2 ? s / 2 : 0; x < w + s; x += s) { ctx.beginPath(); ctx.arc(x, y, s * 0.16, 0, S_TAU); ctx.fill(); }
+    },
+  },
+  {
+    id: 'pZellige', label: 'زليج مغربي', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#f1eadb'; ctx.fillRect(0, 0, w, h);
+      const S = w / 5, k = w / 1000;
+      const star = (cx, cy, R, fill) => {
+        ctx.beginPath();
+        for (let i = 0; i < 16; i++) { const a = (i * Math.PI) / 8 - Math.PI / 8, rr = i % 2 ? R * 0.7 : R; i ? ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr) : ctx.moveTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); }
+        ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); ctx.strokeStyle = '#1a2a3a'; ctx.lineWidth = 3 * k; ctx.stroke();
+      };
+      for (let y = 0; y < h + S; y += S) for (let x = 0; x < w + S; x += S) {
+        star(x, y, S * 0.42, '#1f6a6a');
+        star(x, y, S * 0.2, '#e0b040');
+        ctx.save(); ctx.translate(x + S / 2, y + S / 2); ctx.rotate(Math.PI / 4);
+        ctx.fillStyle = '#a8322a'; ctx.fillRect(-S * 0.12, -S * 0.12, S * 0.24, S * 0.24); ctx.strokeStyle = '#1a2a3a'; ctx.lineWidth = 3 * k; ctx.strokeRect(-S * 0.12, -S * 0.12, S * 0.24, S * 0.24);
+        ctx.restore();
+      }
+    },
+  },
+  {
+    id: 'pKufi', label: 'كوفي مربّع', cat: 'pattern',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#0d1414'; ctx.fillRect(0, 0, w, h);
+      const s = w / 24;
+      const cols = Math.ceil(w / s), rows = Math.ceil(h / s);
+      for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+        const bx = Math.floor(x / 6), by = Math.floor(y / 6), lx = x % 6, ly = y % 6;
+        const ring = Math.min(lx, ly, 5 - lx, 5 - ly);
+        const on = ring === 0 ? !((lx === 2 || lx === 3) && ly === 0 && (bx + by) % 2) : ring === 1 ? (lx + ly + bx) % 3 !== 0 : ring === 2;
+        if (!on) continue;
+        ctx.fillStyle = ring === 2 ? '#d4af6a' : ring === 1 ? '#2a5a55' : '#1d3c3a';
+        ctx.fillRect(x * s + 1, y * s + 1, s - 2, s - 2);
+      }
+    },
+  },
+  {
+    id: 'pScales', label: 'حراشف يابانية', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#0d1a33'; ctx.fillRect(0, 0, w, h);
+      const R = w / 10, k = w / 1000;
+      for (let row = 0, y = -R; y < h + R * 2; y += R / 2, row++) {
+        for (let x = row % 2 ? R : 0; x < w + R * 2; x += R * 2) {
+          for (let i = 4; i >= 1; i--) {
+            ctx.fillStyle = i % 2 ? '#1d3a66' : '#e8ddc4';
+            ctx.beginPath(); ctx.arc(x, y, (R * i) / 4, Math.PI, 0); ctx.closePath(); ctx.fill();
+          }
+          ctx.strokeStyle = '#0d1a33'; ctx.lineWidth = 2 * k;
+          ctx.beginPath(); ctx.arc(x, y, R, Math.PI, 0); ctx.stroke();
+        }
+      }
+    },
+  },
+  {
+    id: 'pLowPoly', label: 'مثلثات', cat: 'pattern',
+    draw(ctx, w, h, r) {
+      const s = w / 7, pts = [];
+      for (let y = -1; y <= Math.ceil(h / s) + 1; y++) { const row = []; for (let x = -1; x <= 8; x++) row.push([x * s + (r() - 0.5) * s * 0.6, y * s + (r() - 0.5) * s * 0.6]); pts.push(row); }
+      const col = (x, y) => { const t = Math.min(1, Math.max(0, y / h)); return `hsl(${220 + t * 50 + (r() - 0.5) * 12},${45 + r() * 15}%,${10 + t * 18 + r() * 8}%)`; };
+      for (let y = 0; y < pts.length - 1; y++) for (let x = 0; x < pts[y].length - 1; x++) {
+        const a = pts[y][x], b = pts[y][x + 1], c = pts[y + 1][x], d = pts[y + 1][x + 1];
+        [[a, b, d], [a, d, c]].forEach((tr) => {
+          const cx = (tr[0][0] + tr[1][0] + tr[2][0]) / 3, cy = (tr[0][1] + tr[1][1] + tr[2][1]) / 3;
+          ctx.fillStyle = col(cx, cy); ctx.beginPath(); ctx.moveTo(...tr[0]); ctx.lineTo(...tr[1]); ctx.lineTo(...tr[2]); ctx.closePath(); ctx.fill(); ctx.strokeStyle = ctx.fillStyle; ctx.stroke();
+        });
+      }
+    },
+  },
+  {
+    id: 'pPlaid', label: 'مربعات اسكتلندية', cat: 'pattern',
+    draw(ctx, w, h) {
+      ctx.fillStyle = '#8a1c24'; ctx.fillRect(0, 0, w, h);
+      const s = w / 4;
+      const bands = [[0, 0.32, 'rgba(12,40,26,0.55)'], [0.4, 0.05, 'rgba(230,190,90,0.7)'], [0.52, 0.28, 'rgba(10,20,45,0.5)'], [0.88, 0.03, 'rgba(245,235,215,0.6)']];
+      for (let o = 0; o < Math.max(w, h) + s; o += s) bands.forEach(([p, t, c]) => { ctx.fillStyle = c; ctx.fillRect(o + p * s, 0, t * s, h); ctx.fillRect(0, o + p * s, w, t * s); });
+      ctx.strokeStyle = 'rgba(0,0,0,0.12)'; ctx.lineWidth = 1;
+      for (let i = -h; i < w; i += 4) { ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i + h, h); ctx.stroke(); }
+    },
+  },
+  {
+    id: 'pMemphis', label: 'ممفيس عصري', cat: 'pattern',
+    draw(ctx, w, h, r) {
+      ctx.fillStyle = '#f6efe0'; ctx.fillRect(0, 0, w, h);
+      const k = w / 1000, cols = ['#ff5a5f', '#2ec4b6', '#ffbf47', '#3d5a80', '#111111'];
+      for (let i = 0; i < 70; i++) {
+        const x = r() * w, y = r() * h, c = cols[Math.floor(r() * cols.length)], s = (18 + r() * 36) * k;
+        ctx.fillStyle = c; ctx.strokeStyle = c; ctx.lineWidth = 6 * k; ctx.lineCap = 'round';
+        const t = Math.floor(r() * 5);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(r() * 3);
+        if (t === 0) { ctx.beginPath(); ctx.arc(0, 0, s * 0.6, 0, S_TAU); ctx.fill(); }
+        else if (t === 1) { ctx.beginPath(); ctx.moveTo(0, -s); ctx.lineTo(s, s); ctx.lineTo(-s, s); ctx.closePath(); ctx.stroke(); }
+        else if (t === 2) { ctx.beginPath(); for (let j = 0; j < 5; j++) ctx.lineTo(-s + j * s * 0.5, j % 2 ? -s * 0.3 : s * 0.3); ctx.stroke(); }
+        else if (t === 3) { ctx.fillRect(-s * 0.5, -s * 0.5, s, s); }
+        else { for (let j = 0; j < 3; j++) for (let m = 0; m < 3; m++) { ctx.beginPath(); ctx.arc(j * 12 * k, m * 12 * k, 3 * k, 0, S_TAU); ctx.fill(); } }
+        ctx.restore();
+      }
+    },
+  },
 ];
 
 const sceneCache = new Map();
@@ -6787,7 +7403,7 @@ function RangeField({ label, value, min, max, step = 1, onChange, format, disabl
             onChange={(e) => setDraft(e.target.value)}
             onBlur={commit}
             onKeyDown={(e) => { if (e.key === 'Enter') e.currentTarget.blur(); if (e.key === 'Escape') setEditing(false); }}
-            className="w-20 rounded-md border border-gold-500/50 bg-ink-950 px-2 py-0.5 text-center text-[12px] text-gold-100 outline-none"
+            className="w-20 rounded-md border border-gold-500/50 bg-ink-950 px-2 py-0.5 text-center text-[12px] text-gold-200 outline-none"
           />
         ) : (
           <button
@@ -8356,6 +8972,452 @@ const CoverCanvas = forwardRef(function CoverCanvas(
 });
 
 
+// ===== lib/templateGenerator.js =====
+// ─────────────────────────────────────────────────────────────
+// مولّد القوالب: يفهم وصفاً عربياً ويركّب قوالب من الخلفيات والخطوط
+// والمؤثرات الموجودة، مع قواعد تصميم (منطقة هادئة للعنوان، تباين اللون، تناسق الخطوط)
+// يعمل داخل الجهاز بالكامل دون إنترنت
+// ─────────────────────────────────────────────────────────────
+
+// كل سطر: جذور كلمات (تُطابق بداية الكلمة بعد حذف "ال" وحروف العطف والجر) ← وسوم
+const GEN_WORDS = [
+  ['رعب مرعب مخيف اشباح شبح جن موت دماء دم كابوس لعنه شيطان', 'horror dark'],
+  ['غموض لغز الغاز اسرار سر غامض مجهول', 'mystery'],
+  ['جريمه جرائم قاتل تحقيق بوليسي محقق قضيه جنائي', 'crime mystery'],
+  ['تاريخ حضاره حضارات ممالك مملكه عثماني سلاطين سلطان فتوح خلافه قديم', 'history'],
+  ['اندلس قرطبه غرناطه مغربي مغرب', 'andalus history religious'],
+  ['دين فقه حديث قران تفسير سيره عقيده دعوه ايمان صلاه اذكار نبوي صحابه زهد رقائق اسلام', 'religious'],
+  ['رمضان فانوس فوانيس', 'ramadan religious night'],
+  ['مسجد مساجد ماذن مئذنه قبه قباب', 'mosque religious'],
+  ['تطوير نجاح ذات تحفيز اداره قياده اعمال ثراء ثروه عادات انتاجيه طموح رياده', 'selfdev modern'],
+  ['اطفال طفل صغار تلوين حروف مرح حيوانات', 'kids fun light'],
+  ['مقال مقالات فكر فلسفه راي نقد ثقافه تاملات', 'essay'],
+  ['روايه روايات قصه قصص حكايه حكايات', 'novel'],
+  ['شعر قصائد قصيده ديوان خواطر ادب نثر', 'poetry'],
+  ['حب غرام رومانس عشق عاطفه', 'romance'],
+  ['حزن حزين فقد فراق غربه حنين وحده وحيد دموع', 'sad'],
+  ['امن امني امنيه استخبارات جاسوس تجسس مخابرات سري سريه مراقبه رصد', 'security mystery'],
+  ['عسكري عسكريه جيش حرب حروب معركه معارك قتال جنود جندي سلاح عمليات', 'war military'],
+  ['سيبراني اختراق هاكر برمجه تقنيه تكنولوجيا رقمي حاسوب انترنت بيانات', 'tech scifi'],
+  ['بحث ابحاث علم علوم علمي دراسه اكاديمي جامعه اطروحه', 'research'],
+  ['طب طبي جينات وراثه احياء خليه كيمياء فيزياء', 'science research'],
+  ['هندسه عماره معمار مخطط', 'engineering research'],
+  ['فضاء كوكب كواكب نجوم مجره كون فلك مدار', 'space scifi night'],
+  ['مستقبل روبوت', 'scifi'],
+  ['صحراء رمال رمل كثبان باديه قافله بدو', 'desert'],
+  ['بحر بحار محيط سفينه موج ساحل شاطئ اعماق مناره', 'sea'],
+  ['مدينه مدن شوارع شارع ناطحات', 'city'],
+  ['غابه غابات اشجار شجره شجر', 'forest'],
+  ['جبل جبال قمم قمه', 'mountain'],
+  ['ثلج ثلوج شتاء برد جليد قطبي', 'snow cold'],
+  ['ليل ليلي ليله قمر ظلام', 'night'],
+  ['فجر شروق صباح غروب شمس ضحي', 'dawn'],
+  ['مطر ممطر امطار عاصفه عواصف برق', 'rain storm'],
+  ['نار نيران لهب بركان جحيم حريق', 'fire'],
+  ['خريف', 'autumn'],
+  ['فاخر فخامه ذهب ذهبي ملكي ملوك اناقه انيق', 'luxury'],
+  ['هادئ هدوء سكينه سلام تامل صفاء', 'calm'],
+  ['عصري حديث بسيط بسيطه مودرن', 'modern minimal'],
+  ['كلاسيكي عتيق تراث تراثي مخطوط', 'classic'],
+  ['فاتح فاتحه ابيض مشرق ناعم', 'light'],
+  ['داكن مظلم مظلمه اسود سوداء قاتم', 'dark'],
+  ['مغامره مغامرات رحله سفر استكشاف طريق', 'adventure'],
+  ['اثار اطلال اثري خراب دمار مدمر', 'ruins history'],
+  ['نمط انماط زخرفه زخارف هندسي', 'pattern'],
+].map(([w, t]) => [w.split(' '), t.split(' ')]);
+const GEN_PHRASES = [
+  [/(ال)?ذكاء (ال)?اصطناعي/, 'tech scifi research'],
+  [/(ال)?خيال (ال)?علمي/, 'scifi'],
+  [/منتصف (ال)?ليل/, 'night'],
+  [/تطوير (ال)?ذات/, 'selfdev'],
+].map(([p, t]) => [p, t.split(' ')]);
+
+const genNorm = (s) =>
+  String(s || '')
+    .replace(/[\u064B-\u0652\u0640]/g, '')
+    .replace(/[أإآ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه');
+const GEN_SUFFIX = ['', 'ه', 'ي', 'يه', 'ات', 'ين', 'ون', 'ها'];
+
+/** صيغ الكلمة بعد حذف السوابق الشائعة */
+function genForms(tok) {
+  const out = new Set([tok]);
+  for (const pre of ['وبال', 'وال', 'بال', 'فال', 'كال', 'لل', 'ال']) if (tok.startsWith(pre) && tok.length - pre.length >= 2) out.add(tok.slice(pre.length));
+  for (const f of [...out]) if (/^[وبفلك]/.test(f) && f.length >= 4) out.add(f.slice(1));
+  return out;
+}
+
+function stemMatch(form, stem) {
+  // الجذور القصيرة تُطابق تماماً (مع لاحقة بسيطة) حتى لا تطابق "دين" كلمة "مدينة"
+  if (stem.length <= 3) return GEN_SUFFIX.some((suf) => form === stem + suf);
+  return form.startsWith(stem) && form.length - stem.length <= 3;
+}
+
+const SCENE_TAGS = {
+  mountains: 'mountain dawn calm novel poetry', dunes: 'desert night history religious', city: 'city night modern crime novel',
+  sea: 'sea storm adventure novel', forest: 'forest mystery horror', galaxy: 'space night scifi', mosques: 'mosque religious history dawn ramadan',
+  oldcity: 'history night religious novel', marble: 'luxury minimal essay', goldMarble: 'luxury classic religious selfdev',
+  wood: 'classic essay history', leather: 'classic history luxury', tiles: 'religious andalus pattern classic', hexagons: 'modern scifi research tech',
+  watercolor: 'light calm poetry kids romance', mesh: 'modern light selfdev', abstractWaves: 'modern selfdev calm', velvet: 'luxury romance',
+  library: 'classic essay history research', candle: 'poetry night calm religious sad', ruins: 'history ruins', oasis: 'desert history adventure',
+  snowpeaks: 'snow mountain cold adventure', seaSunrise: 'sea dawn selfdev calm', rainyWindow: 'rain poetry sad city romance', goldenClouds: 'dawn calm religious poetry',
+  foggyRoad: 'mystery horror sad', goldFoil: 'luxury selfdev', artDeco: 'luxury classic novel', smoke: 'modern mystery', papyrus: 'history classic',
+  arabesque: 'religious andalus classic luxury', grainGradient: 'modern selfdev', stormSky: 'storm rain horror war', lanterns: 'religious night ramadan',
+  aurora: 'night cold scifi calm snow', oldPaper: 'classic history essay light', bokeh: 'luxury night selfdev romance', caravan: 'desert history adventure',
+  inkSplash: 'essay modern minimal light poetry', radar: 'security tech military', tacticalMap: 'security war military', camoWood: 'military war',
+  camoDesert: 'military war desert', camoDigital: 'military war', hud: 'security scifi tech', dossier: 'security crime mystery', fingerprint: 'crime research security',
+  nightVision: 'security night military', cyber: 'security tech scifi', circuit: 'research tech scifi', evidenceBoard: 'crime mystery research',
+  battlefield: 'war fire history military', dna: 'research science', network: 'research tech scifi', blueprint: 'research engineering',
+  satellite: 'security military', underwater: 'sea calm mystery adventure', volcano: 'fire horror', lighthouse: 'sea storm night novel',
+  loneTree: 'sad poetry night calm', cave: 'mystery adventure', earthSpace: 'space scifi research', moonLake: 'night calm poetry romance',
+  skylineDawn: 'city modern selfdev', wheatField: 'dawn calm selfdev', blackHole: 'space scifi', autumnForest: 'autumn sad poetry forest',
+  desertRoad: 'desert selfdev adventure', pChevron: 'pattern modern', pParquet: 'pattern classic', pTerrazzo: 'pattern modern light',
+  pHalftone: 'pattern modern', pStripes: 'pattern modern classic', pPolka: 'pattern kids fun', pZellige: 'pattern andalus religious light',
+  pKufi: 'pattern religious', pScales: 'pattern calm', pLowPoly: 'pattern modern scifi', pPlaid: 'pattern classic', pMemphis: 'pattern kids fun light',
+};
+
+const GEN_TITLE_FONTS = {
+  luxury: ['Aref Ruqaa', 'Amiri', 'El Messiri', 'Reem Kufi', 'Markazi Text', 'Scheherazade New'],
+  classic: ['Amiri', 'Markazi Text', 'El Messiri', 'Aref Ruqaa', 'Scheherazade New'],
+  religious: ['Amiri', 'Aref Ruqaa', 'Scheherazade New', 'Reem Kufi', 'Noto Nastaliq Urdu', 'Ruwudu', 'Qahiri'],
+  history: ['Reem Kufi', 'Aref Ruqaa', 'El Messiri', 'Kufam', 'Markazi Text'],
+  horror: ['Blaka', 'Blaka Ink', 'Lalezar', 'Rakkas', 'Jomhuria'],
+  mystery: ['Lalezar', 'Changa', 'Noto Kufi Arabic', 'Zain', 'Blaka'],
+  security: ['Changa', 'Cairo', 'Noto Kufi Arabic', 'Zain', 'Alexandria', 'Lalezar'],
+  war: ['Lalezar', 'Changa', 'Blaka', 'Noto Kufi Arabic', 'Kufam'],
+  scifi: ['Handjet', 'Changa', 'Alexandria', 'Readex Pro', 'Vazirmatn', 'Rubik'],
+  research: ['Alexandria', 'Readex Pro', 'IBM Plex Sans Arabic', 'Vazirmatn', 'Noto Sans Arabic'],
+  modern: ['Cairo', 'Tajawal', 'Alexandria', 'Zain', 'Beiruti', 'Almarai', 'Noto Sans Arabic', 'Rubik'],
+  poetry: ['Aref Ruqaa Ink', 'Gulzar', 'Noto Nastaliq Urdu', 'Ruwudu', 'Amiri', 'Lateef'],
+  kids: ['Marhey', 'Lemonada', 'Playpen Sans Arabic', 'Baloo Bhaijaan 2', 'Reem Kufi Fun'],
+  essay: ['Amiri', 'Markazi Text', 'Noto Naskh Arabic', 'IBM Plex Sans Arabic', 'Readex Pro'],
+};
+
+const GEN_EFFECTS = {
+  luxury: ['gold', 'goldFoil', 'silver', 'embossed'],
+  religious: ['gold', 'goldFoil', 'embossed', 'cinematic'],
+  history: ['bronze', 'gold', 'extrude', 'engraved'],
+  horror: ['blood', 'cinematic', 'glitch', 'engraved'],
+  fire: ['fire', 'bronze', 'cinematic'],
+  war: ['fire', 'bronze', 'chrome', 'embossed'],
+  mystery: ['cinematic', 'none', 'glitch'],
+  security: ['chrome', 'embossed', 'none', 'glitch'],
+  scifi: ['neon', 'chrome', 'glow', 'glass'],
+  research: ['glass', 'cinematic', 'none', 'chrome'],
+  poetry: ['cinematic', 'glow', 'none'],
+  modern: ['none', 'longShadow', 'gradient', 'cinematic'],
+  kids: ['retro', 'none', 'longShadow'],
+  essay: ['none', 'cinematic', 'embossed'],
+};
+const GEN_FRAMES = {
+  luxury: ['gold', 'double', 'deco'], classic: ['double', 'gold', 'line'], religious: ['islamic', 'gold', 'double'],
+  andalus: ['islamic'], security: ['tactical', 'classified', 'corners'], war: ['hazard', 'tactical'], crime: ['classified'],
+  modern: ['line', 'corners', 'inset'], scifi: ['tactical', 'corners'], research: ['line', 'double', 'corners'], essay: ['line', 'film'], novel: ['line', 'corners', 'film'],
+};
+const GEN_GLOW = { horror: '#ff2a2a', scifi: '#4fd8ff', tech: '#3affb0', space: '#7aa8ff', fire: '#ff8a2a', romance: '#ff7ab0', calm: '#ffd890' };
+const GEN_CATEGORY = [
+  ['horror', 'horror'], ['security', 'security'], ['war', 'security'], ['research', 'research'], ['scifi', 'research'], ['religious', 'religious'],
+  ['history', 'history'], ['selfdev', 'selfdev'], ['kids', 'kids'], ['essay', 'essay'], ['poetry', 'poetry'], ['novel', 'novel'],
+];
+const GEN_EXAMPLES = [
+  'رواية رعب في غابة مظلمة',
+  'كتاب فقه بطابع أندلسي فاخر',
+  'تاريخ الدولة العثمانية',
+  'تطوير الذات والنجاح بأسلوب عصري',
+  'ديوان شعر حزين في الليل',
+  'كتاب استخبارات وعمليات سرية',
+  'بحث علمي عن الذكاء الاصطناعي',
+  'قصص أطفال مرحة',
+  'مغامرة في الصحراء',
+  'رواية بوليسية في المدينة',
+];
+
+function genTags(text) {
+  const t = genNorm(text);
+  const tags = new Set();
+  for (const [re, add] of GEN_PHRASES) if (re.test(t)) add.forEach((x) => tags.add(x));
+  const forms = t.split(/[^\u0621-\u064A]+/).filter(Boolean).flatMap((tok) => [...genForms(tok)]);
+  for (const [stems, add] of GEN_WORDS) if (stems.some((st) => forms.some((f) => stemMatch(f, st)))) add.forEach((x) => tags.add(x));
+  return tags;
+}
+
+// ── تحليل الخلفية: سطوع وازدحام كل منطقة (أعلى / وسط / أسفل) ──
+const sceneStatsCache = new Map();
+function sceneStats(id) {
+  if (sceneStatsCache.has(id)) return sceneStatsCache.get(id);
+  const c = document.createElement('canvas');
+  c.width = 40;
+  c.height = 60;
+  drawScenePreview(c, id);
+  const d = c.getContext('2d').getImageData(0, 0, 40, 60).data;
+  const band = (y0, y1) => {
+    let sum = 0, sum2 = 0, n = 0, edges = 0;
+    for (let y = y0; y < y1; y++) for (let x = 0; x < 40; x++) {
+      const i = (y * 40 + x) * 4;
+      const l = 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2];
+      sum += l; sum2 += l * l; n++;
+      if (x > 0) {
+        const j = i - 4;
+        edges += Math.abs(l - (0.2126 * d[j] + 0.7152 * d[j + 1] + 0.0722 * d[j + 2]));
+      }
+    }
+    const mean = sum / n;
+    return { lum: mean / 255, busy: (Math.sqrt(Math.max(0, sum2 / n - mean * mean)) + edges / n) / 255 };
+  };
+  const st = { top: band(3, 18), center: band(20, 37), bottom: band(37, 53) };
+  st.lum = (st.top.lum + st.center.lum + st.bottom.lum) / 3;
+  sceneStatsCache.set(id, st);
+  return st;
+}
+
+function paletteTone(p) {
+  const { r, g, b } = hexToRgb(p.colors[1]);
+  const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+  let hue = 0;
+  if (mx !== mn) {
+    if (mx === r) hue = ((g - b) / (mx - mn)) * 60;
+    else if (mx === g) hue = (2 + (b - r) / (mx - mn)) * 60;
+    else hue = (4 + (r - g) / (mx - mn)) * 60;
+    if (hue < 0) hue += 360;
+  }
+  return { lum, hue, sat: mx ? (mx - mn) / mx : 0, light: (() => { const c = hexToRgb(p.colors[0]); return (c.r + c.g + c.b) / 765 > 0.55; })() };
+}
+
+const GEN_SETTING = new Set(['desert', 'sea', 'city', 'forest', 'mountain', 'snow', 'night', 'dawn', 'rain', 'storm', 'fire', 'autumn', 'space', 'mosque', 'ramadan', 'andalus', 'ruins']);
+const GEN_WEAK = new Set(['novel', 'modern', 'calm', 'classic', 'minimal']);
+const WARM_TAGS = ['desert', 'fire', 'autumn', 'dawn', 'history', 'luxury', 'war'];
+const COLD_TAGS = ['sea', 'snow', 'night', 'space', 'scifi', 'tech', 'research', 'security', 'calm'];
+
+function pickWeighted(items, weightOf, r) {
+  const ws = items.map((it) => Math.max(0, weightOf(it)));
+  const total = ws.reduce((a, b) => a + b, 0);
+  if (!total) return items[Math.floor(r() * items.length)];
+  let x = r() * total;
+  for (let i = 0; i < items.length; i++) {
+    x -= ws[i];
+    if (x <= 0) return items[i];
+  }
+  return items[items.length - 1];
+}
+
+const pickOne = (arr, r) => arr[Math.floor(r() * arr.length)];
+
+/** أول قائمة تطابق أحد الوسوم بترتيب الأولوية */
+function poolFor(map, tags, fallback) {
+  const hits = Object.keys(map).filter((k) => tags.has(k));
+  if (!hits.length) return map[fallback] || [];
+  return [...new Set(hits.flatMap((k) => map[k]))];
+}
+
+function fontExists(f) {
+  return ARABIC_FONTS.some((x) => x.family === f);
+}
+
+/**
+ * يولّد عدداً من القوالب المتنوعة حسب الوصف
+ * @returns {Array} قوالب بنفس صيغة TEMPLATES
+ */
+function generateTemplates(description, { count = 6, seed = Date.now(), sample = '', avoid = [] } = {}) {
+  const r = sceneRng(seed);
+  const descTags = genTags(description);
+  const tags = descTags.size ? descTags : genTags(sample);
+  const hasTags = tags.size > 0;
+  const wantLight = tags.has('light') && !tags.has('dark');
+  const used = new Set(avoid);
+  const usedFonts = new Set();
+  const out = [];
+
+  const sceneScore = (sc) => {
+    const st = (SCENE_TAGS[sc.id] || '').split(' ');
+    let hits = 0;
+    st.forEach((t) => {
+      if (tags.has(t)) hits += GEN_SETTING.has(t) ? 2 : t === 'light' || t === 'dark' ? 0 : GEN_WEAK.has(t) ? 0.5 : 1;
+    });
+    let s = hasTags ? (hits ? Math.pow(1 + hits * 3, 1.5) : 0.04) : 1;
+    if (!tags.has('pattern') && st.includes('pattern') && hits < 2) s *= 0.35;
+    if (tags.has('light')) s *= sceneStats(sc.id).lum > 0.5 ? 2 : 0.5;
+    if (tags.has('dark')) s *= sceneStats(sc.id).lum < 0.35 ? 1.6 : 0.6;
+    if (used.has(sc.id)) s *= 0.05;
+    return s;
+  };
+
+  for (let n = 0; n < count; n++) {
+    // ١) الخلفية: مشهد مرسوم في الغالب، وأحياناً نمط لوني فقط مع طبقات
+    const usePalette = !tags.has('pattern') && r() < (hasTags ? 0.18 : 0.3);
+    const scene = usePalette ? null : pickWeighted(SCENES, sceneScore, r);
+    if (scene) used.add(scene.id);
+    const sTags = scene ? new Set((SCENE_TAGS[scene.id] || '').split(' ')) : new Set();
+    const all = new Set([...tags, ...sTags]);
+
+    const palettes = PALETTES.filter((p) => {
+      const t = paletteTone(p);
+      return wantLight ? t.light : !t.light;
+    });
+    const warm = WARM_TAGS.some((t) => all.has(t)), cold = COLD_TAGS.some((t) => all.has(t));
+    const palette = pickWeighted(palettes.length ? palettes : PALETTES, (p) => {
+      const t = paletteTone(p);
+      let w = 1;
+      const isWarm = t.hue < 60 || t.hue > 330, isCold = t.hue > 170 && t.hue < 280;
+      if (warm && isWarm) w += 2;
+      if (cold && isCold) w += 2;
+      if (all.has('horror') && (t.hue < 15 || t.hue > 340) && t.sat > 0.4) w += 3;
+      if ((all.has('religious') || all.has('andalus')) && t.hue > 90 && t.hue < 180) w += 2;
+      if (all.has('tech') && t.hue > 100 && t.hue < 190) w += 2;
+      return w;
+    }, r);
+
+    // ٢) منطقة العنوان: الأهدأ في الخلفية، مع شيء من التنوع
+    const stats = scene ? sceneStats(scene.id) : null;
+    const dim = scene ? (all.has('light') ? 0 : 0.05 + r() * 0.2) : 0;
+    const bands = ['top', 'center', 'bottom'];
+    let zone;
+    if (stats) {
+      const ranked = [...bands].sort((a, b) => stats[a].busy - stats[b].busy);
+      zone = r() < 0.65 ? ranked[0] : ranked[1];
+    } else zone = pickWeighted(bands, (b) => (b === 'top' ? 3 : b === 'center' ? 2 : 1), r);
+    const area = stats ? stats[zone] : { lum: paletteTone(palette).light ? 0.8 : 0.15, busy: 0.02 };
+    const areaLum = area.lum * (1 - dim);
+    const darkText = areaLum > 0.55;
+    const busy = area.busy > 0.11;
+
+    // ٣) الخطوط: عنوان حسب المزاج، وفرعي متناسق معه
+    let titlePool = poolFor(GEN_TITLE_FONTS, all, 'modern').filter(fontExists);
+    const fresh = titlePool.filter((f) => !usedFonts.has(f));
+    const titleFont = pickOne(fresh.length ? fresh : titlePool, r);
+    usedFonts.add(titleFont);
+    const cat = getFontMeta(titleFont)?.category;
+    const subPool = cat === 'calligraphy' || cat === 'naskh' ? ['Amiri', 'Tajawal', 'Noto Naskh Arabic', 'Markazi Text'] : cat === 'hand' ? ['Tajawal', 'Playpen Sans Arabic', 'Almarai'] : ['Tajawal', 'Readex Pro', 'IBM Plex Sans Arabic', 'Almarai', 'Noto Sans Arabic'];
+    const subFont = pickOne(subPool.filter(fontExists), r);
+
+    // ٤) اللون والمؤثر
+    const lightCols = ['#fff6e6', '#f6e6c8', '#ffffff', '#f0dfb5', '#eaf2ff'];
+    const darkCols = ['#1a1206', '#14202a', '#2a0f0a', '#111111', '#1a2a3a'];
+    let color = darkText ? pickOne(darkCols, r) : pickOne(lightCols, r);
+    let effects = poolFor(GEN_EFFECTS, all, 'modern');
+    if (darkText) effects = ['none', 'none', 'extrude', 'embossed', 'retro'];
+    const effect = pickOne(effects, r);
+    const glowColor = Object.keys(GEN_GLOW).find((k) => all.has(k)) ? GEN_GLOW[Object.keys(GEN_GLOW).find((k) => all.has(k))] : '#ffd890';
+    if (effect === 'neon') color = '#ffffff';
+    const accent = palette.colors[1];
+
+    // ٥) الحجم والموضع
+    const len = String(sample || 'العنوان').replace(/\s+/g, ' ').trim().length;
+    const fontScale = cat === 'calligraphy' || cat === 'naskh' ? 1.15 : 1;
+    const size = Math.round(Math.max(110, Math.min(175, 190 - len * 3)) * fontScale);
+    const y = zone === 'top' ? 110 + Math.round(r() * 60) : zone === 'center' ? 520 + Math.round(r() * 80) : 980 + Math.round(r() * 60);
+
+    const title = { font: titleFont, weight: closestWeight(titleFont, 900), size, color, effect, y, shadow: !darkText, letterSpacing: 0 };
+    if (effect === 'glow' || effect === 'neon') title.glowColor = glowColor;
+    if (effect === 'extrude' || effect === 'retro' || effect === 'gradient') title.color2 = darkText ? '#c9a04a' : accent;
+
+    // شكل خلف العنوان إذا كانت المنطقة مزدحمة، أو أحياناً للزينة
+    if (busy || r() < 0.22) {
+      const opts = darkText ? ['box', 'plaque', 'torn'] : busy ? ['fade', 'glass', 'bars', 'plaque'] : ['ornament', 'corners', 'ribbon', 'frame', 'plaque', 'fade'];
+      const bg = pickOne(opts, r);
+      const base = darkText ? '#f4ecdc' : scene ? '#0b0a09' : palette.colors[2];
+      Object.assign(title, { bg, bgColor: bg === 'ribbon' ? accent : base, bgStroke: darkText ? '#1a1206' : '#d4af6a', bgOpacity: bg === 'glass' ? 0.6 : 0.88, bgPadding: 26, bgRadius: 6 });
+    } else if (area.busy > 0.08) {
+      Object.assign(title, { ring: true, ringStyle: 'soft', ringColor: darkText ? '#ffffff' : '#000000', ringWidth: 6 });
+    }
+
+    const subtitle = { font: subFont, weight: 400, size: 42, color: darkText ? '#1a1206' : '#e8dcc4', y: zone === 'bottom' ? 1365 : 1340, shadow: !darkText };
+
+    // ٦) الطبقات والإطار
+    const layers = {};
+    if (r() < 0.75) layers.grain = +(0.12 + r() * 0.15).toFixed(2);
+    if (!darkText && r() < 0.5) layers.vignette = 0.4;
+    const L = (tag, id, v) => {
+      if (all.has(tag) && r() < 0.75) layers[id] = v;
+    };
+    L('rain', 'rain', 0.35); L('snow', 'snow', 0.45); L('fire', 'embers', 0.4); L('war', 'embers', 0.3); L('desert', 'dust', 0.35);
+    L('night', 'stars', 0.3); L('space', 'stars', 0.35); L('horror', 'scratches', 0.25); L('horror', 'groundfog', 0.35); L('mystery', 'smoke', 0.3);
+    L('luxury', 'sparkles', 0.25); L('dawn', 'flare', 0.3); L('scifi', 'scanlines', 0.15);
+    if (!scene) {
+      const tex = all.has('classic') || all.has('history') ? 'oldpaper' : all.has('religious') ? 'islamic' : all.has('security') || all.has('war') ? 'topo' : all.has('horror') ? 'grunge' : all.has('luxury') ? 'bokeh' : all.has('modern') ? 'halftone' : 'rays';
+      layers[tex] = 0.35;
+    }
+    let frame;
+    const framePool = poolFor(GEN_FRAMES, all, '');
+    if (framePool.length && r() < 0.35) frame = { style: pickOne(framePool, r), color: darkText ? '#1a1206' : pickOne(['#d4af6a', color, '#e8dcc4'], r), color2: '#111111', width: 4, margin: 34, opacity: 0.9 };
+    if (frame && (frame.style === 'hazard')) frame.color = '#e8c21a';
+    if (frame && frame.style === 'classified') Object.assign(frame, { color: '#b31414', color2: '#f5efe2', margin: 0 });
+    if (frame && frame.style === 'film') Object.assign(frame, { color: '#efe6d4', color2: '#0d0b0a', margin: 0 });
+
+    const category = (GEN_CATEGORY.find(([t]) => all.has(t)) || [null, 'novel'])[1];
+    out.push({
+      id: `gen-${seed}-${n}`,
+      category,
+      name: scene ? scene.label : palette.name,
+      sample: sample || 'العنوان',
+      paletteId: palette.id,
+      background: scene ? { scene: scene.id, dim: +dim.toFixed(2) } : undefined,
+      title,
+      subtitle,
+      layers,
+      frame,
+      textAboveLayers: true,
+      generated: true,
+    });
+  }
+  return out;
+}
+
+// ── قوالبي: تُحفظ في الجهاز ──
+const MY_TPL_KEY = 'cover.myTemplates';
+function loadMyTemplates() {
+  try {
+    const v = JSON.parse(localStorage.getItem(MY_TPL_KEY) || '[]');
+    return Array.isArray(v) ? v : [];
+  } catch {
+    return [];
+  }
+}
+function storeMyTemplates(list) {
+  try {
+    localStorage.setItem(MY_TPL_KEY, JSON.stringify(list.slice(0, 60)));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** يحوّل التصميم الحالي إلى قالب (الصور المرفوعة لا تُحفظ فيه، فقط الخلفيات الجاهزة) */
+function templateFromDoc(doc, name) {
+  const style = (t, keepText) => {
+    if (!t) return undefined;
+    const { text, x, ...rest } = t;
+    return keepText ? { ...rest, text } : rest;
+  };
+  const layers = {};
+  Object.entries(doc.layers || {}).forEach(([k, v]) => {
+    if (v?.enabled) layers[k] = v.opacity;
+  });
+  const bg = doc.background;
+  const tpl = {
+    id: `my-${Date.now()}`,
+    category: 'mine',
+    name: name || 'قالبي',
+    sample: String(doc.texts.title?.text || 'العنوان'),
+    paletteId: doc.paletteId,
+    customPalette: doc.paletteId === 'custom' ? doc.customPalette : undefined,
+    background: bg?.scene ? { scene: bg.scene, dim: bg.dim, paletteMix: bg.paletteMix, blend: bg.blend, hue: bg.hue, sat: bg.sat, bright: bg.bright } : undefined,
+    title: style(doc.texts.title),
+    subtitle: style(doc.texts.subtitle),
+    layers,
+    frame: doc.frame && doc.frame.style && doc.frame.style !== 'none' ? { ...doc.frame, fromTemplate: undefined } : undefined,
+    shapes: (doc.shapes || []).map(({ id, fromTemplate, ...s }) => s),
+    textAboveLayers: !!doc.textAboveLayers,
+    grade: doc.grade?.preset && doc.grade.preset !== 'none' ? doc.grade.preset : undefined,
+    gradeAmount: doc.grade?.amount,
+  };
+  ['tag', 'publisher', 'date'].forEach((k) => {
+    if (doc.texts[k]?.visible) tpl[k] = style(doc.texts[k], true);
+  });
+  return tpl;
+}
+
 // ===== components/tabs/TemplatesTab.jsx =====
 
 
@@ -8410,90 +9472,217 @@ function titleStyle(t) {
   }
 }
 
-function TemplatesTab({ onApplyTemplate, activeTemplateId }) {
-  const [cat, setCat] = useState('all');
-  const [, setFontTick] = useState(0);
-  // تحميل خطوط القوالب لعرض المعاينات بأشكالها الحقيقية
+/** بطاقة قالب: خلفية + عنوان بخطه ومؤثره التقريبي */
+function TemplateCard({ tpl, active, onApply }) {
+  const palette = tpl.customPalette ? tpl.customPalette : getPalette(tpl.paletteId);
+  const category = tpl.category === 'mine' ? 'قوالبي' : TEMPLATE_CATEGORIES.find((c) => c.id === tpl.category)?.label;
+  const sample = String(tpl.sample || 'العنوان');
+  return (
+    <button
+      type="button"
+      onClick={() => onApply(tpl)}
+      className={`group w-full overflow-hidden rounded-xl border text-right transition ${
+        active ? 'border-gold-400 ring-2 ring-gold-400/30' : 'border-white/10 hover:border-gold-500/50'
+      }`}
+    >
+      <div
+        className="relative flex aspect-[2/3] flex-col items-center justify-between overflow-hidden px-2 py-4 text-center"
+        style={{ background: paletteToCss(palette), boxShadow: 'inset 0 0 50px rgba(0,0,0,.6)' }}
+      >
+        {tpl.background?.scene && <TplScene id={tpl.background.scene} />}
+        {tpl.background?.scene && tpl.background.dim > 0 && <div className="pointer-events-none absolute inset-0" style={{ background: `rgba(0,0,0,${tpl.background.dim})` }} />}
+        {tpl.layers?.frame && <div className="pointer-events-none absolute inset-2 rounded-sm border border-gold-400/60" />}
+        {tpl.layers?.thinframe && <div className="pointer-events-none absolute inset-2 border border-white/50" />}
+        {tpl.frame && tpl.frame.style !== 'none' && <div className="pointer-events-none absolute inset-2" style={{ border: `1px solid ${tpl.frame.color}` }} />}
+        {tpl.layers?.torn && <div className="pointer-events-none absolute inset-0" style={{ boxShadow: 'inset 0 0 0 5px #0a0908, inset 0 0 18px 8px rgba(0,0,0,.9)' }} />}
+        {tpl.imageStyle?.backdrop?.shape === 'mihrab' && (
+          <div className="pointer-events-none absolute bottom-0 left-1/2 h-[55%] w-[55%] -translate-x-1/2 rounded-t-[50%] opacity-80" style={{ background: `linear-gradient(${tpl.imageStyle.backdrop.color}, transparent)` }} />
+        )}
+        {tpl.tag?.visible && (
+          <div className="absolute right-2 top-2 bg-stone-300 px-1.5 text-[8px] font-bold text-stone-900">{tpl.tag.text || 'مقال'}</div>
+        )}
+        <div
+          className="relative z-10 whitespace-pre-line text-[20px]"
+          style={{ marginTop: tpl.generated ? `${Math.max(0, Math.min(62, ((tpl.title.y || 0) / 1500) * 100 - 8))}%` : 0 }}
+        >
+          <span style={{ ...titleStyle({ color: '#fff', color2: '#fff', glowColor: '#fff', strokeColor: '#000', strokeWidth: 5, ...tpl.title }), ...bgStyle(tpl.title) }}>
+            {tpl.title.secondColor ? (
+              <>
+                {sample.split('\n')[0]}
+                {'\n'}
+                <span style={{ color: tpl.title.secondColor }}>{sample.split('\n')[1]}</span>
+              </>
+            ) : (
+              sample
+            )}
+          </span>
+        </div>
+        <div className="relative z-10 text-[9px] opacity-80" style={{ fontFamily: `"${tpl.subtitle.font}"`, color: tpl.subtitle.color }}>
+          اسم المؤلف
+        </div>
+      </div>
+      <div className="flex items-center justify-between gap-2 bg-ink-900 px-2.5 py-2">
+        <span className="truncate text-[12px] text-stone-200">{tpl.name}</span>
+        <span className="shrink-0 text-[10px] text-stone-500">{category}</span>
+      </div>
+    </button>
+  );
+}
+
+function useTemplateFonts(list) {
+  const [, setTick] = useState(0);
+  const key = list.map((t) => `${t.title?.font}|${t.subtitle?.font}`).join(',');
   useEffect(() => {
     let alive = true;
-    const fonts = new Set(TEMPLATES.flatMap((t) => [t.title?.font, t.subtitle?.font]).filter(Boolean));
-    fonts.forEach((f) => loadGoogleFont(f).then(() => alive && setFontTick((n) => n + 1)));
+    const fonts = new Set(list.flatMap((t) => [t.title?.font, t.subtitle?.font]).filter(Boolean));
+    fonts.forEach((f) => loadGoogleFont(f).then(() => alive && setTick((n) => n + 1)).catch(() => {}));
     return () => {
       alive = false;
     };
-  }, []);
-  const list = cat === 'all' ? TEMPLATES : TEMPLATES.filter((t) => t.category === cat);
+  }, [key]);
+}
+
+/** مولّد القوالب حسب الوصف */
+function TemplateGenerator({ onApplyTemplate, activeTemplateId, sample, onSave }) {
+  const [desc, setDesc] = useState('');
+  const [results, setResults] = useState([]);
+  const [round, setRound] = useState(0);
+  const [saved, setSaved] = useState({});
+  useTemplateFonts(results);
+  const tags = genTags(desc);
+
+  const generate = (more) => {
+    const avoid = more ? results.map((t) => t.background?.scene).filter(Boolean) : [];
+    const list = generateTemplates(desc, { count: 6, seed: Date.now() + round * 7919, sample, avoid });
+    setResults(list);
+    setRound((n) => n + 1);
+    setSaved({});
+  };
 
   return (
-    <Section title="القوالب الجاهزة" hint="نقرة واحدة تضبط الخطوط والألوان والطبقات — نصوصك وصورك تبقى كما هي، ويمكنك التراجع بزر ↶">
+    <Section title="مولّد القوالب" hint="اكتب وصفاً لكتابك بكلماتك، ويركّب لك المولّد قوالب جديدة من الخلفيات والخطوط والمؤثرات. كل ضغطة تعطي اقتراحات مختلفة.">
+      <textarea
+        rows={2}
+        value={desc}
+        onChange={(e) => setDesc(e.target.value)}
+        placeholder="مثال: رواية رعب في غابة مظلمة، أو كتاب فقه بطابع أندلسي فاخر"
+        className="w-full resize-none rounded-xl border border-white/10 bg-ink-900 px-3 py-2.5 text-base leading-relaxed text-stone-100 outline-none transition focus:border-gold-500/60"
+      />
       <div className="flex flex-wrap gap-1.5">
-        {TEMPLATE_CATEGORIES.map((c) => (
+        {GEN_EXAMPLES.map((ex) => (
           <button
-            key={c.id}
+            key={ex}
             type="button"
-            onClick={() => setCat(c.id)}
-            className={`rounded-full px-3 py-1 text-[12px] transition ${
-              cat === c.id ? 'bg-gold-400 font-bold text-ink-950' : 'border border-white/10 bg-ink-900 text-stone-400 hover:text-stone-200'
-            }`}
+            onClick={() => setDesc(ex)}
+            className="rounded-full border border-white/10 bg-ink-900 px-2.5 py-1 text-[11px] text-stone-400 transition hover:text-stone-200"
           >
-            {c.label}
+            {ex}
           </button>
         ))}
       </div>
+      {desc.trim() && (
+        <p className="text-[11px] text-stone-500">
+          {tags.size ? `فهم المولّد ${tags.size} صفات من وصفك.` : 'لم يتعرّف المولّد على كلمات وصفك، فسيقترح تصاميم متنوعة. جرّب كلمات مثل: رعب، تاريخ، فاخر، صحراء، ليل.'}
+        </p>
+      )}
+      <div className="grid grid-cols-2 gap-2">
+        <Button variant="primary" onClick={() => generate(false)}>
+          ✦ ولّد القوالب
+        </Button>
+        <Button onClick={() => generate(true)} disabled={!results.length}>
+          اقتراحات أخرى
+        </Button>
+      </div>
+      {results.length > 0 && (
+        <div className="grid grid-cols-2 gap-3">
+          {results.map((tpl) => (
+            <div key={tpl.id} className="space-y-2">
+              <TemplateCard tpl={tpl} active={activeTemplateId === tpl.id} onApply={onApplyTemplate} />
+              <button
+                type="button"
+                disabled={!!saved[tpl.id]}
+                onClick={() => {
+                  if (onSave({ ...tpl, id: `my-${Date.now()}`, category: 'mine', generated: true, name: desc.trim().slice(0, 30) || tpl.name })) setSaved((m) => ({ ...m, [tpl.id]: true }));
+                }}
+                className="w-full rounded-lg border border-white/10 bg-ink-900 py-1.5 text-[11.5px] text-stone-300 transition hover:text-gold-200 disabled:opacity-50"
+              >
+                {saved[tpl.id] ? 'حُفظ في قوالبي' : 'احفظ في قوالبي'}
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+    </Section>
+  );
+}
 
-      <div className="grid grid-cols-2 gap-3">
-        {list.map((tpl) => {
-          const palette = tpl.customPalette ? tpl.customPalette : getPalette(tpl.paletteId);
-          const category = TEMPLATE_CATEGORIES.find((c) => c.id === tpl.category)?.label;
-          return (
+function TemplatesTab({ onApplyTemplate, activeTemplateId, sample = '', getDoc, onNotify }) {
+  const [cat, setCat] = useState('all');
+  const [mine, setMine] = useState(loadMyTemplates);
+  const saveMine = (tpl) => {
+    const next = [tpl, ...mine];
+    if (!storeMyTemplates(next)) {
+      onNotify?.('تعذّر الحفظ: مساحة التخزين في الجهاز ممتلئة', 'error');
+      return false;
+    }
+    setMine(next);
+    onNotify?.('حُفظ القالب في «قوالبي»');
+    return true;
+  };
+  const removeMine = (id) => {
+    const next = mine.filter((t) => t.id !== id);
+    storeMyTemplates(next);
+    setMine(next);
+  };
+  const withSample = (t) => ({ ...t, sample: t.category === 'mine' && sample ? sample : t.sample });
+  const list = cat === 'mine' ? mine.map(withSample) : cat === 'all' ? TEMPLATES : TEMPLATES.filter((t) => t.category === cat);
+  useTemplateFonts(list);
+  const cats = [...(mine.length ? [{ id: 'mine', label: `قوالبي (${mine.length})` }] : []), ...TEMPLATE_CATEGORIES];
+
+  return (
+    <>
+      <TemplateGenerator onApplyTemplate={onApplyTemplate} activeTemplateId={activeTemplateId} sample={sample} onSave={saveMine} />
+
+      <Section title="القوالب الجاهزة" hint="نقرة واحدة تضبط الخطوط والألوان والطبقات — نصوصك وصورك تبقى كما هي، ويمكنك التراجع بزر ↶">
+        {getDoc && (
+          <Button onClick={() => saveMine(templateFromDoc(getDoc(), (getDoc().texts.title?.text || 'قالبي').split('\n')[0].slice(0, 30)))} className="w-full">
+            ＋ احفظ تصميمي الحالي كقالب
+          </Button>
+        )}
+        <div className="flex flex-wrap gap-1.5">
+          {cats.map((c) => (
             <button
-              key={tpl.id}
+              key={c.id}
               type="button"
-              onClick={() => onApplyTemplate(tpl)}
-              className={`group overflow-hidden rounded-xl border text-right transition ${
-                activeTemplateId === tpl.id ? 'border-gold-400 ring-2 ring-gold-400/30' : 'border-white/10 hover:border-gold-500/50'
+              onClick={() => setCat(c.id)}
+              className={`rounded-full px-3 py-1 text-[12px] transition ${
+                cat === c.id ? 'bg-gold-400 font-bold text-ink-950' : 'border border-white/10 bg-ink-900 text-stone-400 hover:text-stone-200'
               }`}
             >
-              <div
-                className="relative flex aspect-[2/3] flex-col items-center justify-between overflow-hidden px-2 py-4 text-center"
-                style={{ background: paletteToCss(palette), boxShadow: 'inset 0 0 50px rgba(0,0,0,.6)' }}
-              >
-                {tpl.background?.scene && <TplScene id={tpl.background.scene} />}
-                {tpl.layers?.frame && <div className="pointer-events-none absolute inset-2 rounded-sm border border-gold-400/60" />}
-                {tpl.layers?.thinframe && <div className="pointer-events-none absolute inset-2 border border-white/50" />}
-                {tpl.layers?.torn && <div className="pointer-events-none absolute inset-0" style={{ boxShadow: 'inset 0 0 0 5px #0a0908, inset 0 0 18px 8px rgba(0,0,0,.9)' }} />}
-                {tpl.imageStyle?.backdrop?.shape === 'mihrab' && (
-                  <div className="pointer-events-none absolute bottom-0 left-1/2 h-[55%] w-[55%] -translate-x-1/2 rounded-t-[50%] opacity-80" style={{ background: `linear-gradient(${tpl.imageStyle.backdrop.color}, transparent)` }} />
-                )}
-                {tpl.tag?.visible && (
-                  <div className="absolute right-2 top-2 bg-stone-300 px-1.5 text-[8px] font-bold text-stone-900">{tpl.tag.text || 'مقال'}</div>
-                )}
-                <div className="relative z-10 whitespace-pre-line text-[20px]">
-                  <span style={{ ...titleStyle({ color: '#fff', color2: '#fff', glowColor: '#fff', strokeColor: '#000', strokeWidth: 5, ...tpl.title }), ...bgStyle(tpl.title) }}>
-                    {tpl.title.secondColor ? (
-                      <>
-                        {tpl.sample.split('\n')[0]}
-                        {'\n'}
-                        <span style={{ color: tpl.title.secondColor }}>{tpl.sample.split('\n')[1]}</span>
-                      </>
-                    ) : (
-                      tpl.sample
-                    )}
-                  </span>
-                </div>
-                <div className="relative z-10 text-[9px] opacity-80" style={{ fontFamily: `"${tpl.subtitle.font}"`, color: tpl.subtitle.color }}>
-                  اسم المؤلف
-                </div>
-              </div>
-              <div className="flex items-center justify-between bg-ink-900 px-2.5 py-2">
-                <span className="text-[12px] text-stone-200">{tpl.name}</span>
-                <span className="text-[10px] text-stone-500">{category}</span>
-              </div>
+              {c.label}
             </button>
-          );
-        })}
-      </div>
-    </Section>
+          ))}
+        </div>
+        {cat === 'mine' && <p className="text-[11px] text-stone-500">القوالب المحفوظة تبقى في هذا الجهاز. الصور المرفوعة لا تُحفظ داخل القالب، بل الخلفيات الجاهزة والأنماط فقط.</p>}
+
+        <div className="grid grid-cols-2 gap-3">
+          {list.map((tpl) => (
+            <div key={tpl.id} className="space-y-2">
+              <TemplateCard tpl={tpl} active={activeTemplateId === tpl.id} onApply={onApplyTemplate} />
+              {cat === 'mine' && (
+                <button
+                  type="button"
+                  onClick={() => removeMine(tpl.id)}
+                  className="w-full rounded-lg border border-red-900/50 bg-red-950/30 py-1.5 text-[11.5px] text-red-300"
+                >
+                  حذف من قوالبي
+                </button>
+              )}
+            </div>
+          ))}
+        </div>
+      </Section>
+    </>
   );
 }
 
@@ -9110,7 +10299,7 @@ function LibraryTab({ onAddImage }) {
         error: list.length ? null : mode === 'icons' ? 'لا توجد نتائج — جرّب كلمة إنجليزية (مثل: sword, lion, moon)' : 'لا توجد صور PNG شفافة لهذه الكلمة — جرّب كلمة إنجليزية أخرى',
       });
     } catch (err) {
-      setStatus({ loading: false, error: err.message, adding: null });
+      setStatus({ loading: false, error: friendlyError(err), adding: null });
     }
   };
 
@@ -9138,7 +10327,7 @@ function LibraryTab({ onAddImage }) {
       const credit = `${item.title} — ${item.artist || 'ويكيميديا كومنز'} (${item.license})`;
       await onAddImage(src, { name: item.title, cutout: true, credit });
     } catch (err) {
-      setStatus((s) => ({ ...s, error: err.message }));
+      setStatus((s) => ({ ...s, error: friendlyError(err) }));
     } finally {
       setStatus((s) => ({ ...s, adding: null }));
     }
@@ -9363,6 +10552,7 @@ const SCENE_TABS = [
   { id: 'scenes', label: 'مشاهد' },
   { id: 'security', label: 'أمني وعسكري' },
   { id: 'textures', label: 'أنسجة وفن' },
+  { id: 'pattern', label: 'أنماط هندسية' },
   { id: 'all', label: 'الكل' },
 ];
 
@@ -9371,13 +10561,14 @@ function SceneGallery({ onPick, activeScene }) {
   const [tab, setTab] = useState('scenes');
   const list = SCENES.filter((sc) => {
     if (tab === 'all') return true;
-    if (tab === 'security') return !!sc.cat;
+    if (tab === 'pattern') return sc.cat === 'pattern';
+    if (tab === 'security') return !!sc.cat && sc.cat !== 'pattern';
     if (sc.cat) return false;
     return (tab === 'textures') === TEXTURE_SCENES.has(sc.id);
   });
   return (
     <Section title="خلفيات جاهزة" hint={`${SCENES.length} مشهداً ونسيجاً مرسومة داخل التطبيق — تعمل دون إنترنت، وكل خلفية قابلة للتلوين`}>
-      <div className="grid grid-cols-4 gap-1.5">
+      <div className="grid grid-cols-3 gap-1.5">
         {SCENE_TABS.map((t) => (
           <button
             key={t.id}
@@ -9428,7 +10619,7 @@ function AIGenerator({ onResult }) {
       onResult(url);
       setState({ busy: false, error: null, started: 0 });
     } catch (err) {
-      setState({ busy: false, error: err.message, started: 0 });
+      setState({ busy: false, error: friendlyError(err), started: 0 });
     }
   };
 
@@ -10046,7 +11237,7 @@ function ControlPanel(props) {
             onChangeFrame={props.onChangeFrame}
           />
         )}
-        {tab === 'templates' && <TemplatesTab onApplyTemplate={props.onApplyTemplate} activeTemplateId={props.activeTemplateId} />}
+        {tab === 'templates' && <TemplatesTab onApplyTemplate={props.onApplyTemplate} activeTemplateId={props.activeTemplateId} sample={props.titleText} getDoc={props.getDoc} onNotify={props.onNotify} />}
         {tab === 'typography' && (
           <TypographyTab
             texts={props.texts}
@@ -10232,7 +11423,7 @@ function TopBar({
         </>
       ) : (
         <>
-          <span className="shrink-0 whitespace-nowrap px-1 text-[11.5px] text-stone-500">اضغط عنصراً لتحديده · نقرتان لخصائصه</span>
+          <span className="min-w-0 truncate px-1 text-[11.5px] text-stone-500">اضغط عنصراً لتحديده · نقرتان لخصائصه</span>
           <Btn title={snapping ? 'المحاذاة الذكية مفعّلة' : 'المحاذاة الذكية معطّلة'} onClick={onToggleSnapping} active={snapping}>🧲</Btn>
         </>
       )}
@@ -10869,23 +12060,19 @@ function MockupStudio({ cover, title, onClose, onDone }) {
   const [busy, setBusy] = useState(false);
   const outRef = useRef(null);
 
+  const [shown, setShown] = useState(null);
   useEffect(() => {
     if (!cover) return;
     const id = requestAnimationFrame(() => {
       const c = renderMockup(cover, { kind, backdrop, angle, spread, band, title });
       outRef.current = c;
-      const host = hostRef.current;
-      if (!host) return;
-      c.style.maxWidth = '100%';
-      c.style.maxHeight = '100%';
-      c.style.width = 'auto';
-      c.style.height = 'auto';
       c.style.borderRadius = '12px';
       if (backdrop === 'transparent') c.style.background = 'repeating-conic-gradient(#3a3a3a 0 25%,#262626 0 50%) 0 0/24px 24px';
-      host.replaceChildren(c);
+      setShown(c);
     });
     return () => cancelAnimationFrame(id);
   }, [cover, kind, backdrop, angle, spread, band, title]);
+  useFitCanvas(hostRef, shown);
 
   const download = async () => {
     if (!outRef.current || busy) return;
@@ -10914,7 +12101,9 @@ function MockupStudio({ cover, title, onClose, onDone }) {
         </button>
       </div>
 
-      <div ref={hostRef} className="grid min-h-0 flex-1 place-items-center p-3" />
+      <div className="relative min-h-0 flex-1">
+        <div ref={hostRef} className="absolute inset-0 grid place-items-center" />
+      </div>
 
       <div className="scroll-thin max-h-[42%] shrink-0 space-y-3 overflow-y-auto border-t border-white/5 bg-ink-900/80 p-3">
         <div className="scroll-thin flex gap-2 overflow-x-auto pb-1">
@@ -11082,23 +12271,39 @@ const SLOT_LABELS = { title: 'العنوان', subtitle: 'النص الفرعي'
 const WIZARD_KEY = 'cover-studio-wizard-seen';
 
 /** يعرض لوحة الرسم الجاهزة مباشرة داخل شاشة المشاهدة */
-function PreviewHost({ canvas }) {
-  const ref = useRef(null);
+/** يضع لوحة رسم داخل حاوية ويصغّرها لتتسع كاملة (عرضاً وارتفاعاً) مهما كان حجم الشاشة */
+function useFitCanvas(ref, canvas, pad = 12) {
   useEffect(() => {
     const host = ref.current;
     if (!host || !canvas) return;
-    canvas.style.maxWidth = '100%';
-    canvas.style.maxHeight = '100%';
-    canvas.style.width = 'auto';
-    canvas.style.height = 'auto';
-    canvas.style.objectFit = 'contain';
-    canvas.style.boxShadow = '0 30px 100px rgba(0,0,0,.9)';
-    host.appendChild(canvas);
+    const fit = () => {
+      const w = host.clientWidth - pad * 2, h = host.clientHeight - pad * 2;
+      if (w <= 0 || h <= 0) return;
+      const k = Math.min(w / canvas.width, h / canvas.height);
+      canvas.style.width = `${Math.floor(canvas.width * k)}px`;
+      canvas.style.height = `${Math.floor(canvas.height * k)}px`;
+    };
+    canvas.style.maxWidth = 'none';
+    canvas.style.maxHeight = 'none';
+    canvas.style.position = 'static';
+    host.replaceChildren(canvas);
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(host);
     return () => {
+      ro.disconnect();
       if (canvas.parentNode === host) host.removeChild(canvas);
     };
+  }, [ref, canvas, pad]);
+}
+
+function PreviewHost({ canvas }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (canvas) canvas.style.boxShadow = '0 30px 100px rgba(0,0,0,.9)';
   }, [canvas]);
-  return <div ref={ref} className="grid h-full w-full place-items-center [&>canvas]:max-h-full [&>canvas]:max-w-full" />;
+  useFitCanvas(ref, canvas);
+  return <div ref={ref} className="absolute inset-0 grid place-items-center" />;
 }
 
 function App() {
@@ -11495,7 +12700,7 @@ function App() {
       try {
         setBackground(await generateAIBackground(aiPrompt), { generated: true, suggest: false, quiet: true });
       } catch (err) {
-        flash('تعذّر توليد الخلفية: ' + err.message, 'error');
+        flash('تعذّر توليد الخلفية: ' + friendlyError(err), 'error');
       }
     }
 
@@ -11543,7 +12748,7 @@ function App() {
       setSelection([]);
       flash('تم فتح المشروع');
     } catch (err) {
-      flash(err.message, 'error');
+      flash(friendlyError(err), 'error');
     }
   };
 
@@ -11695,6 +12900,9 @@ function App() {
           textAboveLayers={doc.textAboveLayers}
           onToggleTextAbove={(textAboveLayers) => setDoc((d) => ({ ...d, textAboveLayers }))}
           onApplyTemplate={applyTemplate}
+          titleText={doc.texts.title?.text || ''}
+          getDoc={() => doc}
+          onNotify={flash}
           activeTemplateId={doc.templateId}
         />
 
@@ -11779,7 +12987,7 @@ function App() {
               </button>
             </div>
           </div>
-          <div className="grid min-h-0 flex-1 place-items-center p-3">
+          <div className="relative min-h-0 flex-1">
             <PreviewHost canvas={previewUrl} />
           </div>
         </div>

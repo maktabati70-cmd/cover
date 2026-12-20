@@ -292,5 +292,106 @@
   "weights": [
    400
   ]
+ },
+ {
+  "family": "Ruwudu",
+  "pkg": "ruwudu",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "family": "Noto Sans Arabic",
+  "pkg": "noto-sans-arabic",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Alexandria",
+  "pkg": "alexandria",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Zain",
+  "pkg": "zain",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Beiruti",
+  "pkg": "beiruti",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Rubik",
+  "pkg": "rubik",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Vazirmatn",
+  "pkg": "vazirmatn",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Cairo Play",
+  "pkg": "cairo-play",
+  "weights": [
+   400,
+   700,
+   900
+  ]
+ },
+ {
+  "family": "Handjet",
+  "pkg": "handjet",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "family": "Blaka Hollow",
+  "pkg": "blaka-hollow",
+  "weights": [
+   400
+  ]
+ },
+ {
+  "family": "Blaka Ink",
+  "pkg": "blaka-ink",
+  "weights": [
+   400
+  ]
+ },
+ {
+  "family": "Playpen Sans Arabic",
+  "pkg": "playpen-sans-arabic",
+  "weights": [
+   400,
+   700
+  ]
  }
 ]
