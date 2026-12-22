@@ -12565,7 +12565,7 @@ const CoverCanvas = forwardRef(function CoverCanvas2({ texts, images, shapes = [
     const el = wrapRef.current;
     if (!el) return;
     const doFit = () => {
-      const pad = el.clientWidth < 700 ? 24 : 64;
+      const pad = el.clientWidth < 700 ? 10 : 64;
       setFit(Math.max(0.08, Math.min((el.clientWidth - pad) / COVER_W, (el.clientHeight - pad) / COVER_H)));
     };
     doFit();
@@ -12714,7 +12714,7 @@ const CoverCanvas = forwardRef(function CoverCanvas2({ texts, images, shapes = [
     const target = e.target;
     if (target === target.getStage() || target.name() === "background") onSelect(null);
   };
-  return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { ref: wrapRef, className: "scroll-thin absolute inset-0 overflow-auto" }, /* @__PURE__ */ React.createElement("div", { className: "flex min-h-full min-w-full items-center justify-center p-3 lg:p-8", style: { width: "max-content", height: "max-content" } }, /* @__PURE__ */ React.createElement("div", { className: "shrink-0 shadow-cover", style: { width: COVER_W * scale, height: COVER_H * scale } }, /* @__PURE__ */ React.createElement(
+  return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { ref: wrapRef, className: "scroll-thin absolute inset-0 overflow-auto" }, /* @__PURE__ */ React.createElement("div", { className: "flex min-h-full min-w-full items-center justify-center p-1 lg:p-8", style: { width: "max-content", height: "max-content" } }, /* @__PURE__ */ React.createElement("div", { className: "shrink-0 shadow-cover", style: { width: COVER_W * scale, height: COVER_H * scale } }, /* @__PURE__ */ React.createElement(
     Stage,
     {
       ref: stageRef,
@@ -14457,34 +14457,100 @@ const PANEL_TABS = [
   { id: "logo", label: "\u0627\u0644\u0634\u0639\u0627\u0631", icon: "\u25C8" },
   { id: "elements", label: "\u0627\u0644\u0639\u0646\u0627\u0635\u0631", icon: "\u274F" }
 ];
+const PANEL_MIN = 20;
+const PANEL_MAX = 78;
+const PANEL_DEFAULT = 34;
+const PANEL_TALL = 66;
+function useIsDesktop() {
+  const q = "(min-width: 1024px)";
+  const [d, setD] = useState(() => typeof window !== "undefined" && window.matchMedia(q).matches);
+  useEffect(() => {
+    const m = window.matchMedia(q);
+    const f = () => setD(m.matches);
+    m.addEventListener?.("change", f);
+    return () => m.removeEventListener?.("change", f);
+  }, []);
+  return d;
+}
+function loadPanelHeight() {
+  try {
+    const v = Number(localStorage.getItem("cover.panelH"));
+    if (v >= PANEL_MIN && v <= PANEL_MAX) return v;
+  } catch (e) {
+  }
+  return PANEL_DEFAULT;
+}
 function ControlPanel(props) {
   const [localTab] = useState("templates");
   const tab = props.activeTab || localTab;
   const current = PANEL_TABS.find((t) => t.id === tab);
+  const asideRef = useRef(null);
+  const isDesktop = useIsDesktop();
+  const startDrag = (e) => {
+    if (isDesktop) return;
+    const box = asideRef.current?.parentElement?.getBoundingClientRect();
+    if (!box) return;
+    e.preventDefault();
+    let raf = 0;
+    const move = (ev) => {
+      const pct = Math.max(PANEL_MIN, Math.min(PANEL_MAX, (box.bottom - ev.clientY) / box.height * 100));
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => props.onResize(pct));
+    };
+    const up = () => {
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+      window.removeEventListener("pointercancel", up);
+      props.onResizeEnd?.();
+    };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up);
+  };
   return /* @__PURE__ */ React.createElement(
     "aside",
     {
-      className: `w-full shrink-0 flex-col border-t border-white/10 bg-ink-900 transition-[height] duration-200 lg:flex lg:h-auto lg:w-[380px] lg:border-l lg:border-t-0 lg:border-white/5 ${props.open ? "flex" : "hidden"} ${props.tall ? "h-[68%]" : "h-[44%]"}`
+      ref: asideRef,
+      className: `w-full shrink-0 flex-col border-t border-white/10 bg-ink-900 lg:flex lg:h-auto lg:w-[380px] lg:border-l lg:border-t-0 lg:border-white/5 ${props.open ? "flex" : "hidden"}`,
+      style: isDesktop ? void 0 : { height: `${props.heightPct}%` }
     },
-    /* @__PURE__ */ React.createElement("div", { className: "flex shrink-0 items-center justify-between gap-2 border-b border-white/5 px-3 py-2 lg:px-4 lg:py-3" }, /* @__PURE__ */ React.createElement("div", { className: "flex items-center gap-2 text-[14px] font-bold text-gold-300 lg:text-[15px]" }, /* @__PURE__ */ React.createElement("span", null, current?.icon), current?.label), /* @__PURE__ */ React.createElement("div", { className: "flex items-center gap-1 lg:hidden" }, /* @__PURE__ */ React.createElement(
-      "button",
+    /* @__PURE__ */ React.createElement(
+      "div",
       {
-        type: "button",
-        onClick: props.onToggleTall,
-        className: "rounded-lg px-2.5 py-1 text-[12px] text-stone-400 hover:bg-white/5",
-        title: "\u062A\u0643\u0628\u064A\u0631/\u062A\u0635\u063A\u064A\u0631 \u0627\u0644\u0644\u0648\u062D\u0629"
+        className: "flex shrink-0 touch-none justify-center pb-0.5 lg:hidden",
+        style: { cursor: "row-resize", paddingTop: 6 },
+        onPointerDown: startDrag,
+        title: "\u0627\u0633\u062D\u0628 \u0644\u062A\u063A\u064A\u064A\u0631 \u062D\u062C\u0645 \u0627\u0644\u0644\u0648\u062D\u0629"
       },
-      props.tall ? "\u2B07 \u062A\u0635\u063A\u064A\u0631" : "\u2B06 \u062A\u0643\u0628\u064A\u0631"
-    ), /* @__PURE__ */ React.createElement(
-      "button",
+      /* @__PURE__ */ React.createElement("span", { className: "w-12 rounded-full", style: { height: 4, background: "rgba(255,255,255,0.25)" } })
+    ),
+    /* @__PURE__ */ React.createElement(
+      "div",
       {
-        type: "button",
-        onClick: props.onClose,
-        className: "rounded-lg px-2.5 py-1 text-[12px] text-stone-400 hover:bg-white/5",
-        title: "\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u0644\u0648\u062D\u0629"
+        className: "flex shrink-0 touch-none items-center justify-between gap-2 border-b border-white/5 px-3 pb-0.5 lg:px-4 lg:py-3",
+        onPointerDown: (e) => !e.target.closest("button") && startDrag(e)
       },
-      "\u2715"
-    ))),
+      /* @__PURE__ */ React.createElement("div", { className: "flex items-center gap-2 text-[14px] font-bold text-gold-300 lg:text-[15px]" }, /* @__PURE__ */ React.createElement("span", null, current?.icon), current?.label),
+      /* @__PURE__ */ React.createElement("div", { className: "flex items-center gap-1 lg:hidden" }, /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          onClick: props.onToggleTall,
+          className: "rounded-lg px-2.5 py-1 text-[12px] text-stone-400 hover:bg-white/5",
+          title: "\u062A\u0643\u0628\u064A\u0631/\u062A\u0635\u063A\u064A\u0631 \u0627\u0644\u0644\u0648\u062D\u0629"
+        },
+        props.heightPct > 50 ? "\u2B07 \u062A\u0635\u063A\u064A\u0631" : "\u2B06 \u062A\u0643\u0628\u064A\u0631"
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          onClick: props.onClose,
+          className: "rounded-lg px-2.5 py-1 text-[12px] text-stone-400 hover:bg-white/5",
+          title: "\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u0644\u0648\u062D\u0629"
+        },
+        "\u2715"
+      ))
+    ),
     /* @__PURE__ */ React.createElement("div", { className: "scroll-thin min-h-0 flex-1 space-y-4 overflow-y-auto p-3 lg:p-4" }, tab === "elements" && /* @__PURE__ */ React.createElement(
       ElementsTab,
       {
@@ -15204,7 +15270,13 @@ function App() {
     }
   });
   const [panelOpen, setPanelOpen] = useState(false);
-  const [panelTall, setPanelTall] = useState(false);
+  const [panelH, setPanelH] = useState(loadPanelHeight);
+  const savePanelH = (v) => {
+    try {
+      localStorage.setItem("cover.panelH", String(Math.round(v)));
+    } catch (e) {
+    }
+  };
   const [multiSelect, setMultiSelect] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [previewUrl, setPreviewUrl] = useState(null);
@@ -15662,8 +15734,14 @@ function App() {
     {
       open: panelOpen,
       onClose: () => setPanelOpen(false),
-      tall: panelTall,
-      onToggleTall: () => setPanelTall((v) => !v),
+      heightPct: panelH,
+      onResize: setPanelH,
+      onResizeEnd: () => setPanelH((v) => (savePanelH(v), v)),
+      onToggleTall: () => setPanelH((v) => {
+        const n = v > 50 ? PANEL_DEFAULT : PANEL_TALL;
+        savePanelH(n);
+        return n;
+      }),
       texts: doc.texts,
       onChangeText: updateText,
       images: doc.images,
