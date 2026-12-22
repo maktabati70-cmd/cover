@@ -3753,6 +3753,217 @@ const TEMPLATES = [
     shapes: [{ kind: "octagonFrame", x: 500, y: 720, width: 760, height: 760, stroke: "#d4af6a", strokeWidth: 4 }],
     textAboveLayers: true
   },
+  // ── الإصدار 3.2: قوالب رسمية كلاسيكية على الخلفيات الجديدة ──
+  {
+    id: "c32-navy-cloth",
+    category: "formal",
+    name: "\u062A\u062C\u0644\u064A\u062F \u0643\u062D\u0644\u064A",
+    sample: "\u0623\u0635\u0648\u0644 \u0627\u0644\u0641\u0642\u0647",
+    paletteId: "royal-navy",
+    background: { scene: "clothNavy", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 125, color: "#eadcb8", effect: "gold", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 400, size: 42, color: "#cfc4a8", y: 1290 },
+    shapes: [{ kind: "starDivider", x: 500, y: 470, width: 420, height: 46, fill: "#cfb27a", stroke: "#cfb27a" }, { kind: "starDivider", x: 500, y: 890, width: 420, height: 46, fill: "#cfb27a", stroke: "#cfb27a" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-burgundy-cloth",
+    category: "formal",
+    name: "\u062A\u062C\u0644\u064A\u062F \u0639\u0646\u0651\u0627\u0628\u064A",
+    sample: "\u062F\u064A\u0648\u0627\u0646 \u0627\u0644\u0639\u0631\u0628",
+    paletteId: "burgundy",
+    background: { scene: "clothBurgundy", dim: 0 },
+    title: { font: "Aref Ruqaa", weight: 700, size: 135, color: "#f4dea8", effect: "goldFoil", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 700, size: 44, color: "#efd9a8", y: 1280 },
+    shapes: [{ kind: "divider", x: 500, y: 470, width: 400, height: 40, fill: "#cfa65a", stroke: "#cfa65a" }, { kind: "divider", x: 500, y: 900, width: 400, height: 40, fill: "#cfa65a", stroke: "#cfa65a" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-green-cloth",
+    category: "formal",
+    name: "\u062A\u062C\u0644\u064A\u062F \u0623\u062E\u0636\u0631",
+    sample: "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0623\u0645\u0645",
+    paletteId: "emerald-night",
+    background: { scene: "clothGreen", dim: 0 },
+    title: { font: "El Messiri", weight: 700, size: 125, color: "#f0dcae", effect: "gold", y: 560, shadow: true },
+    subtitle: { font: "El Messiri", weight: 400, size: 42, color: "#e2d4ae", y: 1230 },
+    shapes: [{ kind: "seal", x: 500, y: 360, width: 150, height: 150, fill: "#c9a45c", stroke: "#c9a45c", opacity: 0.9 }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-leather",
+    category: "formal",
+    name: "\u062C\u0644\u062F \u0645\u0630\u0647\u0651\u0628",
+    sample: "\u0643\u0646\u0648\u0632 \u0627\u0644\u062A\u0631\u0627\u062B",
+    paletteId: "coffee",
+    background: { scene: "leatherGilt", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 130, color: "#f6e2b0", effect: "goldFoil", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 700, size: 44, color: "#ead2a0", y: 1270 },
+    shapes: [{ kind: "starDivider", x: 500, y: 900, width: 380, height: 46, fill: "#d2aa5e", stroke: "#d2aa5e" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-ebru",
+    category: "formal",
+    name: "\u0648\u0631\u0642 \u0645\u062C\u0632\u0651\u0639",
+    sample: "\u0631\u0633\u0627\u0626\u0644 \u0627\u0644\u0623\u062F\u0628\u0627\u0621",
+    paletteId: "paper-cream",
+    background: { scene: "ebru", dim: 0.12 },
+    title: { font: "Amiri", weight: 700, size: 115, color: "#1c2440", effect: "none", y: 580, shadow: false, bg: "plaque", bgColor: "#f3ead6", bgStroke: "#7a5a20", bgOpacity: 0.97, bgPadding: 40 },
+    subtitle: { font: "Amiri", weight: 700, size: 40, color: "#1c2440", y: 1290, shadow: false, bg: "box", bgColor: "#f3ead6", bgOpacity: 0.95, bgPadding: 18, bgRadius: 4 },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-damask",
+    category: "formal",
+    name: "\u062F\u0627\u0645\u0627\u0633\u0643",
+    sample: "\u0642\u0635\u0627\u0626\u062F \u0645\u062E\u062A\u0627\u0631\u0629",
+    paletteId: "wine",
+    background: { scene: "damask", dim: 0.1 },
+    title: { font: "Aref Ruqaa", weight: 700, size: 140, color: "#f2d9a0", effect: "gold", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 400, size: 44, color: "#ecd0b0", y: 1290 },
+    frame: { style: "double", color: "#d4af6a", width: 4, margin: 44 },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-guilloche",
+    category: "formal",
+    name: "\u0646\u0642\u0634 \u0627\u0644\u0634\u0647\u0627\u062F\u0627\u062A",
+    sample: "\u062F\u0644\u064A\u0644 \u0627\u0644\u0645\u0648\u0638\u0641",
+    paletteId: "mint-light",
+    background: { scene: "guilloche", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 115, color: "#123d30", effect: "none", y: 600, shadow: false },
+    subtitle: { font: "Amiri", weight: 400, size: 40, color: "#2a4a3e", y: 1130, shadow: false },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-certificate",
+    category: "formal",
+    name: "\u0625\u0637\u0627\u0631 \u0634\u0647\u0627\u062F\u0629",
+    sample: "\u0648\u062B\u064A\u0642\u0629 \u0627\u0644\u062A\u0623\u0633\u064A\u0633",
+    paletteId: "paper-cream",
+    background: { scene: "certificate", dim: 0 },
+    title: { font: "Aref Ruqaa", weight: 700, size: 125, color: "#5a3a10", effect: "none", y: 500, shadow: false },
+    subtitle: { font: "Amiri", weight: 400, size: 42, color: "#4a3a20", y: 1210, shadow: false },
+    shapes: [{ kind: "starDivider", x: 500, y: 420, width: 400, height: 46, fill: "#8a6a2a", stroke: "#8a6a2a" }, { kind: "starDivider", x: 500, y: 800, width: 400, height: 46, fill: "#8a6a2a", stroke: "#8a6a2a" }, { kind: "seal", x: 500, y: 1020, width: 150, height: 150, fill: "#8a6a2a", stroke: "#8a6a2a", opacity: 0.85 }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-pinstripe",
+    category: "formal",
+    name: "\u0642\u0645\u0627\u0634 \u0645\u0642\u0644\u0651\u0645",
+    sample: "\u0627\u0644\u0625\u062F\u0627\u0631\u0629 \u0627\u0644\u062A\u0646\u0641\u064A\u0630\u064A\u0629",
+    paletteId: "gunmetal",
+    background: { scene: "pinstripe", dim: 0.1 },
+    title: { font: "IBM Plex Sans Arabic", weight: 700, size: 115, color: "#ffffff", effect: "none", y: 580, shadow: true },
+    subtitle: { font: "IBM Plex Sans Arabic", weight: 400, size: 40, color: "#c8ccd2", y: 1300 },
+    shapes: [{ kind: "rect", x: 500, y: 490, width: 260, height: 6, fill: "#c9a45c" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-tweed",
+    category: "formal",
+    name: "\u062A\u0648\u064A\u062F \u0635\u0648\u0641\u064A",
+    sample: "\u0645\u0630\u0643\u0631\u0627\u062A \u0631\u062D\u0627\u0644\u0629",
+    paletteId: "mocha",
+    background: { scene: "tweed", dim: 0 },
+    title: { font: "Markazi Text", weight: 700, size: 120, color: "#f3e8d2", effect: "none", y: 580, shadow: false, bg: "plaque", bgColor: "#2a2018", bgStroke: "#c9a45c", bgOpacity: 0.93, bgPadding: 36 },
+    subtitle: { font: "Markazi Text", weight: 400, size: 42, color: "#efe2c8", y: 1300, shadow: false, bg: "box", bgColor: "#2a2018", bgOpacity: 0.88, bgPadding: 16, bgRadius: 4 },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-mahogany",
+    category: "formal",
+    name: "\u062E\u0634\u0628 \u0645\u0627\u0647\u0648\u062C\u0646\u064A",
+    sample: "\u0633\u062C\u0644 \u0627\u0644\u0639\u0627\u0626\u0644\u0629",
+    paletteId: "burnt-clay",
+    background: { scene: "mahogany", dim: 0 },
+    title: { font: "El Messiri", weight: 700, size: 120, color: "#f2d89a", effect: "gold", y: 600, shadow: true },
+    subtitle: { font: "El Messiri", weight: 400, size: 42, color: "#ead2a8", y: 1240 },
+    shapes: [{ kind: "divider", x: 500, y: 510, width: 380, height: 40, fill: "#d4af6a", stroke: "#d4af6a" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-moire",
+    category: "formal",
+    name: "\u062D\u0631\u064A\u0631 \u0645\u0645\u0648\u0651\u062C",
+    sample: "\u062E\u0637\u0628 \u0648\u0645\u062D\u0627\u0636\u0631\u0627\u062A",
+    paletteId: "steel-mist",
+    background: { scene: "moire", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 125, color: "#e8eef8", effect: "silver", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 400, size: 42, color: "#d8dee8", y: 1290 },
+    shapes: [{ kind: "starDivider", x: 500, y: 470, width: 420, height: 46, fill: "#c8d0dc", stroke: "#c8d0dc" }, { kind: "starDivider", x: 500, y: 890, width: 420, height: 46, fill: "#c8d0dc", stroke: "#c8d0dc" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-laid",
+    category: "formal",
+    name: "\u0648\u0631\u0642 \u0641\u0627\u062E\u0631",
+    sample: "\u0645\u0642\u0627\u0644\u0627\u062A \u0641\u064A \u0627\u0644\u0641\u0643\u0631",
+    paletteId: "ivory",
+    background: { scene: "laidPaper", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 120, color: "#1e2a3a", effect: "none", y: 520, shadow: false },
+    subtitle: { font: "Amiri", weight: 400, size: 40, color: "#3a3a3a", y: 1270, shadow: false },
+    frame: { style: "line", color: "#1e2a3a", width: 2, margin: 70 },
+    shapes: [{ kind: "divider", x: 500, y: 440, width: 380, height: 36, fill: "#1e2a3a", stroke: "#1e2a3a" }, { kind: "divider", x: 500, y: 820, width: 380, height: 36, fill: "#1e2a3a", stroke: "#1e2a3a" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-wax",
+    category: "formal",
+    name: "\u062E\u062A\u0645 \u0634\u0645\u0639\u064A",
+    sample: "\u0627\u0644\u0639\u0647\u062F \u0648\u0627\u0644\u0645\u064A\u062B\u0627\u0642",
+    paletteId: "paper-cream",
+    background: { scene: "waxSeal", dim: 0 },
+    title: { font: "Aref Ruqaa", weight: 700, size: 130, color: "#3a1010", effect: "none", y: 360, shadow: false },
+    subtitle: { font: "Amiri", weight: 400, size: 40, color: "#3a2a20", y: 780, shadow: false },
+    shapes: [{ kind: "divider", x: 500, y: 700, width: 360, height: 36, fill: "#7a1c1c", stroke: "#7a1c1c" }],
+    textAboveLayers: true
+  },
+  {
+    id: "c32-acanthus",
+    category: "formal",
+    name: "\u0632\u062E\u0631\u0641\u0629 \u0646\u0628\u0627\u062A\u064A\u0629",
+    sample: "\u0631\u0648\u0627\u0626\u0639 \u0627\u0644\u0623\u062F\u0628",
+    paletteId: "pine",
+    background: { scene: "acanthus", dim: 0 },
+    title: { font: "Aref Ruqaa", weight: 700, size: 130, color: "#f0d9a0", effect: "gold", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 400, size: 42, color: "#e0c890", y: 1e3 },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-bands",
+    category: "formal",
+    name: "\u0623\u0634\u0631\u0637\u0629 \u0643\u0644\u0627\u0633\u064A\u0643\u064A\u0629",
+    sample: "\u0643\u0644\u0627\u0633\u064A\u0643\u064A\u0627\u062A \u0627\u0644\u0631\u0648\u0627\u064A\u0629",
+    paletteId: "paper-cream",
+    background: { scene: "classicBands", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 115, color: "#3a0d10", effect: "none", y: 560, shadow: false },
+    subtitle: { font: "Amiri", weight: 700, size: 42, color: "#f3e6cf", y: 1280, shadow: false },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-navy-gold",
+    category: "formal",
+    name: "\u0643\u062D\u0644\u064A \u0648\u062E\u0637\u0648\u0637 \u0630\u0647\u0628\u064A\u0629",
+    sample: "\u0627\u0644\u062A\u0642\u0631\u064A\u0631 \u0627\u0644\u0633\u0646\u0648\u064A",
+    paletteId: "royal-navy",
+    background: { scene: "navyGoldRule", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 125, color: "#f0dfb5", effect: "gold", y: 560, shadow: true },
+    subtitle: { font: "Amiri", weight: 400, size: 42, color: "#d8c8a0", y: 1240 },
+    textAboveLayers: true
+  },
+  {
+    id: "c32-stone",
+    category: "formal",
+    name: "\u062D\u062C\u0631 \u0645\u0646\u0642\u0648\u0634",
+    sample: "\u0646\u0642\u0648\u0634 \u0627\u0644\u062D\u0636\u0627\u0631\u0629",
+    paletteId: "sand-light",
+    background: { scene: "stoneEngraved", dim: 0 },
+    title: { font: "Amiri", weight: 700, size: 95, color: "#3a342a", effect: "engraved", y: 580, shadow: false },
+    subtitle: { font: "Amiri", weight: 400, size: 40, color: "#4a4236", y: 1220, shadow: false },
+    textAboveLayers: true
+  },
   {
     id: "s-topsecret",
     category: "security",
@@ -5662,6 +5873,116 @@ function camo(ctx2, w, h, r, cols) {
       ctx2.fill();
     }
   }
+}
+function clSpeck(ctx2, w, h, r, density, rgb, maxA, size = 1.4) {
+  const k = w / 1e3, n = Math.round(density * (w / 1e3) * (h / 1500));
+  for (let i = 0; i < n; i++) {
+    ctx2.fillStyle = `rgba(${rgb},${r() * maxA})`;
+    ctx2.fillRect(r() * w, r() * h, size * k + 0.5, size * k + 0.5);
+  }
+}
+function clVignette(ctx2, w, h, a = 0.5, inner = 0.3) {
+  const g = ctx2.createRadialGradient(w / 2, h / 2, h * inner, w / 2, h / 2, h * 0.8);
+  g.addColorStop(0, "rgba(0,0,0,0)");
+  g.addColorStop(1, `rgba(0,0,0,${a})`);
+  ctx2.fillStyle = g;
+  ctx2.fillRect(0, 0, w, h);
+}
+function clCloth(ctx2, w, h, r, base, dark, light) {
+  ctx2.fillStyle = base;
+  ctx2.fillRect(0, 0, w, h);
+  const step = Math.max(1.5, 3 * (w / 1e3));
+  for (let y = 0; y < h; y += step) {
+    ctx2.fillStyle = r() < 0.5 ? `rgba(${dark},${0.08 + r() * 0.14})` : `rgba(${light},${0.03 + r() * 0.06})`;
+    ctx2.fillRect(0, y, w, step * 0.5);
+  }
+  for (let x = 0; x < w; x += step) {
+    ctx2.fillStyle = r() < 0.5 ? `rgba(${dark},${0.06 + r() * 0.1})` : `rgba(${light},${0.02 + r() * 0.05})`;
+    ctx2.fillRect(x, 0, step * 0.5, h);
+  }
+  for (let i = 0; i < 40; i++) glow(ctx2, r() * w, r() * h, w * (0.08 + r() * 0.2), `rgba(${r() < 0.5 ? dark : light},0.06)`);
+  clSpeck(ctx2, w, h, r, 5e3, dark, 0.25);
+}
+function clBlind(ctx2, w, h, m, k, dark, light) {
+  ctx2.lineWidth = 2.5 * k;
+  ctx2.strokeStyle = `rgba(${dark},0.55)`;
+  ctx2.strokeRect(m + 1.5 * k, m + 1.5 * k, w - 2 * m, h - 2 * m);
+  ctx2.strokeStyle = `rgba(${light},0.22)`;
+  ctx2.strokeRect(m - 1.5 * k, m - 1.5 * k, w - 2 * m, h - 2 * m);
+}
+function clFleuron(ctx2, x, y, s, rot, color) {
+  ctx2.save();
+  ctx2.translate(x, y);
+  ctx2.rotate(rot);
+  ctx2.fillStyle = color;
+  ctx2.strokeStyle = color;
+  ctx2.lineWidth = Math.max(1, s * 0.05);
+  ctx2.beginPath();
+  ctx2.moveTo(0, 0);
+  ctx2.bezierCurveTo(s * 0.4, s * 0.08, s * 0.6, s * 0.35, s * 0.62, s * 0.62);
+  ctx2.bezierCurveTo(s * 0.35, s * 0.6, s * 0.08, s * 0.4, 0, 0);
+  ctx2.fill();
+  [[1, 0], [0, 1]].forEach(([ax, ay]) => {
+    const ex = ax * s * 0.78 + ay * s * 0.12, ey = ay * s * 0.78 + ax * s * 0.12;
+    ctx2.beginPath();
+    ctx2.moveTo(0, 0);
+    ctx2.quadraticCurveTo(ax * s * 0.5 - ay * s * 0.04, ay * s * 0.5 - ax * s * 0.04, ex, ey);
+    ctx2.stroke();
+    ctx2.beginPath();
+    ctx2.arc(ex + ay * s * 0.07, ey + ax * s * 0.07, s * 0.08, 0, S_TAU);
+    ctx2.stroke();
+  });
+  ctx2.beginPath();
+  ctx2.arc(s * 0.72, s * 0.72, s * 0.05, 0, S_TAU);
+  ctx2.fill();
+  ctx2.restore();
+}
+function clGiltFrame(ctx2, w, h, k, color, m, fleuron = 60) {
+  ctx2.strokeStyle = color;
+  ctx2.lineWidth = 3.5 * k;
+  ctx2.strokeRect(m, m, w - 2 * m, h - 2 * m);
+  ctx2.lineWidth = 1.4 * k;
+  const i = m + 14 * k;
+  ctx2.strokeRect(i, i, w - 2 * i, h - 2 * i);
+  if (!fleuron) return;
+  const s = fleuron * k, j = i + 8 * k;
+  clFleuron(ctx2, j, j, s, 0, color);
+  clFleuron(ctx2, w - j, j, s, Math.PI / 2, color);
+  clFleuron(ctx2, w - j, h - j, s, Math.PI, color);
+  clFleuron(ctx2, j, h - j, s, -Math.PI / 2, color);
+}
+function clBevel(ctx2, x, y, w, h, d, raised, lightA = 0.18, darkA = 0.4) {
+  const L = `rgba(255,255,255,${lightA})`, D = `rgba(0,0,0,${darkA})`;
+  const quad = (pts, c) => {
+    ctx2.fillStyle = c;
+    ctx2.beginPath();
+    pts.forEach(([a, b], n) => n ? ctx2.lineTo(a, b) : ctx2.moveTo(a, b));
+    ctx2.closePath();
+    ctx2.fill();
+  };
+  quad([[x, y], [x + w, y], [x + w - d, y + d], [x + d, y + d]], raised ? L : D);
+  quad([[x, y], [x + d, y + d], [x + d, y + h - d], [x, y + h]], raised ? L : D);
+  quad([[x, y + h], [x + d, y + h - d], [x + w - d, y + h - d], [x + w, y + h]], raised ? D : L);
+  quad([[x + w, y], [x + w, y + h], [x + w - d, y + h - d], [x + w - d, y + d]], raised ? D : L);
+}
+function clPaper(ctx2, w, h, r, top, bottom) {
+  vGrad(ctx2, w, h, [[0, top], [1, bottom]]);
+  for (let i = 0; i < 30; i++) glow(ctx2, r() * w, r() * h, w * (0.1 + r() * 0.25), `rgba(${r() < 0.5 ? "120,90,40" : "255,255,245"},0.05)`);
+  clSpeck(ctx2, w, h, r, 2500, "90,70,40", 0.18, 1.2);
+  const g = ctx2.createRadialGradient(w / 2, h / 2, h * 0.35, w / 2, h / 2, h * 0.85);
+  g.addColorStop(0, "rgba(0,0,0,0)");
+  g.addColorStop(1, "rgba(110,80,30,0.22)");
+  ctx2.fillStyle = g;
+  ctx2.fillRect(0, 0, w, h);
+}
+function clSpiral(ctx2, cx, cy, R, dir, turns = 1.6) {
+  ctx2.beginPath();
+  for (let t = 0; t <= 1; t += 0.02) {
+    const a = dir * t * turns * S_TAU, rr = R * (1 - t * 0.85);
+    const x = cx + Math.cos(a) * rr, y = cy + Math.sin(a) * rr;
+    t ? ctx2.lineTo(x, y) : ctx2.moveTo(x, y);
+  }
+  ctx2.stroke();
 }
 const SCENES = [
   {
@@ -9885,6 +10206,572 @@ const SCENES = [
         }
       }
     }
+  },
+  // ── الإصدار 3.2: خلفيات رسمية كلاسيكية للكتب والمقالات ──
+  {
+    id: "clothNavy",
+    label: "\u0642\u0645\u0627\u0634 \u062A\u062C\u0644\u064A\u062F \u0643\u062D\u0644\u064A",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clCloth(ctx2, w, h, r, "#1c2a4a", "5,10,25", "160,180,220");
+      clVignette(ctx2, w, h, 0.45);
+      clBlind(ctx2, w, h, 60 * k, k, "0,0,0", "150,170,210");
+      clBlind(ctx2, w, h, 78 * k, k, "0,0,0", "150,170,210");
+    }
+  },
+  {
+    id: "clothBurgundy",
+    label: "\u0642\u0645\u0627\u0634 \u062A\u062C\u0644\u064A\u062F \u0639\u0646\u0651\u0627\u0628\u064A",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clCloth(ctx2, w, h, r, "#5a1620", "30,3,8", "230,160,160");
+      clVignette(ctx2, w, h, 0.5);
+      clGiltFrame(ctx2, w, h, k, "#cfa65a", 52 * k, 58);
+    }
+  },
+  {
+    id: "clothGreen",
+    label: "\u0642\u0645\u0627\u0634 \u062A\u062C\u0644\u064A\u062F \u0623\u062E\u0636\u0631",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clCloth(ctx2, w, h, r, "#1f3d2c", "4,18,10", "170,210,180");
+      clVignette(ctx2, w, h, 0.45);
+      ctx2.fillStyle = "#c9a45c";
+      [100, h / k - 100].forEach((y) => {
+        ctx2.fillRect(0, (y - 12) * k, w, 4 * k);
+        ctx2.fillRect(0, (y + 8) * k, w, 4 * k);
+        ctx2.fillRect(0, (y - 3) * k, w, 1.5 * k);
+      });
+    }
+  },
+  {
+    id: "leatherGilt",
+    label: "\u062C\u0644\u062F \u0645\u0630\u0647\u0651\u0628",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#4a2418"], [1, "#2a120a"]]);
+      for (let i = 0; i < 70; i++) glow(ctx2, r() * w, r() * h, (60 + r() * 180) * k, `rgba(${r() < 0.5 ? "20,6,2" : "120,62,36"},0.22)`);
+      clSpeck(ctx2, w, h, r, 14e3, "0,0,0", 0.25, 1.6);
+      clSpeck(ctx2, w, h, r, 3e3, "200,140,90", 0.08, 1.6);
+      clVignette(ctx2, w, h, 0.6, 0.25);
+      const gold = "#d2aa5e";
+      clGiltFrame(ctx2, w, h, k, gold, 44 * k, 70);
+      ctx2.fillStyle = gold;
+      const m = 34 * k;
+      for (let x = 60 * k; x < w - 50 * k; x += 16 * k) {
+        ctx2.beginPath();
+        ctx2.arc(x, m, 2.2 * k, 0, S_TAU);
+        ctx2.arc(x, h - m, 2.2 * k, 0, S_TAU);
+        ctx2.fill();
+      }
+      for (let y = 60 * k; y < h - 50 * k; y += 16 * k) {
+        ctx2.beginPath();
+        ctx2.arc(m, y, 2.2 * k, 0, S_TAU);
+        ctx2.arc(w - m, y, 2.2 * k, 0, S_TAU);
+        ctx2.fill();
+      }
+      [[w / 2, 82 * k], [w / 2, h - 82 * k]].forEach(([x, y]) => {
+        ctx2.beginPath();
+        ctx2.moveTo(x, y - 14 * k);
+        ctx2.lineTo(x + 26 * k, y);
+        ctx2.lineTo(x, y + 14 * k);
+        ctx2.lineTo(x - 26 * k, y);
+        ctx2.closePath();
+        ctx2.fill();
+      });
+    }
+  },
+  {
+    id: "ebru",
+    label: "\u0648\u0631\u0642 \u0645\u062C\u0632\u0651\u0639 (\u0625\u0628\u0631\u0648)",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const img = ctx2.createImageData(w, h), d = img.data;
+      const pal = [[44, 58, 92], [232, 222, 198], [142, 74, 58], [66, 112, 116], [188, 156, 98], [222, 210, 184]];
+      const N = 30, ph = r() * 6, ph2 = r() * 6;
+      for (let y = 0; y < h; y++) {
+        const v0 = y / h, s1 = 0.045 * Math.sin(v0 * S_TAU * 5 + ph);
+        for (let x = 0; x < w; x++) {
+          let u = x / w + s1;
+          const v = v0 + 0.035 * Math.sin(u * S_TAU * 9 + ph2);
+          u += 0.03 * Math.sin(v * S_TAU * 11) + 0.012 * Math.sin(v * S_TAU * 37);
+          const t = u * N + 0.7 * Math.sin(v * S_TAU * 2 + ph);
+          const i = Math.floor(t), f = t - i;
+          const c = pal[(i % 6 + 6) % 6];
+          const e = f < 0.04 || f > 0.98 ? 0.7 : 0.97 - 0.1 * Math.abs(f - 0.5);
+          const o = (y * w + x) * 4;
+          d[o] = c[0] * e;
+          d[o + 1] = c[1] * e;
+          d[o + 2] = c[2] * e;
+          d[o + 3] = 255;
+        }
+      }
+      ctx2.putImageData(img, 0, 0);
+      clSpeck(ctx2, w, h, r, 3e3, "0,0,0", 0.12);
+      clVignette(ctx2, w, h, 0.35);
+    }
+  },
+  {
+    id: "damask",
+    label: "\u062F\u0627\u0645\u0627\u0633\u0643",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#45152a"], [1, "#2a0b18"]]);
+      const motif = (cx, cy, s) => {
+        ctx2.save();
+        ctx2.translate(cx, cy);
+        [1, -1].forEach((sx) => {
+          ctx2.save();
+          ctx2.scale(sx, 1);
+          ctx2.beginPath();
+          ctx2.moveTo(0, -s);
+          ctx2.bezierCurveTo(s * 0.5, -s * 0.7, s * 0.62, -s * 0.2, s * 0.25, 0);
+          ctx2.bezierCurveTo(s * 0.62, s * 0.2, s * 0.5, s * 0.7, 0, s);
+          ctx2.lineTo(0, s * 0.72);
+          ctx2.bezierCurveTo(s * 0.3, s * 0.5, s * 0.36, s * 0.2, s * 0.1, 0);
+          ctx2.bezierCurveTo(s * 0.36, -s * 0.2, s * 0.3, -s * 0.5, 0, -s * 0.72);
+          ctx2.closePath();
+          ctx2.fill();
+          ctx2.beginPath();
+          ctx2.ellipse(s * 0.5, -s * 0.5, s * 0.18, s * 0.07, -0.8, 0, S_TAU);
+          ctx2.fill();
+          ctx2.beginPath();
+          ctx2.ellipse(s * 0.5, s * 0.5, s * 0.18, s * 0.07, 0.8, 0, S_TAU);
+          ctx2.fill();
+          ctx2.beginPath();
+          ctx2.ellipse(s * 0.42, 0, s * 0.14, s * 0.05, 0, 0, S_TAU);
+          ctx2.fill();
+          ctx2.restore();
+        });
+        ctx2.beginPath();
+        ctx2.moveTo(0, -s * 0.35);
+        ctx2.lineTo(s * 0.12, 0);
+        ctx2.lineTo(0, s * 0.35);
+        ctx2.lineTo(-s * 0.12, 0);
+        ctx2.closePath();
+        ctx2.fill();
+        ctx2.restore();
+      };
+      ctx2.fillStyle = "rgba(214,130,150,0.16)";
+      const dx = 240 * k, dy = 320 * k;
+      for (let row = -1, y = 0; y < h + dy; row++, y += dy / 2) {
+        for (let x = row % 2 ? dx / 2 : 0; x < w + dx; x += dx) motif(x, y, (row % 2 ? 70 : 120) * k);
+      }
+      const g = ctx2.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, "rgba(255,220,230,0.08)");
+      g.addColorStop(0.5, "rgba(0,0,0,0)");
+      g.addColorStop(1, "rgba(0,0,0,0.2)");
+      ctx2.fillStyle = g;
+      ctx2.fillRect(0, 0, w, h);
+      clSpeck(ctx2, w, h, r, 4e3, "0,0,0", 0.15);
+      clVignette(ctx2, w, h, 0.5);
+    }
+  },
+  {
+    id: "guilloche",
+    label: "\u0646\u0642\u0634 \u0627\u0644\u0634\u0647\u0627\u062F\u0627\u062A",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#eef2e6"], [1, "#dde6d4"]]);
+      clSpeck(ctx2, w, h, r, 1500, "40,70,50", 0.1);
+      ctx2.lineWidth = 1 * k;
+      ctx2.strokeStyle = "rgba(30,90,70,0.07)";
+      const cx = w / 2, cy = h * 0.47, R = 330 * k;
+      for (let j = 0; j < 48; j++) {
+        ctx2.save();
+        ctx2.translate(cx, cy);
+        ctx2.rotate(j / 48 * Math.PI);
+        ctx2.beginPath();
+        ctx2.ellipse(0, 0, R, R * 0.38, 0, 0, S_TAU);
+        ctx2.stroke();
+        ctx2.restore();
+      }
+      const band = (y0, y1) => {
+        const mid = (y0 + y1) / 2, A = (y1 - y0) / 2;
+        for (let i = 0; i < 14; i++) {
+          [0, Math.PI].forEach((p) => {
+            ctx2.strokeStyle = `rgba(30,90,70,${p ? 0.28 : 0.4})`;
+            ctx2.beginPath();
+            for (let x = 0; x <= w; x += 4 * k) {
+              const y = mid + A * Math.sin(x / w * S_TAU * 7 + p + i * 0.22) * (0.4 + i / 23);
+              x ? ctx2.lineTo(x, y) : ctx2.moveTo(x, y);
+            }
+            ctx2.stroke();
+          });
+        }
+        ctx2.fillStyle = "rgba(30,90,70,0.55)";
+        ctx2.fillRect(0, y0 - 8 * k, w, 2 * k);
+        ctx2.fillRect(0, y1 + 6 * k, w, 2 * k);
+      };
+      band(80 * k, 190 * k);
+      band(h - 190 * k, h - 80 * k);
+      ctx2.strokeStyle = "rgba(30,90,70,0.5)";
+      ctx2.lineWidth = 2 * k;
+      ctx2.strokeRect(30 * k, 30 * k, w - 60 * k, h - 60 * k);
+    }
+  },
+  {
+    id: "certificate",
+    label: "\u0625\u0637\u0627\u0631 \u0634\u0647\u0627\u062F\u0629",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clPaper(ctx2, w, h, r, "#f6eed9", "#ecdfc2");
+      const col = "rgba(122,88,32,0.8)";
+      const m = 44 * k, t = 22 * k;
+      ctx2.strokeStyle = col;
+      ctx2.lineWidth = 1.6 * k;
+      const wave = (horiz, fixed, from, to) => {
+        [0, Math.PI].forEach((p) => {
+          ctx2.beginPath();
+          for (let s = from; s <= to; s += 3 * k) {
+            const o = fixed + t * 0.5 * Math.sin(s / k * 0.12 + p);
+            horiz ? s === from ? ctx2.moveTo(s, o) : ctx2.lineTo(s, o) : s === from ? ctx2.moveTo(o, s) : ctx2.lineTo(o, s);
+          }
+          ctx2.stroke();
+        });
+      };
+      wave(true, m + t / 2, m, w - m);
+      wave(true, h - m - t / 2, m, w - m);
+      wave(false, m + t / 2, m, h - m);
+      wave(false, w - m - t / 2, m, h - m);
+      ctx2.lineWidth = 2.5 * k;
+      ctx2.strokeRect(m - 6 * k, m - 6 * k, w - 2 * m + 12 * k, h - 2 * m + 12 * k);
+      ctx2.lineWidth = 1.2 * k;
+      ctx2.strokeRect(m + t + 10 * k, m + t + 10 * k, w - 2 * (m + t + 10 * k), h - 2 * (m + t + 10 * k));
+      ctx2.strokeRect(m + t + 18 * k, m + t + 18 * k, w - 2 * (m + t + 18 * k), h - 2 * (m + t + 18 * k));
+      const j = m + t + 30 * k;
+      clFleuron(ctx2, j, j, 70 * k, 0, col);
+      clFleuron(ctx2, w - j, j, 70 * k, Math.PI / 2, col);
+      clFleuron(ctx2, w - j, h - j, 70 * k, Math.PI, col);
+      clFleuron(ctx2, j, h - j, 70 * k, -Math.PI / 2, col);
+    }
+  },
+  {
+    id: "pinstripe",
+    label: "\u0642\u0645\u0627\u0634 \u0645\u0642\u0644\u0651\u0645",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#2c3036"], [1, "#1b1e22"]]);
+      clSpeck(ctx2, w, h, r, 22e3, "0,0,0", 0.3, 1.3);
+      clSpeck(ctx2, w, h, r, 9e3, "200,205,215", 0.07, 1.3);
+      ctx2.lineWidth = 1.6 * k;
+      for (let x = 18 * k; x < w; x += 38 * k) {
+        for (let y = 0; y < h; y += 6 * k) {
+          ctx2.strokeStyle = `rgba(215,218,225,${0.18 + r() * 0.22})`;
+          ctx2.beginPath();
+          ctx2.moveTo(x + (r() - 0.5) * k, y);
+          ctx2.lineTo(x + (r() - 0.5) * k, y + 5 * k);
+          ctx2.stroke();
+        }
+      }
+      glow(ctx2, w * 0.3, h * 0.2, w * 0.9, "rgba(255,255,255,0.05)");
+      clVignette(ctx2, w, h, 0.5);
+    }
+  },
+  {
+    id: "tweed",
+    label: "\u062A\u0648\u064A\u062F \u0635\u0648\u0641\u064A",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      ctx2.fillStyle = "#5a4a38";
+      ctx2.fillRect(0, 0, w, h);
+      const cw = 36 * k, cols = ["rgba(120,100,74,", "rgba(70,56,40,", "rgba(150,128,96,", "rgba(40,32,24,"];
+      ctx2.lineWidth = 2.4 * k;
+      for (let c = 0, x = 0; x < w; c++, x += cw) {
+        const dir = c % 2 ? 1 : -1;
+        for (let y = -cw; y < h + cw; y += 5 * k) {
+          ctx2.strokeStyle = cols[Math.floor(r() * 4)] + (0.5 + r() * 0.5) + ")";
+          ctx2.beginPath();
+          ctx2.moveTo(x, y);
+          ctx2.lineTo(x + cw, y + dir * cw * 0.55);
+          ctx2.stroke();
+        }
+      }
+      clSpeck(ctx2, w, h, r, 1200, "160,60,40", 0.5, 2);
+      clSpeck(ctx2, w, h, r, 900, "60,110,110", 0.45, 2);
+      clVignette(ctx2, w, h, 0.5);
+    }
+  },
+  {
+    id: "mahogany",
+    label: "\u062E\u0634\u0628 \u0645\u0627\u0647\u0648\u062C\u0646\u064A \u0645\u0635\u0642\u0648\u0644",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#4e1c10"], [1, "#2e0e07"]]);
+      for (let i = 0; i < 140; i++) {
+        const x0 = r() * w, f = 0.5 + r() * 2, ph = r() * 6, A = (8 + r() * 30) * k;
+        ctx2.strokeStyle = r() < 0.6 ? `rgba(20,4,0,${0.15 + r() * 0.25})` : `rgba(170,80,45,${0.06 + r() * 0.1})`;
+        ctx2.lineWidth = (0.8 + r() * 3) * k;
+        ctx2.beginPath();
+        for (let y = 0; y <= h; y += 20 * k) {
+          const x = x0 + A * Math.sin(y / h * S_TAU * f + ph);
+          y ? ctx2.lineTo(x, y) : ctx2.moveTo(x, y);
+        }
+        ctx2.stroke();
+      }
+      const m = 90 * k;
+      ctx2.fillStyle = "rgba(255,190,140,0.05)";
+      ctx2.fillRect(m + 20 * k, m + 20 * k, w - 2 * m - 40 * k, h - 2 * m - 40 * k);
+      clBevel(ctx2, m, m, w - 2 * m, h - 2 * m, 20 * k, true, 0.12, 0.45);
+      const g = ctx2.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, "rgba(255,220,190,0.1)");
+      g.addColorStop(0.45, "rgba(255,255,255,0)");
+      g.addColorStop(1, "rgba(0,0,0,0.25)");
+      ctx2.fillStyle = g;
+      ctx2.fillRect(0, 0, w, h);
+    }
+  },
+  {
+    id: "moire",
+    label: "\u062D\u0631\u064A\u0631 \u0645\u0645\u0648\u0651\u062C",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#33415c"], [1, "#1a2234"]]);
+      ctx2.lineWidth = 3 * k;
+      [[1.3, 0.05, 7], [1.7, 0.035, 7.4]].forEach(([f, sh, gap]) => {
+        ctx2.strokeStyle = "rgba(220,230,250,0.05)";
+        for (let i = -20; i < h / (gap * k) + 20; i++) {
+          ctx2.beginPath();
+          for (let x = 0; x <= w; x += 10 * k) {
+            const y = i * gap * k + 40 * k * Math.sin(x / w * S_TAU * f + i * sh);
+            x ? ctx2.lineTo(x, y) : ctx2.moveTo(x, y);
+          }
+          ctx2.stroke();
+        }
+      });
+      glow(ctx2, w * 0.25, h * 0.2, w * 0.8, "rgba(230,240,255,0.1)");
+      clVignette(ctx2, w, h, 0.5);
+    }
+  },
+  {
+    id: "laidPaper",
+    label: "\u0648\u0631\u0642 \u0645\u0636\u0644\u0651\u0639 \u0641\u0627\u062E\u0631",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clPaper(ctx2, w, h, r, "#f5eedf", "#ece2cc");
+      for (let y = 0; y < h; y += 3.2 * k) {
+        ctx2.fillStyle = `rgba(110,90,50,${0.03 + r() * 0.025})`;
+        ctx2.fillRect(0, y, w, 1 * k + 0.3);
+      }
+      for (let x = 30 * k; x < w; x += 72 * k) {
+        ctx2.fillStyle = "rgba(110,90,50,0.07)";
+        ctx2.fillRect(x, 0, 2 * k + 0.3, h);
+      }
+      ctx2.lineWidth = 0.8 * k;
+      for (let i = 0; i < 160; i++) {
+        ctx2.strokeStyle = `rgba(100,80,50,${0.04 + r() * 0.06})`;
+        const x = r() * w, y = r() * h, L = (8 + r() * 20) * k;
+        ctx2.beginPath();
+        ctx2.moveTo(x, y);
+        ctx2.quadraticCurveTo(x + L * 0.5, y + (r() - 0.5) * L, x + L, y + (r() - 0.5) * L * 0.5);
+        ctx2.stroke();
+      }
+    }
+  },
+  {
+    id: "waxSeal",
+    label: "\u0648\u0631\u0642\u0629 \u0648\u062E\u062A\u0645 \u0634\u0645\u0639\u064A",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clPaper(ctx2, w, h, r, "#f4ead3", "#e7d7b6");
+      ctx2.strokeStyle = "rgba(90,60,30,0.55)";
+      ctx2.lineWidth = 2 * k;
+      ctx2.strokeRect(56 * k, 56 * k, w - 112 * k, h - 112 * k);
+      ctx2.lineWidth = 0.8 * k;
+      ctx2.strokeRect(66 * k, 66 * k, w - 132 * k, h - 132 * k);
+      const cx = w / 2, cy = h * 0.8, R = 92 * k;
+      ctx2.fillStyle = "#7d0f18";
+      [[-1, 0.42], [1, -0.42]].forEach(([s, a]) => {
+        ctx2.save();
+        ctx2.translate(cx + s * 30 * k, cy + 40 * k);
+        ctx2.rotate(a);
+        ctx2.beginPath();
+        ctx2.moveTo(-26 * k, 0);
+        ctx2.lineTo(26 * k, 0);
+        ctx2.lineTo(26 * k, 210 * k);
+        ctx2.lineTo(0, 185 * k);
+        ctx2.lineTo(-26 * k, 210 * k);
+        ctx2.closePath();
+        ctx2.fill();
+        ctx2.fillStyle = "rgba(0,0,0,0.25)";
+        ctx2.fillRect(-26 * k, 0, 8 * k, 205 * k);
+        ctx2.fillStyle = "#7d0f18";
+        ctx2.restore();
+      });
+      ctx2.save();
+      ctx2.shadowColor = "rgba(60,20,10,0.45)";
+      ctx2.shadowBlur = 18 * k;
+      ctx2.shadowOffsetY = 6 * k;
+      const g = ctx2.createRadialGradient(cx - R * 0.3, cy - R * 0.3, R * 0.1, cx, cy, R * 1.2);
+      g.addColorStop(0, "#c02a30");
+      g.addColorStop(1, "#5a0810");
+      ctx2.fillStyle = g;
+      ctx2.beginPath();
+      for (let i = 0; i <= 20; i++) {
+        const a = i / 20 * S_TAU, rr = R * (1 + (i % 20 ? (r() - 0.3) * 0.16 : 0));
+        i ? ctx2.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr) : ctx2.moveTo(cx + rr, cy);
+      }
+      ctx2.closePath();
+      ctx2.fill();
+      ctx2.restore();
+      ctx2.lineWidth = 4 * k;
+      ctx2.strokeStyle = "rgba(40,0,5,0.5)";
+      ctx2.beginPath();
+      ctx2.arc(cx + 1.5 * k, cy + 1.5 * k, R * 0.68, 0, S_TAU);
+      ctx2.stroke();
+      ctx2.strokeStyle = "rgba(255,170,170,0.3)";
+      ctx2.beginPath();
+      ctx2.arc(cx - 1.5 * k, cy - 1.5 * k, R * 0.68, 0, S_TAU);
+      ctx2.stroke();
+      ctx2.lineWidth = 3 * k;
+      ctx2.strokeStyle = "rgba(60,0,8,0.55)";
+      ctx2.beginPath();
+      for (let i = 0; i < 16; i++) {
+        const a = i / 16 * S_TAU - Math.PI / 2, rr = i % 2 ? R * 0.22 : R * 0.48;
+        i ? ctx2.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr) : ctx2.moveTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr);
+      }
+      ctx2.closePath();
+      ctx2.stroke();
+    }
+  },
+  {
+    id: "acanthus",
+    label: "\u0632\u062E\u0631\u0641\u0629 \u0646\u0628\u0627\u062A\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643\u064A\u0629",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#142a1d"], [1, "#0a160f"]]);
+      clSpeck(ctx2, w, h, r, 5e3, "0,0,0", 0.2);
+      glow(ctx2, w / 2, h / 2, w * 0.7, "rgba(120,160,120,0.08)");
+      const gold = "#c9a45c";
+      const vine = (y0, flip) => {
+        ctx2.strokeStyle = gold;
+        ctx2.fillStyle = gold;
+        ctx2.lineWidth = 3 * k;
+        const A = 46 * k, L = 250 * k;
+        ctx2.beginPath();
+        for (let x = 0; x <= w; x += 5 * k) {
+          const y = y0 + A * Math.sin(x / L * S_TAU);
+          x ? ctx2.lineTo(x, y) : ctx2.moveTo(x, y);
+        }
+        ctx2.stroke();
+        ctx2.lineWidth = 2.2 * k;
+        for (let x = L / 4, n = 0; x < w + L; x += L / 2, n++) {
+          const s = n % 2 ? 1 : -1, cy = y0 + s * A;
+          clSpiral(ctx2, x, cy + s * 38 * k, 34 * k, s);
+          ctx2.save();
+          ctx2.translate(x - 40 * k, cy);
+          ctx2.rotate(s * -0.6);
+          ctx2.beginPath();
+          ctx2.ellipse(0, 0, 30 * k, 9 * k, 0, 0, S_TAU);
+          ctx2.fill();
+          ctx2.restore();
+          ctx2.save();
+          ctx2.translate(x + 40 * k, cy);
+          ctx2.rotate(s * 0.6);
+          ctx2.beginPath();
+          ctx2.ellipse(0, 0, 30 * k, 9 * k, 0, 0, S_TAU);
+          ctx2.fill();
+          ctx2.restore();
+        }
+        ctx2.fillRect(0, y0 - (flip ? -1 : 1) * 110 * k, w, 3 * k);
+        ctx2.fillRect(0, y0 - (flip ? -1 : 1) * 120 * k, w, 1.2 * k);
+      };
+      vine(200 * k, false);
+      vine(h - 200 * k, true);
+    }
+  },
+  {
+    id: "classicBands",
+    label: "\u0623\u0634\u0631\u0637\u0629 \u0643\u0644\u0627\u0633\u064A\u0643\u064A\u0629",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      clPaper(ctx2, w, h, r, "#f1e7d0", "#e8dbbd");
+      const top = h * 0.3, bot = h * 0.78;
+      ctx2.fillStyle = "#6e1a1f";
+      ctx2.fillRect(0, 0, w, top);
+      ctx2.fillRect(0, bot, w, h - bot);
+      clSpeck(ctx2, w, top, r, 2500, "0,0,0", 0.2);
+      ctx2.save();
+      ctx2.translate(0, bot);
+      clSpeck(ctx2, w, h - bot, r, 2e3, "0,0,0", 0.2);
+      ctx2.restore();
+      ctx2.fillStyle = "#e9d9b6";
+      ctx2.fillRect(0, top - 22 * k, w, 3 * k);
+      ctx2.fillRect(0, bot + 19 * k, w, 3 * k);
+      ctx2.fillStyle = "rgba(110,26,31,0.8)";
+      ctx2.fillRect(0, top + 14 * k, w, 2 * k);
+      ctx2.fillRect(0, bot - 16 * k, w, 2 * k);
+    }
+  },
+  {
+    id: "navyGoldRule",
+    label: "\u0643\u062D\u0644\u064A \u0628\u062E\u0637\u0648\u0637 \u0630\u0647\u0628\u064A\u0629",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#162545"], [1, "#0b1428"]]);
+      clSpeck(ctx2, w, h, r, 6e3, "0,0,0", 0.2);
+      glow(ctx2, w * 0.2, h * 0.12, w * 0.9, "rgba(160,190,255,0.08)");
+      const gold = "#d4af6a";
+      ctx2.fillStyle = gold;
+      [0.27, 0.73].forEach((f) => {
+        const y = h * f;
+        ctx2.fillRect(w * 0.14, y - 5 * k, w * 0.72, 2.5 * k);
+        ctx2.fillRect(w * 0.14, y + 3 * k, w * 0.72, 1.2 * k);
+        ctx2.beginPath();
+        ctx2.moveTo(w / 2, y - 14 * k);
+        ctx2.lineTo(w / 2 + 14 * k, y);
+        ctx2.lineTo(w / 2, y + 14 * k);
+        ctx2.lineTo(w / 2 - 14 * k, y);
+        ctx2.closePath();
+        ctx2.fill();
+      });
+      ctx2.strokeStyle = gold;
+      ctx2.lineWidth = 3 * k;
+      const m = 50 * k, L = 100 * k;
+      [[m, m, 1, 1], [w - m, m, -1, 1], [w - m, h - m, -1, -1], [m, h - m, 1, -1]].forEach(([x, y, sx, sy]) => {
+        ctx2.beginPath();
+        ctx2.moveTo(x + sx * L, y);
+        ctx2.lineTo(x, y);
+        ctx2.lineTo(x, y + sy * L);
+        ctx2.stroke();
+      });
+    }
+  },
+  {
+    id: "stoneEngraved",
+    label: "\u062D\u062C\u0631 \u0645\u0646\u0642\u0648\u0634",
+    cat: "classic",
+    draw(ctx2, w, h, r) {
+      const k = w / 1e3;
+      vGrad(ctx2, w, h, [[0, "#ddd6c6"], [1, "#c9c0ad"]]);
+      for (let i = 0; i < 80; i++) glow(ctx2, r() * w, r() * h, (40 + r() * 160) * k, `rgba(${r() < 0.5 ? "120,110,90" : "250,246,236"},0.12)`);
+      clSpeck(ctx2, w, h, r, 16e3, "80,70,55", 0.3, 1.3);
+      clSpeck(ctx2, w, h, r, 4e3, "255,255,250", 0.25, 1.3);
+      const x = 110 * k, y = 400 * k, pw = w - 220 * k, ph = 720 * k;
+      clBevel(ctx2, x, y, pw, ph, 16 * k, false, 0.45, 0.3);
+      ctx2.strokeStyle = "rgba(70,60,45,0.4)";
+      ctx2.lineWidth = 2 * k;
+      ctx2.strokeRect(x + 34 * k, y + 34 * k, pw - 68 * k, ph - 68 * k);
+      ctx2.strokeStyle = "rgba(255,255,250,0.5)";
+      ctx2.strokeRect(x + 36 * k, y + 36 * k, pw - 68 * k, ph - 68 * k);
+      clVignette(ctx2, w, h, 0.25);
+    }
   }
 ];
 const sceneCache = /* @__PURE__ */ new Map();
@@ -11950,6 +12837,24 @@ function stemMatch(form, stem) {
   return form.startsWith(stem) && form.length - stem.length <= 3;
 }
 const SCENE_TAGS = {
+  clothNavy: "classic formal essay research religious minimal",
+  clothBurgundy: "classic formal luxury poetry history",
+  clothGreen: "classic formal history religious",
+  leatherGilt: "classic luxury history religious",
+  ebru: "classic poetry history essay",
+  damask: "classic luxury romance poetry",
+  guilloche: "formal light minimal research",
+  certificate: "formal classic light history",
+  pinstripe: "formal modern minimal selfdev",
+  tweed: "classic essay history adventure",
+  mahogany: "classic history luxury",
+  moire: "formal luxury calm minimal",
+  laidPaper: "formal light minimal essay calm",
+  waxSeal: "classic history light romance",
+  acanthus: "classic luxury poetry history",
+  classicBands: "classic light novel essay",
+  navyGoldRule: "formal classic minimal research",
+  stoneEngraved: "classic history ruins light",
   mountains: "mountain dawn calm novel poetry",
   dunes: "desert night history religious",
   city: "city night modern crime novel",
@@ -12405,6 +13310,115 @@ function templateFromDoc(doc, name) {
     if (doc.texts[k]?.visible) tpl[k] = style(doc.texts[k], true);
   });
   return tpl;
+}
+function Carousel({ items, index, onIndex, renderItem, getKey, onActivate, cardWidth = 118, cardHeight = 177, caption }) {
+  const n = items.length;
+  const drag = useRef(null);
+  const [dx, setDx] = useState(0);
+  if (!n) return null;
+  const i0 = (index % n + n) % n;
+  const go = (d) => onIndex(((i0 + d) % n + n) % n, d);
+  const offsets = n >= 5 ? [-2, -1, 0, 1, 2] : n === 4 ? [-1, 0, 1, 2] : n === 3 ? [-1, 0, 1] : n === 2 ? [0, 1] : [0];
+  const step = cardWidth * 0.78;
+  const onDown = (e) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, on: false, moved: false };
+  };
+  const onMove = (e) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    const mx = e.clientX - d.x, my = e.clientY - d.y;
+    if (!d.on) {
+      if (Math.abs(my) > 10 && Math.abs(my) > Math.abs(mx)) {
+        drag.current = null;
+        return;
+      }
+      if (Math.abs(mx) < 8) return;
+      d.on = true;
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch (err) {
+      }
+    }
+    d.moved = true;
+    setDx(mx);
+  };
+  const onUp = (e) => {
+    const d = drag.current;
+    drag.current = null;
+    if (!d || !d.on) return;
+    e.preventDefault();
+    const moved = dx;
+    setDx(0);
+    if (Math.abs(moved) > 28) {
+      const steps = Math.max(1, Math.min(3, Math.round(Math.abs(moved) / step)));
+      go(moved > 0 ? steps : -steps);
+    }
+    const stop = (ev) => {
+      ev.stopPropagation();
+      ev.preventDefault();
+    };
+    window.addEventListener("click", stop, { capture: true, once: true });
+    setTimeout(() => window.removeEventListener("click", stop, { capture: true }), 0);
+  };
+  return /* @__PURE__ */ React.createElement("div", { className: "select-none" }, /* @__PURE__ */ React.createElement(
+    "div",
+    {
+      className: "relative overflow-hidden",
+      style: { height: cardHeight + 14, touchAction: "pan-y", perspective: "900px" },
+      onPointerDown: onDown,
+      onPointerMove: onMove,
+      onPointerUp: onUp,
+      onPointerCancel: () => {
+        drag.current = null;
+        setDx(0);
+      }
+    },
+    offsets.map((d) => {
+      const i = ((i0 + d) % n + n) % n;
+      const item = items[i];
+      const a = Math.abs(d);
+      const shift = -d * step + dx;
+      const scale = d === 0 ? 1 : a === 1 ? 0.8 : 0.66;
+      return /* @__PURE__ */ React.createElement(
+        "div",
+        {
+          key: getKey(item),
+          role: "button",
+          tabIndex: -1,
+          onClick: () => d === 0 ? onActivate?.(item, i) : go(d),
+          className: "absolute cursor-pointer overflow-hidden rounded-xl border bg-ink-900",
+          style: {
+            width: cardWidth,
+            height: cardHeight,
+            top: 6,
+            left: "50%",
+            marginLeft: -cardWidth / 2,
+            transform: `translateX(${shift}px) scale(${scale}) rotateY(${d * 22}deg)`,
+            opacity: a === 0 ? 1 : a === 1 ? 0.72 : 0.3,
+            zIndex: 10 - a,
+            transition: dx ? "none" : "transform .32s cubic-bezier(.2,.8,.2,1), opacity .32s",
+            borderColor: d === 0 ? "#d4af6a" : "rgba(255,255,255,.1)",
+            boxShadow: d === 0 ? "0 10px 30px rgba(0,0,0,.55), 0 0 0 2px rgba(212,175,106,.25)" : "none"
+          }
+        },
+        renderItem(item, d === 0)
+      );
+    }),
+    n > 1 && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => go(-1), "aria-label": "\u0627\u0644\u0633\u0627\u0628\u0642", style: { right: 0, zIndex: 20 }, className: "absolute top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-white/10 bg-ink-950 text-stone-200" }, "\u203A"), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => go(1), "aria-label": "\u0627\u0644\u062A\u0627\u0644\u064A", style: { left: 0, zIndex: 20 }, className: "absolute top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-white/10 bg-ink-950 text-stone-200" }, "\u2039"))
+  ), /* @__PURE__ */ React.createElement("div", { className: "mt-1 flex items-center justify-between gap-2 text-[11.5px]" }, /* @__PURE__ */ React.createElement("span", { className: "min-w-0 truncate text-stone-200" }, caption ? caption(items[i0], i0) : ""), /* @__PURE__ */ React.createElement("span", { className: "shrink-0 tabular-nums text-stone-500", dir: "ltr" }, i0 + 1, " / ", n)));
+}
+function ChipStrip({ items, value, onChange }) {
+  return /* @__PURE__ */ React.createElement("div", { className: "scroll-thin flex gap-1.5 overflow-x-auto pb-1" }, items.map((t) => /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      key: t.id,
+      type: "button",
+      onClick: () => onChange(t.id),
+      className: `shrink-0 rounded-full px-3 py-1 text-[12px] transition ${value === t.id ? "bg-gold-400 font-bold text-ink-950" : "border border-white/10 bg-ink-900 text-stone-400"}`
+    },
+    t.label
+  )));
 }
 const GOLD_CSS = "linear-gradient(180deg,#fff4c8 0%,#e6c46a 30%,#9c7426 50%,#f2d47c 62%,#b8892f 85%,#76531a 100%)";
 function TplScene({ id }) {
@@ -12866,6 +13880,7 @@ function LibraryTab({ onAddImage }) {
   const [query, setQuery] = useState("");
   const [color, setColor] = useState("#d4af6a");
   const [results, setResults] = useState([]);
+  const [pick, setPick] = useState(0);
   const [status, setStatus] = useState({ loading: false, error: null, adding: null });
   const suggestions = mode === "icons" ? ICON_SUGGESTIONS : PNG_SUGGESTIONS;
   const search = async (q) => {
@@ -12875,6 +13890,7 @@ function LibraryTab({ onAddImage }) {
     try {
       const list = mode === "icons" ? await searchIcons(term) : await searchTransparentPNG(term, (done, total) => setStatus((st) => ({ ...st, progress: `\u0641\u062D\u0635 \u0627\u0644\u0634\u0641\u0627\u0641\u064A\u0629 ${done}/${total}` })));
       setResults(list);
+      setPick(0);
       setStatus({
         loading: false,
         adding: null,
@@ -12939,7 +13955,7 @@ function LibraryTab({ onAddImage }) {
       }
     ),
     /* @__PURE__ */ React.createElement("button", { type: "submit", className: "rounded-xl bg-gold-400 px-4 text-sm font-bold text-ink-950 hover:bg-gold-300" }, "\u0628\u062D\u062B")
-  ), /* @__PURE__ */ React.createElement("div", { className: "flex flex-wrap gap-1.5" }, suggestions.map(([ar, en]) => /* @__PURE__ */ React.createElement(
+  ), /* @__PURE__ */ React.createElement("div", { className: "scroll-thin flex gap-1.5 overflow-x-auto pb-1" }, suggestions.map(([ar, en]) => /* @__PURE__ */ React.createElement(
     "button",
     {
       key: en,
@@ -12948,35 +13964,27 @@ function LibraryTab({ onAddImage }) {
         setQuery(ar);
         search(en);
       },
-      className: "rounded-full border border-white/10 bg-ink-900 px-2.5 py-1 text-[11px] text-stone-400 transition hover:border-gold-500/50 hover:text-gold-200"
+      className: "shrink-0 rounded-full border border-white/10 bg-ink-900 px-2.5 py-1 text-[11px] text-stone-400 transition hover:border-gold-500/50 hover:text-gold-200"
     },
     ar
-  ))), mode === "icons" && /* @__PURE__ */ React.createElement(ColorField, { label: "\u0644\u0648\u0646 \u0627\u0644\u0623\u064A\u0642\u0648\u0646\u0629", value: color, onChange: setColor }), status.loading && /* @__PURE__ */ React.createElement("p", { className: "text-[12px] text-stone-400" }, status.progress || "\u062C\u0627\u0631\u064D \u0627\u0644\u0628\u062D\u062B\u2026"), status.error && /* @__PURE__ */ React.createElement("p", { className: "text-[12px] text-red-300" }, status.error)), results.length > 0 && /* @__PURE__ */ React.createElement(Section, { title: `\u0627\u0644\u0646\u062A\u0627\u0626\u062C (${results.length})`, hint: mode === "icons" ? "\u0627\u0636\u063A\u0637 \u0639\u0644\u0649 \u0623\u064A \u0639\u0646\u0635\u0631 \u0644\u0625\u0636\u0627\u0641\u062A\u0647 \u0625\u0644\u0649 \u0627\u0644\u063A\u0644\u0627\u0641" : "\u0635\u0648\u0631 PNG \u0634\u0641\u0627\u0641\u0629 \u0641\u0642\u0637 (\u0641\u064F\u062D\u0635\u062A \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B) \u2014 \u0627\u0636\u063A\u0637 \u0644\u0625\u0636\u0627\u0641\u062A\u0647\u0627" }, mode === "icons" ? /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-6 gap-1.5" }, results.map((name) => /* @__PURE__ */ React.createElement(
-    "button",
+  ))), mode === "icons" && /* @__PURE__ */ React.createElement(ColorField, { label: "\u0644\u0648\u0646 \u0627\u0644\u0623\u064A\u0642\u0648\u0646\u0629", value: color, onChange: setColor }), status.loading && /* @__PURE__ */ React.createElement("p", { className: "text-[12px] text-stone-400" }, status.progress || "\u062C\u0627\u0631\u064D \u0627\u0644\u0628\u062D\u062B\u2026"), status.error && /* @__PURE__ */ React.createElement("p", { className: "text-[12px] text-red-300" }, status.error)), results.length > 0 && /* @__PURE__ */ React.createElement(Section, { title: `\u0627\u0644\u0646\u062A\u0627\u0626\u062C (${results.length})`, hint: "\u0627\u0633\u062D\u0628 \u064A\u0645\u064A\u0646\u0627\u064B \u0623\u0648 \u064A\u0633\u0627\u0631\u0627\u064B \u0644\u0644\u062A\u0635\u0641\u0651\u062D\u060C \u062B\u0645 \u0623\u0636\u0641 \u0627\u0644\u0639\u0646\u0635\u0631 \u0627\u0644\u0630\u064A \u0641\u064A \u0627\u0644\u0648\u0633\u0637" }, /* @__PURE__ */ React.createElement(
+    Carousel,
     {
-      key: name,
-      type: "button",
-      title: name,
-      disabled: !!status.adding,
-      onClick: () => addIcon(name),
-      className: `grid aspect-square place-items-center rounded-lg border bg-ink-900 p-1.5 transition hover:border-gold-400 ${status.adding === name ? "animate-pulse border-gold-400" : "border-white/5"}`
-    },
-    /* @__PURE__ */ React.createElement("img", { src: iconSvgUrl(name, color), alt: name, loading: "lazy", className: "h-full w-full object-contain" })
-  ))) : /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-2" }, results.map((item) => /* @__PURE__ */ React.createElement(
-    "button",
-    {
-      key: item.id,
-      type: "button",
-      title: `${item.title}
-${item.artist}
-${item.license}`,
-      disabled: !!status.adding,
-      onClick: () => addPng(item),
-      className: `overflow-hidden rounded-lg border bg-[conic-gradient(#1f1b16_25%,#15120f_0_50%,#1f1b16_0_75%,#15120f_0)] bg-[length:12px_12px] text-right transition hover:border-gold-400 ${status.adding === item.id ? "animate-pulse border-gold-400" : "border-white/5"}`
-    },
-    /* @__PURE__ */ React.createElement("img", { src: item.thumb, alt: item.title, loading: "lazy", className: "aspect-square w-full object-contain p-1" }),
-    /* @__PURE__ */ React.createElement("div", { className: "truncate bg-ink-900 px-1.5 py-1 text-[9px] text-stone-500", dir: "ltr" }, item.license)
-  ))), /* @__PURE__ */ React.createElement("p", { className: "text-[11px] leading-relaxed text-stone-500" }, mode === "icons" ? "\u0627\u0644\u0623\u064A\u0642\u0648\u0646\u0627\u062A \u0645\u0646 \u0645\u062C\u0645\u0648\u0639\u0627\u062A \u0645\u0641\u062A\u0648\u062D\u0629 \u0627\u0644\u0645\u0635\u062F\u0631 \u0639\u0628\u0631 Iconify\u060C \u0648\u062A\u064F\u0636\u0627\u0641 \u0643\u0640 PNG \u0634\u0641\u0627\u0641 \u0628\u062F\u0642\u0629 1024px." : "\u0627\u0644\u0635\u0648\u0631 \u0645\u0646 \u0648\u064A\u0643\u064A\u0645\u064A\u062F\u064A\u0627 \u0643\u0648\u0645\u0646\u0632 \u0628\u062A\u0631\u0627\u062E\u064A\u0635 \u062D\u0631\u0629. \u0628\u0639\u0636\u0647\u0627 \u064A\u0634\u062A\u0631\u0637 \u0630\u0643\u0631 \u0627\u0633\u0645 \u0627\u0644\u0645\u0624\u0644\u0641 \u2014 \u064A\u0638\u0647\u0631 \u0627\u0644\u0645\u0635\u062F\u0631 \u0639\u0646\u062F \u062A\u062D\u062F\u064A\u062F \u0627\u0644\u0639\u0646\u0635\u0631.")));
+      items: results,
+      index: pick,
+      onIndex: setPick,
+      getKey: (it) => mode === "icons" ? it : it.id,
+      onActivate: (it) => mode === "icons" ? addIcon(it) : addPng(it),
+      cardWidth: 128,
+      cardHeight: 128,
+      renderItem: (it) => /* @__PURE__ */ React.createElement("div", { className: "grid h-full w-full place-items-center bg-[conic-gradient(#1f1b16_25%,#15120f_0_50%,#1f1b16_0_75%,#15120f_0)] bg-[length:12px_12px] p-3" }, /* @__PURE__ */ React.createElement("img", { src: mode === "icons" ? iconSvgUrl(it, color) : it.thumb, alt: "", draggable: false, className: "h-full w-full object-contain" })),
+      caption: (it) => mode === "icons" ? it.split(":")[1] || it : `${it.title} \xB7 ${it.license}`
+    }
+  ), (() => {
+    const it = results[Math.min(pick, results.length - 1)];
+    const busy = status.adding === (mode === "icons" ? it : it.id);
+    return /* @__PURE__ */ React.createElement(Button, { variant: "primary", className: "w-full", disabled: !!status.adding, onClick: () => mode === "icons" ? addIcon(it) : addPng(it) }, busy ? "\u062C\u0627\u0631\u064D \u0627\u0644\u0625\u0636\u0627\u0641\u0629\u2026" : "\uFF0B \u0623\u0636\u0641 \u0625\u0644\u0649 \u0627\u0644\u063A\u0644\u0627\u0641");
+  })(), /* @__PURE__ */ React.createElement("p", { className: "text-[11px] leading-relaxed text-stone-500" }, mode === "icons" ? "\u0627\u0644\u0623\u064A\u0642\u0648\u0646\u0627\u062A \u0645\u0646 \u0645\u062C\u0645\u0648\u0639\u0627\u062A \u0645\u0641\u062A\u0648\u062D\u0629 \u0627\u0644\u0645\u0635\u062F\u0631 \u0639\u0628\u0631 Iconify\u060C \u0648\u062A\u064F\u0636\u0627\u0641 \u0643\u0640 PNG \u0634\u0641\u0627\u0641 \u0628\u062F\u0642\u0629 1024px." : "\u0627\u0644\u0635\u0648\u0631 \u0645\u0646 \u0648\u064A\u0643\u064A\u0645\u064A\u062F\u064A\u0627 \u0643\u0648\u0645\u0646\u0632 \u0628\u062A\u0631\u0627\u062E\u064A\u0635 \u062D\u0631\u0629. \u0628\u0639\u0636\u0647\u0627 \u064A\u0634\u062A\u0631\u0637 \u0630\u0643\u0631 \u0627\u0633\u0645 \u0627\u0644\u0645\u0624\u0644\u0641 \u2014 \u064A\u0638\u0647\u0631 \u0627\u0644\u0645\u0635\u062F\u0631 \u0639\u0646\u062F \u062A\u062D\u062F\u064A\u062F \u0627\u0644\u0639\u0646\u0635\u0631.")));
 }
 const MARGIN = 90;
 const POSITIONS = [
@@ -13047,60 +14055,69 @@ const BLEND_OPTIONS = [
   { value: "color", label: "\u062A\u0644\u0648\u064A\u0646" },
   { value: "source-over", label: "\u0639\u0627\u062F\u064A" }
 ];
-function ScenePreview({ id }) {
-  const ref = useRef(null);
-  useEffect(() => {
-    if (ref.current) drawScenePreview(ref.current, id);
-  }, [id]);
-  return /* @__PURE__ */ React.createElement("canvas", { ref, width: 100, height: 150, className: "aspect-[2/3] w-full" });
-}
 const TEXTURE_SCENES = /* @__PURE__ */ new Set(["marble", "goldMarble", "wood", "leather", "tiles", "hexagons", "watercolor", "mesh", "abstractWaves", "velvet", "goldFoil", "artDeco", "smoke", "papyrus", "arabesque", "grainGradient", "oldPaper", "bokeh", "inkSplash", "marbleWhite", "concreteWall", "goldBrush", "paperLayers", "fluid"]);
 const SCENE_TABS = [
   { id: "scenes", label: "\u0645\u0634\u0627\u0647\u062F" },
+  { id: "classic", label: "\u0631\u0633\u0645\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643\u064A\u0629" },
   { id: "security", label: "\u0623\u0645\u0646\u064A \u0648\u0639\u0633\u0643\u0631\u064A" },
   { id: "textures", label: "\u0623\u0646\u0633\u062C\u0629 \u0648\u0641\u0646" },
   { id: "academic", label: "\u0623\u0643\u0627\u062F\u064A\u0645\u064A \u0648\u0635\u062D\u0627\u0641\u0629" },
   { id: "pattern", label: "\u0623\u0646\u0645\u0627\u0637 \u0647\u0646\u062F\u0633\u064A\u0629" },
   { id: "all", label: "\u0627\u0644\u0643\u0644" }
 ];
+function sceneTabOf(sc) {
+  if (sc.cat === "pattern") return "pattern";
+  if (sc.cat === "academic") return "academic";
+  if (sc.cat === "classic") return "classic";
+  if (sc.cat) return "security";
+  return TEXTURE_SCENES.has(sc.id) ? "textures" : "scenes";
+}
+function ScenePreview({ id }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (ref.current) drawScenePreview(ref.current, id);
+  }, [id]);
+  return /* @__PURE__ */ React.createElement("canvas", { ref, width: 160, height: 240, className: "h-full w-full" });
+}
 function SceneGallery({ onPick, activeScene }) {
-  const [busy, setBusy] = useState(null);
-  const [tab, setTab] = useState("scenes");
-  const list = SCENES.filter((sc) => {
-    if (tab === "all") return true;
-    if (tab === "pattern") return sc.cat === "pattern";
-    if (tab === "academic") return sc.cat === "academic";
-    if (tab === "security") return !!sc.cat && sc.cat !== "pattern" && sc.cat !== "academic";
-    if (sc.cat) return false;
-    return tab === "textures" === TEXTURE_SCENES.has(sc.id);
+  const [tab, setTab] = useState(() => {
+    const sc = SCENES.find((x) => x.id === activeScene);
+    return sc ? sceneTabOf(sc) : "scenes";
   });
-  return /* @__PURE__ */ React.createElement(Section, { title: "\u062E\u0644\u0641\u064A\u0627\u062A \u062C\u0627\u0647\u0632\u0629", hint: `${SCENES.length} \u0645\u0634\u0647\u062F\u0627\u064B \u0648\u0646\u0633\u064A\u062C\u0627\u064B \u0645\u0631\u0633\u0648\u0645\u0629 \u062F\u0627\u062E\u0644 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u2014 \u062A\u0639\u0645\u0644 \u062F\u0648\u0646 \u0625\u0646\u062A\u0631\u0646\u062A\u060C \u0648\u0643\u0644 \u062E\u0644\u0641\u064A\u0629 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062A\u0644\u0648\u064A\u0646` }, /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-1.5" }, SCENE_TABS.map((t) => /* @__PURE__ */ React.createElement(
-    "button",
+  const list = tab === "all" ? SCENES : SCENES.filter((sc) => sceneTabOf(sc) === tab);
+  const [index, setIndex] = useState(() => Math.max(0, list.findIndex((sc) => sc.id === activeScene)));
+  const timer = useRef(0);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const apply = (sc, delay = 220) => {
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => onPick(getSceneUrl(sc.id), sc.id), delay);
+  };
+  return /* @__PURE__ */ React.createElement(Section, { title: "\u062E\u0644\u0641\u064A\u0627\u062A \u062C\u0627\u0647\u0632\u0629", hint: `${SCENES.length} \u062E\u0644\u0641\u064A\u0629 \u0645\u0631\u0633\u0648\u0645\u0629 \u062F\u0627\u062E\u0644 \u0627\u0644\u062A\u0637\u0628\u064A\u0642. \u0627\u0633\u062D\u0628 \u064A\u0645\u064A\u0646\u0627\u064B \u0623\u0648 \u064A\u0633\u0627\u0631\u0627\u064B\u060C \u0648\u0627\u0644\u062E\u0644\u0641\u064A\u0629 \u0627\u0644\u062A\u064A \u0641\u064A \u0627\u0644\u0648\u0633\u0637 \u062A\u064F\u0637\u0628\u064E\u0651\u0642 \u0639\u0644\u0649 \u0627\u0644\u063A\u0644\u0627\u0641.` }, /* @__PURE__ */ React.createElement(
+    ChipStrip,
     {
-      key: t.id,
-      type: "button",
-      onClick: () => setTab(t.id),
-      className: `rounded-lg py-1.5 text-[12px] ${tab === t.id ? "bg-gold-400 font-bold text-ink-950" : "bg-ink-900 text-stone-400"}`
-    },
-    t.label
-  ))), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-2" }, list.map((sc) => /* @__PURE__ */ React.createElement(
-    "button",
+      items: SCENE_TABS,
+      value: tab,
+      onChange: (t) => {
+        setTab(t);
+        const l = t === "all" ? SCENES : SCENES.filter((sc) => sceneTabOf(sc) === t);
+        setIndex(Math.max(0, l.findIndex((sc) => sc.id === activeScene)));
+      }
+    }
+  ), /* @__PURE__ */ React.createElement(
+    Carousel,
     {
-      key: sc.id,
-      type: "button",
-      disabled: !!busy,
-      onClick: () => {
-        setBusy(sc.id);
-        setTimeout(() => {
-          onPick(getSceneUrl(sc.id), sc.id);
-          setBusy(null);
-        }, 30);
+      items: list,
+      index,
+      getKey: (sc) => sc.id,
+      onIndex: (i) => {
+        setIndex(i);
+        apply(list[i]);
       },
-      className: `overflow-hidden rounded-xl border text-right transition ${activeScene === sc.id ? "border-gold-400 ring-2 ring-gold-400/30" : "border-white/10 hover:border-white/30"} ${busy === sc.id ? "animate-pulse" : ""}`
-    },
-    /* @__PURE__ */ React.createElement(ScenePreview, { id: sc.id }),
-    /* @__PURE__ */ React.createElement("div", { className: "truncate bg-ink-900 px-2 py-1.5 text-[11px] text-stone-300" }, sc.label)
-  ))));
+      onActivate: (sc) => apply(sc, 0),
+      renderItem: (sc) => /* @__PURE__ */ React.createElement(ScenePreview, { id: sc.id }),
+      caption: (sc) => `${sc.label}${activeScene === sc.id ? " \xB7 \u0645\u0637\u0628\u0651\u0642\u0629" : " \xB7 \u0627\u0636\u063A\u0637 \u0644\u062A\u0637\u0628\u064A\u0642\u0647\u0627"}`
+    }
+  ));
 }
 function AIGenerator({ onResult }) {
   const [prompt, setPrompt] = useState("");
@@ -13168,62 +14185,110 @@ function PalettesTab({
       /* @__PURE__ */ React.createElement("span", { className: "block bg-ink-900 py-1" }, t.label)
     );
   })), /* @__PURE__ */ React.createElement(RangeField, { label: "\u062F\u0631\u062C\u0629 \u0627\u0644\u0644\u0648\u0646", min: -180, max: 180, value: background.hue || 0, onChange: (hue) => onChangeBackground({ hue }), format: (v) => `${v}\xB0`, defaultValue: 0 }), /* @__PURE__ */ React.createElement(RangeField, { label: "\u0627\u0644\u062A\u0634\u0628\u0651\u0639", min: 0, max: 2, step: 0.05, value: background.sat ?? 1, onChange: (sat) => onChangeBackground({ sat }), format: (v) => `${Math.round(v * 100)}%`, defaultValue: 1 }), /* @__PURE__ */ React.createElement(RangeField, { label: "\u0627\u0644\u0625\u0636\u0627\u0621\u0629", min: 0.4, max: 1.6, step: 0.02, value: background.bright ?? 1, onChange: (bright) => onChangeBackground({ bright }), format: (v) => `${Math.round(v * 100)}%`, defaultValue: 1 })), /* @__PURE__ */ React.createElement(PropGroup, { id: "bg-frame", icon: "\u2922", title: "\u0627\u0644\u0625\u0637\u0627\u0631 \u0648\u0627\u0644\u062A\u0639\u062A\u064A\u0645", summary: `${Math.round(background.scale * 100)}% \xB7 \u062A\u0639\u062A\u064A\u0645 ${Math.round(background.dim * 100)}%` }, /* @__PURE__ */ React.createElement(RangeField, { label: "\u0627\u0644\u062A\u0643\u0628\u064A\u0631", min: 1, max: 3, step: 0.01, value: background.scale, onChange: (scale) => onChangeBackground({ scale }), format: (v) => `${Math.round(v * 100)}%`, defaultValue: 1 }), /* @__PURE__ */ React.createElement(RangeField, { label: "\u0625\u0632\u0627\u062D\u0629 \u0623\u0641\u0642\u064A\u0629", min: -1, max: 1, step: 0.01, value: background.offsetX, onChange: (offsetX) => onChangeBackground({ offsetX }), format: (v) => Math.round(v * 100), defaultValue: 0 }), /* @__PURE__ */ React.createElement(RangeField, { label: "\u0625\u0632\u0627\u062D\u0629 \u0639\u0645\u0648\u062F\u064A\u0629", min: -1, max: 1, step: 0.01, value: background.offsetY, onChange: (offsetY) => onChangeBackground({ offsetY }), format: (v) => Math.round(v * 100), defaultValue: 0 }), /* @__PURE__ */ React.createElement(RangeField, { label: "\u062A\u0639\u062A\u064A\u0645 \u0627\u0644\u0635\u0648\u0631\u0629", min: 0, max: 0.9, step: 0.01, value: background.dim, onChange: (dim) => onChangeBackground({ dim }), format: (v) => `${Math.round(v * 100)}%` }), /* @__PURE__ */ React.createElement(RangeField, { label: "\u0645\u0632\u062C \u0627\u0644\u0646\u0645\u0637 \u0627\u0644\u0644\u0648\u0646\u064A \u0641\u0648\u0642\u0647\u0627", min: 0, max: 1, step: 0.01, value: background.paletteMix, onChange: (paletteMix) => onChangeBackground({ paletteMix }), format: (v) => `${Math.round(v * 100)}%` }), /* @__PURE__ */ React.createElement(SelectField, { label: "\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u0645\u0632\u062C", value: background.blend, options: BLEND_OPTIONS, onChange: (blend) => onChangeBackground({ blend }) })), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-2" }, /* @__PURE__ */ React.createElement(Button, { onClick: () => onSuggestColors(background.src), className: "text-[12px]" }, "\u{1F3A8} \u0623\u0644\u0648\u0627\u0646 \u0645\u0646 \u0627\u0644\u062E\u0644\u0641\u064A\u0629"), /* @__PURE__ */ React.createElement(Button, { variant: "danger", onClick: onRemoveBackground, className: "text-[12px]" }, "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u062E\u0644\u0641\u064A\u0629"))));
-  return /* @__PURE__ */ React.createElement(React.Fragment, null, background && bgSection, /* @__PURE__ */ React.createElement(SceneGallery, { activeScene: background?.scene, onPick: (src, scene) => onSetBackground(src, { scene }) }), /* @__PURE__ */ React.createElement(AIGenerator, { onResult: (src) => onSetBackground(src, { generated: true }) }), !background && bgSection, /* @__PURE__ */ React.createElement(Section, { title: "\u0627\u0644\u0646\u0645\u0637 \u0627\u0644\u0644\u0648\u0646\u064A", hint: `${PALETTES.length} \u0646\u0645\u0637\u0627\u064B \u0644\u0648\u0646\u064A\u0627\u064B + \u0627\u0644\u0646\u0645\u0637 \u0627\u0644\u0645\u0642\u062A\u0631\u062D \u0645\u0646 \u0635\u0648\u0631\u0643` }, /* @__PURE__ */ React.createElement(SelectField, { value: paletteId, onChange: onChangePalette, options }), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-2.5" }, customPalette && /* @__PURE__ */ React.createElement(PaletteCard, { palette: { id: "custom", ...customPalette }, active: paletteId === "custom", onClick: () => onChangePalette("custom"), star: true }), PALETTES.map((p) => /* @__PURE__ */ React.createElement(PaletteCard, { key: p.id, palette: p, active: p.id === paletteId, onClick: () => onChangePalette(p.id) })))));
+  return /* @__PURE__ */ React.createElement(React.Fragment, null, background && bgSection, /* @__PURE__ */ React.createElement(SceneGallery, { activeScene: background?.scene, onPick: (src, scene) => onSetBackground(src, { scene, quiet: true, historyKey: "scene-carousel" }) }), /* @__PURE__ */ React.createElement(AIGenerator, { onResult: (src) => onSetBackground(src, { generated: true }) }), !background && bgSection, /* @__PURE__ */ React.createElement(Section, { title: "\u0627\u0644\u0646\u0645\u0637 \u0627\u0644\u0644\u0648\u0646\u064A", hint: `${PALETTES.length} \u0646\u0645\u0637\u0627\u064B \u0644\u0648\u0646\u064A\u0627\u064B + \u0627\u0644\u0646\u0645\u0637 \u0627\u0644\u0645\u0642\u062A\u0631\u062D \u0645\u0646 \u0635\u0648\u0631\u0643` }, /* @__PURE__ */ React.createElement(SelectField, { value: paletteId, onChange: onChangePalette, options }), /* @__PURE__ */ React.createElement(PaletteCarousel, { paletteId, customPalette, onChangePalette })));
 }
-function PaletteCard({ palette, active, onClick, star }) {
+function PaletteCarousel({ paletteId, customPalette, onChangePalette }) {
+  const list = [...customPalette ? [{ id: "custom", ...customPalette, name: `\u2605 ${customPalette.name || "\u0646\u0645\u0637 \u0645\u062E\u0635\u0635"}` }] : [], ...PALETTES];
+  const index = Math.max(0, list.findIndex((p) => p.id === paletteId));
   return /* @__PURE__ */ React.createElement(
-    "button",
+    Carousel,
     {
-      type: "button",
-      onClick,
-      className: `overflow-hidden rounded-xl border text-right transition ${active ? "border-gold-400 ring-2 ring-gold-400/30" : "border-white/10 hover:border-white/30"}`
-    },
-    /* @__PURE__ */ React.createElement("div", { className: "aspect-[2/3]", style: { background: paletteToCss(palette) } }),
-    /* @__PURE__ */ React.createElement("div", { className: "truncate bg-ink-900 px-2 py-1.5 text-[11px] text-stone-300" }, star && "\u2605 ", palette.name)
+      items: list,
+      index,
+      getKey: (p) => p.id,
+      onIndex: (i) => onChangePalette(list[i].id),
+      cardWidth: 96,
+      cardHeight: 144,
+      renderItem: (p) => /* @__PURE__ */ React.createElement("div", { className: "h-full w-full", style: { background: paletteToCss(p) } }),
+      caption: (p) => p.name
+    }
   );
 }
+function OverlayPreview({ item }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const c = ref.current;
+    if (!c) return;
+    const ctx2 = c.getContext("2d");
+    const g = ctx2.createLinearGradient(0, 0, 0, c.height);
+    g.addColorStop(0, "#3a3a48");
+    g.addColorStop(1, "#141418");
+    ctx2.fillStyle = g;
+    ctx2.fillRect(0, 0, c.width, c.height);
+    const tmp = document.createElement("canvas");
+    tmp.width = c.width;
+    tmp.height = c.height;
+    const t = tmp.getContext("2d");
+    t.scale(c.width / COVER_W, c.height / COVER_H);
+    try {
+      item.draw(t, COVER_W, COVER_H, rng([...item.id].reduce((v, ch) => v * 31 + ch.charCodeAt(0), 7)));
+    } catch (e) {
+    }
+    ctx2.globalCompositeOperation = item.blend === "source-over" ? "source-over" : item.blend;
+    ctx2.globalAlpha = Math.min(1, item.opacity + 0.25);
+    ctx2.drawImage(tmp, 0, 0);
+  }, [item]);
+  return /* @__PURE__ */ React.createElement("canvas", { ref, width: 120, height: 180, className: "h-full w-full" });
+}
 function LayersTab({ layers, onChangeLayer, onResetLayers, textAboveLayers, onToggleTextAbove, grade, onChangeGrade }) {
-  return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(Section, { title: "\u0627\u0644\u062A\u062F\u0631\u0651\u062C \u0627\u0644\u0644\u0648\u0646\u064A \u0627\u0644\u0633\u064A\u0646\u0645\u0627\u0626\u064A", hint: "\u064A\u0644\u0648\u0651\u0646 \u0627\u0644\u063A\u0644\u0627\u0641 \u0643\u0627\u0645\u0644\u0627\u064B \u0643\u0645\u0627 \u0641\u064A \u0623\u0641\u0644\u0627\u0645 \u0627\u0644\u0633\u064A\u0646\u0645\u0627" }, /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-2" }, GRADES.map((g) => /* @__PURE__ */ React.createElement(
+  const [group, setGroup] = useState(OVERLAY_GROUPS[0].id);
+  const [index, setIndex] = useState(0);
+  const items = OVERLAY_GROUPS.find((g) => g.id === group).items;
+  const current = items[Math.min(index, items.length - 1)];
+  const state = layers[current.id];
+  const active = ALL_OVERLAYS.filter((o) => layers[o.id]?.enabled);
+  const jump = (id) => {
+    const g = OVERLAY_GROUPS.find((x) => x.items.some((o) => o.id === id));
+    setGroup(g.id);
+    setIndex(g.items.findIndex((o) => o.id === id));
+  };
+  return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(Section, { title: "\u0627\u0644\u062A\u062F\u0631\u0651\u062C \u0627\u0644\u0644\u0648\u0646\u064A \u0627\u0644\u0633\u064A\u0646\u0645\u0627\u0626\u064A", hint: "\u064A\u0644\u0648\u0651\u0646 \u0627\u0644\u063A\u0644\u0627\u0641 \u0643\u0627\u0645\u0644\u0627\u064B \u0643\u0645\u0627 \u0641\u064A \u0623\u0641\u0644\u0627\u0645 \u0627\u0644\u0633\u064A\u0646\u0645\u0627" }, /* @__PURE__ */ React.createElement("div", { className: "scroll-thin flex gap-2 overflow-x-auto pb-1" }, GRADES.map((g) => /* @__PURE__ */ React.createElement(
     "button",
     {
       key: g.id,
       type: "button",
       onClick: () => onChangeGrade({ preset: g.id }),
-      className: `overflow-hidden rounded-xl border text-center transition ${grade.preset === g.id ? "border-gold-400 ring-2 ring-gold-400/30" : "border-white/10 hover:border-white/30"}`
+      style: { width: 76 },
+      className: `shrink-0 overflow-hidden rounded-xl border text-center transition ${grade.preset === g.id ? "border-gold-400 ring-2 ring-gold-400/30" : "border-white/10"}`
     },
     /* @__PURE__ */ React.createElement("div", { className: "h-8", style: { background: `linear-gradient(135deg, ${g.swatch[0]}, ${g.swatch[1]})` } }),
-    /* @__PURE__ */ React.createElement("div", { className: "bg-ink-900 py-1 text-[11px] text-stone-300" }, g.label)
+    /* @__PURE__ */ React.createElement("div", { className: "truncate bg-ink-900 px-1 py-1 text-[11px] text-stone-300" }, g.label)
   ))), grade.preset !== "none" && /* @__PURE__ */ React.createElement(RangeField, { label: "\u0642\u0648\u0629 \u0627\u0644\u062A\u062F\u0631\u0651\u062C", min: 0.05, max: 1, step: 0.01, value: grade.amount, onChange: (amount) => onChangeGrade({ amount }), format: (v) => `${Math.round(v * 100)}%` })), /* @__PURE__ */ React.createElement(
     Section,
     {
       title: "\u0627\u0644\u0637\u0628\u0642\u0627\u062A \u0648\u0627\u0644\u0645\u0624\u062B\u0631\u0627\u062A",
-      hint: "\u062A\u064F\u0637\u0628\u064E\u0651\u0642 \u0641\u0648\u0642 \u0627\u0644\u062A\u0635\u0645\u064A\u0645 \u0628\u0627\u0644\u0643\u0627\u0645\u0644 \u0628\u0623\u0648\u0636\u0627\u0639 \u062F\u0645\u062C \u0633\u064A\u0646\u0645\u0627\u0626\u064A\u0629",
+      hint: "\u0627\u0633\u062D\u0628 \u064A\u0645\u064A\u0646\u0627\u064B \u0623\u0648 \u064A\u0633\u0627\u0631\u0627\u064B \u0644\u062A\u0635\u0641\u0651\u062D \u0627\u0644\u0645\u0624\u062B\u0631\u0627\u062A. \u0627\u0636\u063A\u0637 \u0627\u0644\u0645\u0624\u062B\u0631 \u0627\u0644\u0630\u064A \u0641\u064A \u0627\u0644\u0648\u0633\u0637 \u0644\u062A\u0634\u063A\u064A\u0644\u0647 \u0623\u0648 \u0625\u064A\u0642\u0627\u0641\u0647.",
       action: /* @__PURE__ */ React.createElement(Button, { onClick: onResetLayers, className: "!px-2.5 !py-1 text-[11px]" }, "\u0625\u064A\u0642\u0627\u0641 \u0627\u0644\u0643\u0644")
     },
-    /* @__PURE__ */ React.createElement(Toggle, { checked: textAboveLayers, onChange: onToggleTextAbove, label: "\u0625\u0628\u0642\u0627\u0621 \u0627\u0644\u0646\u0635\u0648\u0635 \u0641\u0648\u0642 \u0627\u0644\u0645\u0624\u062B\u0631\u0627\u062A (\u0648\u0636\u0648\u062D \u0623\u0639\u0644\u0649)", small: true })
-  ), OVERLAY_GROUPS.map((group) => /* @__PURE__ */ React.createElement(Section, { key: group.id, title: group.label }, /* @__PURE__ */ React.createElement("div", { className: "space-y-3" }, group.items.map((item) => {
-    const state = layers[item.id];
-    return /* @__PURE__ */ React.createElement(
-      "div",
+    /* @__PURE__ */ React.createElement(
+      ChipStrip,
       {
-        key: item.id,
-        className: `rounded-xl border p-3 transition ${state.enabled ? "border-gold-500/30 bg-gold-400/5" : "border-white/5 bg-ink-900/60"}`
-      },
-      /* @__PURE__ */ React.createElement("div", { className: "flex items-center justify-between gap-3" }, /* @__PURE__ */ React.createElement(Toggle, { checked: state.enabled, onChange: (enabled) => onChangeLayer(item.id, { enabled }), label: item.label, small: true }), /* @__PURE__ */ React.createElement("span", { className: "text-[11px] tabular-nums text-stone-500", dir: "ltr" }, Math.round(state.opacity * 100), "%")),
-      /* @__PURE__ */ React.createElement(
-        TouchSlider,
-        {
-          className: "mt-2",
-          min: 0,
-          max: 1,
-          step: 0.01,
-          value: state.opacity,
-          disabled: !state.enabled,
-          onChange: (v) => onChangeLayer(item.id, { opacity: v })
+        items: OVERLAY_GROUPS.map((g) => ({ id: g.id, label: g.label })),
+        value: group,
+        onChange: (id) => {
+          setGroup(id);
+          setIndex(0);
         }
-      )
-    );
-  })))));
+      }
+    ),
+    /* @__PURE__ */ React.createElement(
+      Carousel,
+      {
+        items,
+        index,
+        getKey: (o) => o.id,
+        onIndex: setIndex,
+        onActivate: (o) => onChangeLayer(o.id, { enabled: !layers[o.id].enabled }),
+        cardWidth: 104,
+        cardHeight: 156,
+        renderItem: (o) => /* @__PURE__ */ React.createElement("div", { className: "relative h-full w-full" }, /* @__PURE__ */ React.createElement(OverlayPreview, { item: o }), layers[o.id].enabled && /* @__PURE__ */ React.createElement("span", { className: "absolute right-2 top-2 rounded-full bg-gold-400 px-1.5 text-[10px] font-bold text-ink-950" }, "\u0645\u0641\u0639\u0651\u0644")),
+        caption: (o) => o.label
+      }
+    ),
+    /* @__PURE__ */ React.createElement("div", { className: `rounded-xl border p-3 transition ${state.enabled ? "border-gold-500/30 bg-gold-400/5" : "border-white/5 bg-ink-900/60"}` }, /* @__PURE__ */ React.createElement("div", { className: "flex items-center justify-between gap-3" }, /* @__PURE__ */ React.createElement(Toggle, { checked: state.enabled, onChange: (enabled) => onChangeLayer(current.id, { enabled }), label: current.label, small: true }), /* @__PURE__ */ React.createElement("span", { className: "text-[11px] tabular-nums text-stone-500", dir: "ltr" }, Math.round(state.opacity * 100), "%")), /* @__PURE__ */ React.createElement(TouchSlider, { className: "mt-2", min: 0, max: 1, step: 0.01, value: state.opacity, disabled: !state.enabled, onChange: (v) => onChangeLayer(current.id, { opacity: v }) })),
+    active.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "flex flex-wrap items-center gap-1.5" }, /* @__PURE__ */ React.createElement("span", { className: "text-[11px] text-stone-500" }, "\u0627\u0644\u0645\u0641\u0639\u0651\u0644 \u0627\u0644\u0622\u0646:"), active.map((o) => /* @__PURE__ */ React.createElement("button", { key: o.id, type: "button", onClick: () => jump(o.id), className: "rounded-full border border-gold-500/40 bg-gold-400/10 px-2 py-0.5 text-[11px] text-gold-200" }, o.label))),
+    /* @__PURE__ */ React.createElement(Toggle, { checked: textAboveLayers, onChange: onToggleTextAbove, label: "\u0625\u0628\u0642\u0627\u0621 \u0627\u0644\u0646\u0635\u0648\u0635 \u0641\u0648\u0642 \u0627\u0644\u0645\u0624\u062B\u0631\u0627\u062A (\u0648\u0636\u0648\u062D \u0623\u0639\u0644\u0649)", small: true })
+  ));
 }
 function IconBtn({ children, onClick, active, title, disabled }) {
   return /* @__PURE__ */ React.createElement(
@@ -14302,21 +15367,24 @@ function App() {
   }, [setDoc]);
   const setBackground = useCallback(
     (src, meta = {}) => {
-      setDoc((d) => ({
-        ...d,
-        background: {
-          src,
-          generated: !!meta.generated,
-          scene: meta.scene || null,
-          scale: 1,
-          offsetX: 0,
-          offsetY: 0,
-          opacity: 1,
-          dim: meta.scene ? 0.12 : 0.3,
-          paletteMix: meta.scene ? 0 : 0.3,
-          blend: "soft-light"
-        }
-      }));
+      setDoc(
+        (d) => ({
+          ...d,
+          background: {
+            src,
+            generated: !!meta.generated,
+            scene: meta.scene || null,
+            scale: 1,
+            offsetX: 0,
+            offsetY: 0,
+            opacity: 1,
+            dim: meta.scene ? 0.12 : 0.3,
+            paletteMix: meta.scene ? 0 : 0.3,
+            blend: "soft-light"
+          }
+        }),
+        meta.historyKey ? { key: meta.historyKey } : void 0
+      );
       if (autoColors && meta.suggest !== false && !meta.scene) suggestColors(src, { silent: true });
       if (!meta.quiet) flash(meta.generated ? "\u062A\u0645 \u062A\u0648\u0644\u064A\u062F \u0627\u0644\u062E\u0644\u0641\u064A\u0629" : meta.scene ? "\u062A\u0645 \u062A\u0637\u0628\u064A\u0642 \u0627\u0644\u062E\u0644\u0641\u064A\u0629" : "\u062A\u0645\u062A \u0625\u0636\u0627\u0641\u0629 \u0635\u0648\u0631\u0629 \u0627\u0644\u062E\u0644\u0641\u064A\u0629");
     },
@@ -14628,7 +15696,7 @@ function App() {
       onRemoveLogo: removeLogo,
       paletteId: doc.paletteId,
       customPalette: doc.customPalette,
-      onChangePalette: (paletteId) => setDoc((d) => ({ ...d, paletteId })),
+      onChangePalette: (paletteId) => setDoc((d) => ({ ...d, paletteId }), { key: "palette" }),
       background: doc.background,
       onSetBackground: setBackground,
       onChangeBackground: changeBackground,

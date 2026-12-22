@@ -3598,6 +3598,146 @@ const TEMPLATES = [
     shapes: [{ kind: 'octagonFrame', x: 500, y: 720, width: 760, height: 760, stroke: '#d4af6a', strokeWidth: 4 }],
     textAboveLayers: true,
   },
+  // ── الإصدار 3.2: قوالب رسمية كلاسيكية على الخلفيات الجديدة ──
+  {
+    id: 'c32-navy-cloth', category: 'formal', name: 'تجليد كحلي', sample: 'أصول الفقه',
+    paletteId: 'royal-navy', background: { scene: 'clothNavy', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 125, color: '#eadcb8', effect: 'gold', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#cfc4a8', y: 1290 },
+    shapes: [{ kind: 'starDivider', x: 500, y: 470, width: 420, height: 46, fill: '#cfb27a', stroke: '#cfb27a' }, { kind: 'starDivider', x: 500, y: 890, width: 420, height: 46, fill: '#cfb27a', stroke: '#cfb27a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-burgundy-cloth', category: 'formal', name: 'تجليد عنّابي', sample: 'ديوان العرب',
+    paletteId: 'burgundy', background: { scene: 'clothBurgundy', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 135, color: '#f4dea8', effect: 'goldFoil', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#efd9a8', y: 1280 },
+    shapes: [{ kind: 'divider', x: 500, y: 470, width: 400, height: 40, fill: '#cfa65a', stroke: '#cfa65a' }, { kind: 'divider', x: 500, y: 900, width: 400, height: 40, fill: '#cfa65a', stroke: '#cfa65a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-green-cloth', category: 'formal', name: 'تجليد أخضر', sample: 'تاريخ الأمم',
+    paletteId: 'emerald-night', background: { scene: 'clothGreen', dim: 0 },
+    title: { font: 'El Messiri', weight: 700, size: 125, color: '#f0dcae', effect: 'gold', y: 560, shadow: true },
+    subtitle: { font: 'El Messiri', weight: 400, size: 42, color: '#e2d4ae', y: 1230 },
+    shapes: [{ kind: 'seal', x: 500, y: 360, width: 150, height: 150, fill: '#c9a45c', stroke: '#c9a45c', opacity: 0.9 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-leather', category: 'formal', name: 'جلد مذهّب', sample: 'كنوز التراث',
+    paletteId: 'coffee', background: { scene: 'leatherGilt', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 130, color: '#f6e2b0', effect: 'goldFoil', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 700, size: 44, color: '#ead2a0', y: 1270 },
+    shapes: [{ kind: 'starDivider', x: 500, y: 900, width: 380, height: 46, fill: '#d2aa5e', stroke: '#d2aa5e' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-ebru', category: 'formal', name: 'ورق مجزّع', sample: 'رسائل الأدباء',
+    paletteId: 'paper-cream', background: { scene: 'ebru', dim: 0.12 },
+    title: { font: 'Amiri', weight: 700, size: 115, color: '#1c2440', effect: 'none', y: 580, shadow: false, bg: 'plaque', bgColor: '#f3ead6', bgStroke: '#7a5a20', bgOpacity: 0.97, bgPadding: 40 },
+    subtitle: { font: 'Amiri', weight: 700, size: 40, color: '#1c2440', y: 1290, shadow: false, bg: 'box', bgColor: '#f3ead6', bgOpacity: 0.95, bgPadding: 18, bgRadius: 4 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-damask', category: 'formal', name: 'داماسك', sample: 'قصائد مختارة',
+    paletteId: 'wine', background: { scene: 'damask', dim: 0.1 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 140, color: '#f2d9a0', effect: 'gold', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 44, color: '#ecd0b0', y: 1290 },
+    frame: { style: 'double', color: '#d4af6a', width: 4, margin: 44 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-guilloche', category: 'formal', name: 'نقش الشهادات', sample: 'دليل الموظف',
+    paletteId: 'mint-light', background: { scene: 'guilloche', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 115, color: '#123d30', effect: 'none', y: 600, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#2a4a3e', y: 1130, shadow: false },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-certificate', category: 'formal', name: 'إطار شهادة', sample: 'وثيقة التأسيس',
+    paletteId: 'paper-cream', background: { scene: 'certificate', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 125, color: '#5a3a10', effect: 'none', y: 500, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#4a3a20', y: 1210, shadow: false },
+    shapes: [{ kind: 'starDivider', x: 500, y: 420, width: 400, height: 46, fill: '#8a6a2a', stroke: '#8a6a2a' }, { kind: 'starDivider', x: 500, y: 800, width: 400, height: 46, fill: '#8a6a2a', stroke: '#8a6a2a' }, { kind: 'seal', x: 500, y: 1020, width: 150, height: 150, fill: '#8a6a2a', stroke: '#8a6a2a', opacity: 0.85 }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-pinstripe', category: 'formal', name: 'قماش مقلّم', sample: 'الإدارة التنفيذية',
+    paletteId: 'gunmetal', background: { scene: 'pinstripe', dim: 0.1 },
+    title: { font: 'IBM Plex Sans Arabic', weight: 700, size: 115, color: '#ffffff', effect: 'none', y: 580, shadow: true },
+    subtitle: { font: 'IBM Plex Sans Arabic', weight: 400, size: 40, color: '#c8ccd2', y: 1300 },
+    shapes: [{ kind: 'rect', x: 500, y: 490, width: 260, height: 6, fill: '#c9a45c' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-tweed', category: 'formal', name: 'تويد صوفي', sample: 'مذكرات رحالة',
+    paletteId: 'mocha', background: { scene: 'tweed', dim: 0 },
+    title: { font: 'Markazi Text', weight: 700, size: 120, color: '#f3e8d2', effect: 'none', y: 580, shadow: false, bg: 'plaque', bgColor: '#2a2018', bgStroke: '#c9a45c', bgOpacity: 0.93, bgPadding: 36 },
+    subtitle: { font: 'Markazi Text', weight: 400, size: 42, color: '#efe2c8', y: 1300, shadow: false, bg: 'box', bgColor: '#2a2018', bgOpacity: 0.88, bgPadding: 16, bgRadius: 4 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-mahogany', category: 'formal', name: 'خشب ماهوجني', sample: 'سجل العائلة',
+    paletteId: 'burnt-clay', background: { scene: 'mahogany', dim: 0 },
+    title: { font: 'El Messiri', weight: 700, size: 120, color: '#f2d89a', effect: 'gold', y: 600, shadow: true },
+    subtitle: { font: 'El Messiri', weight: 400, size: 42, color: '#ead2a8', y: 1240 },
+    shapes: [{ kind: 'divider', x: 500, y: 510, width: 380, height: 40, fill: '#d4af6a', stroke: '#d4af6a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-moire', category: 'formal', name: 'حرير مموّج', sample: 'خطب ومحاضرات',
+    paletteId: 'steel-mist', background: { scene: 'moire', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 125, color: '#e8eef8', effect: 'silver', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#d8dee8', y: 1290 },
+    shapes: [{ kind: 'starDivider', x: 500, y: 470, width: 420, height: 46, fill: '#c8d0dc', stroke: '#c8d0dc' }, { kind: 'starDivider', x: 500, y: 890, width: 420, height: 46, fill: '#c8d0dc', stroke: '#c8d0dc' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-laid', category: 'formal', name: 'ورق فاخر', sample: 'مقالات في الفكر',
+    paletteId: 'ivory', background: { scene: 'laidPaper', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 120, color: '#1e2a3a', effect: 'none', y: 520, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#3a3a3a', y: 1270, shadow: false },
+    frame: { style: 'line', color: '#1e2a3a', width: 2, margin: 70 },
+    shapes: [{ kind: 'divider', x: 500, y: 440, width: 380, height: 36, fill: '#1e2a3a', stroke: '#1e2a3a' }, { kind: 'divider', x: 500, y: 820, width: 380, height: 36, fill: '#1e2a3a', stroke: '#1e2a3a' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-wax', category: 'formal', name: 'ختم شمعي', sample: 'العهد والميثاق',
+    paletteId: 'paper-cream', background: { scene: 'waxSeal', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 130, color: '#3a1010', effect: 'none', y: 360, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#3a2a20', y: 780, shadow: false },
+    shapes: [{ kind: 'divider', x: 500, y: 700, width: 360, height: 36, fill: '#7a1c1c', stroke: '#7a1c1c' }],
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-acanthus', category: 'formal', name: 'زخرفة نباتية', sample: 'روائع الأدب',
+    paletteId: 'pine', background: { scene: 'acanthus', dim: 0 },
+    title: { font: 'Aref Ruqaa', weight: 700, size: 130, color: '#f0d9a0', effect: 'gold', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#e0c890', y: 1000 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-bands', category: 'formal', name: 'أشرطة كلاسيكية', sample: 'كلاسيكيات الرواية',
+    paletteId: 'paper-cream', background: { scene: 'classicBands', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 115, color: '#3a0d10', effect: 'none', y: 560, shadow: false },
+    subtitle: { font: 'Amiri', weight: 700, size: 42, color: '#f3e6cf', y: 1280, shadow: false },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-navy-gold', category: 'formal', name: 'كحلي وخطوط ذهبية', sample: 'التقرير السنوي',
+    paletteId: 'royal-navy', background: { scene: 'navyGoldRule', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 125, color: '#f0dfb5', effect: 'gold', y: 560, shadow: true },
+    subtitle: { font: 'Amiri', weight: 400, size: 42, color: '#d8c8a0', y: 1240 },
+    textAboveLayers: true,
+  },
+  {
+    id: 'c32-stone', category: 'formal', name: 'حجر منقوش', sample: 'نقوش الحضارة',
+    paletteId: 'sand-light', background: { scene: 'stoneEngraved', dim: 0 },
+    title: { font: 'Amiri', weight: 700, size: 95, color: '#3a342a', effect: 'engraved', y: 580, shadow: false },
+    subtitle: { font: 'Amiri', weight: 400, size: 40, color: '#4a4236', y: 1220, shadow: false },
+    textAboveLayers: true,
+  },
+
   {
     id: 's-topsecret', category: 'security', name: 'سري للغاية', sample: 'تقرير استخباراتي',
     paletteId: 'slate', background: { scene: 'dossier', dim: 0.25 },
@@ -5070,6 +5210,127 @@ function camo(ctx, w, h, r, cols) {
       ctx.fill();
     }
   }
+}
+
+// ── أدوات الخلفيات الرسمية الكلاسيكية (3.2) ──
+function clSpeck(ctx, w, h, r, density, rgb, maxA, size = 1.4) {
+  const k = w / 1000, n = Math.round(density * (w / 1000) * (h / 1500));
+  for (let i = 0; i < n; i++) {
+    ctx.fillStyle = `rgba(${rgb},${r() * maxA})`;
+    ctx.fillRect(r() * w, r() * h, size * k + 0.5, size * k + 0.5);
+  }
+}
+
+function clVignette(ctx, w, h, a = 0.5, inner = 0.3) {
+  const g = ctx.createRadialGradient(w / 2, h / 2, h * inner, w / 2, h / 2, h * 0.8);
+  g.addColorStop(0, 'rgba(0,0,0,0)');
+  g.addColorStop(1, `rgba(0,0,0,${a})`);
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, w, h);
+}
+
+/** نسيج قماش التجليد: خيوط أفقية وعمودية دقيقة */
+function clCloth(ctx, w, h, r, base, dark, light) {
+  ctx.fillStyle = base;
+  ctx.fillRect(0, 0, w, h);
+  const step = Math.max(1.5, 3 * (w / 1000));
+  for (let y = 0; y < h; y += step) {
+    ctx.fillStyle = r() < 0.5 ? `rgba(${dark},${0.08 + r() * 0.14})` : `rgba(${light},${0.03 + r() * 0.06})`;
+    ctx.fillRect(0, y, w, step * 0.5);
+  }
+  for (let x = 0; x < w; x += step) {
+    ctx.fillStyle = r() < 0.5 ? `rgba(${dark},${0.06 + r() * 0.1})` : `rgba(${light},${0.02 + r() * 0.05})`;
+    ctx.fillRect(x, 0, step * 0.5, h);
+  }
+  for (let i = 0; i < 40; i++) glow(ctx, r() * w, r() * h, w * (0.08 + r() * 0.2), `rgba(${r() < 0.5 ? dark : light},0.06)`);
+  clSpeck(ctx, w, h, r, 5000, dark, 0.25);
+}
+
+/** تأطير غائر بلا لون (ضغط أعمى) */
+function clBlind(ctx, w, h, m, k, dark, light) {
+  ctx.lineWidth = 2.5 * k;
+  ctx.strokeStyle = `rgba(${dark},0.55)`;
+  ctx.strokeRect(m + 1.5 * k, m + 1.5 * k, w - 2 * m, h - 2 * m);
+  ctx.strokeStyle = `rgba(${light},0.22)`;
+  ctx.strokeRect(m - 1.5 * k, m - 1.5 * k, w - 2 * m, h - 2 * m);
+}
+
+/** زخرفة زاوية صغيرة (ورقة وحلزونان) تتجه للداخل */
+function clFleuron(ctx, x, y, s, rot, color) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(rot);
+  ctx.fillStyle = color;
+  ctx.strokeStyle = color;
+  ctx.lineWidth = Math.max(1, s * 0.05);
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.bezierCurveTo(s * 0.4, s * 0.08, s * 0.6, s * 0.35, s * 0.62, s * 0.62);
+  ctx.bezierCurveTo(s * 0.35, s * 0.6, s * 0.08, s * 0.4, 0, 0);
+  ctx.fill();
+  [[1, 0], [0, 1]].forEach(([ax, ay]) => {
+    const ex = ax * s * 0.78 + ay * s * 0.12, ey = ay * s * 0.78 + ax * s * 0.12;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.quadraticCurveTo(ax * s * 0.5 - ay * s * 0.04, ay * s * 0.5 - ax * s * 0.04, ex, ey);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(ex + ay * s * 0.07, ey + ax * s * 0.07, s * 0.08, 0, S_TAU);
+    ctx.stroke();
+  });
+  ctx.beginPath();
+  ctx.arc(s * 0.72, s * 0.72, s * 0.05, 0, S_TAU);
+  ctx.fill();
+  ctx.restore();
+}
+
+/** إطار مذهّب مزدوج مع زخارف الزوايا */
+function clGiltFrame(ctx, w, h, k, color, m, fleuron = 60) {
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 3.5 * k;
+  ctx.strokeRect(m, m, w - 2 * m, h - 2 * m);
+  ctx.lineWidth = 1.4 * k;
+  const i = m + 14 * k;
+  ctx.strokeRect(i, i, w - 2 * i, h - 2 * i);
+  if (!fleuron) return;
+  const s = fleuron * k, j = i + 8 * k;
+  clFleuron(ctx, j, j, s, 0, color);
+  clFleuron(ctx, w - j, j, s, Math.PI / 2, color);
+  clFleuron(ctx, w - j, h - j, s, Math.PI, color);
+  clFleuron(ctx, j, h - j, s, -Math.PI / 2, color);
+}
+
+/** حافة مشطوفة: بارزة (raised) أو غائرة */
+function clBevel(ctx, x, y, w, h, d, raised, lightA = 0.18, darkA = 0.4) {
+  const L = `rgba(255,255,255,${lightA})`, D = `rgba(0,0,0,${darkA})`;
+  const quad = (pts, c) => { ctx.fillStyle = c; ctx.beginPath(); pts.forEach(([a, b], n) => (n ? ctx.lineTo(a, b) : ctx.moveTo(a, b))); ctx.closePath(); ctx.fill(); };
+  quad([[x, y], [x + w, y], [x + w - d, y + d], [x + d, y + d]], raised ? L : D);
+  quad([[x, y], [x + d, y + d], [x + d, y + h - d], [x, y + h]], raised ? L : D);
+  quad([[x, y + h], [x + d, y + h - d], [x + w - d, y + h - d], [x + w, y + h]], raised ? D : L);
+  quad([[x + w, y], [x + w, y + h], [x + w - d, y + h - d], [x + w - d, y + d]], raised ? D : L);
+}
+
+/** شريط ورق كريمي بحبيبات خفيفة */
+function clPaper(ctx, w, h, r, top, bottom) {
+  vGrad(ctx, w, h, [[0, top], [1, bottom]]);
+  for (let i = 0; i < 30; i++) glow(ctx, r() * w, r() * h, w * (0.1 + r() * 0.25), `rgba(${r() < 0.5 ? '120,90,40' : '255,255,245'},0.05)`);
+  clSpeck(ctx, w, h, r, 2500, '90,70,40', 0.18, 1.2);
+  const g = ctx.createRadialGradient(w / 2, h / 2, h * 0.35, w / 2, h / 2, h * 0.85);
+  g.addColorStop(0, 'rgba(0,0,0,0)');
+  g.addColorStop(1, 'rgba(110,80,30,0.22)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, w, h);
+}
+
+/** حلزون ذهبي للزخرفة النباتية */
+function clSpiral(ctx, cx, cy, R, dir, turns = 1.6) {
+  ctx.beginPath();
+  for (let t = 0; t <= 1; t += 0.02) {
+    const a = dir * t * turns * S_TAU, rr = R * (1 - t * 0.85);
+    const x = cx + Math.cos(a) * rr, y = cy + Math.sin(a) * rr;
+    t ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+  }
+  ctx.stroke();
 }
 
 const SCENES = [
@@ -7654,6 +7915,416 @@ const SCENES = [
       for (let i = 0; i < 6; i++) { const cx = r() * w, cy = r() * h * 0.45, R = (20 + r() * 40) * k; for (let j = 0; j < 6; j++) { const a = (j * Math.PI) / 3; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R); ctx.lineTo(cx + Math.cos(a + Math.PI / 3) * R, cy + Math.sin(a + Math.PI / 3) * R); ctx.stroke(); } }
     },
   },
+  // ── الإصدار 3.2: خلفيات رسمية كلاسيكية للكتب والمقالات ──
+  {
+    id: 'clothNavy', label: 'قماش تجليد كحلي', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clCloth(ctx, w, h, r, '#1c2a4a', '5,10,25', '160,180,220');
+      clVignette(ctx, w, h, 0.45);
+      clBlind(ctx, w, h, 60 * k, k, '0,0,0', '150,170,210');
+      clBlind(ctx, w, h, 78 * k, k, '0,0,0', '150,170,210');
+    },
+  },
+  {
+    id: 'clothBurgundy', label: 'قماش تجليد عنّابي', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clCloth(ctx, w, h, r, '#5a1620', '30,3,8', '230,160,160');
+      clVignette(ctx, w, h, 0.5);
+      clGiltFrame(ctx, w, h, k, '#cfa65a', 52 * k, 58);
+    },
+  },
+  {
+    id: 'clothGreen', label: 'قماش تجليد أخضر', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clCloth(ctx, w, h, r, '#1f3d2c', '4,18,10', '170,210,180');
+      clVignette(ctx, w, h, 0.45);
+      ctx.fillStyle = '#c9a45c';
+      [100, h / k - 100].forEach((y) => {
+        ctx.fillRect(0, (y - 12) * k, w, 4 * k);
+        ctx.fillRect(0, (y + 8) * k, w, 4 * k);
+        ctx.fillRect(0, (y - 3) * k, w, 1.5 * k);
+      });
+    },
+  },
+  {
+    id: 'leatherGilt', label: 'جلد مذهّب', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#4a2418'], [1, '#2a120a']]);
+      for (let i = 0; i < 70; i++) glow(ctx, r() * w, r() * h, (60 + r() * 180) * k, `rgba(${r() < 0.5 ? '20,6,2' : '120,62,36'},0.22)`);
+      clSpeck(ctx, w, h, r, 14000, '0,0,0', 0.25, 1.6);
+      clSpeck(ctx, w, h, r, 3000, '200,140,90', 0.08, 1.6);
+      clVignette(ctx, w, h, 0.6, 0.25);
+      const gold = '#d2aa5e';
+      clGiltFrame(ctx, w, h, k, gold, 44 * k, 70);
+      ctx.fillStyle = gold;
+      const m = 34 * k;
+      for (let x = 60 * k; x < w - 50 * k; x += 16 * k) { ctx.beginPath(); ctx.arc(x, m, 2.2 * k, 0, S_TAU); ctx.arc(x, h - m, 2.2 * k, 0, S_TAU); ctx.fill(); }
+      for (let y = 60 * k; y < h - 50 * k; y += 16 * k) { ctx.beginPath(); ctx.arc(m, y, 2.2 * k, 0, S_TAU); ctx.arc(w - m, y, 2.2 * k, 0, S_TAU); ctx.fill(); }
+      [[w / 2, 82 * k], [w / 2, h - 82 * k]].forEach(([x, y]) => {
+        ctx.beginPath(); ctx.moveTo(x, y - 14 * k); ctx.lineTo(x + 26 * k, y); ctx.lineTo(x, y + 14 * k); ctx.lineTo(x - 26 * k, y); ctx.closePath(); ctx.fill();
+      });
+    },
+  },
+  {
+    id: 'ebru', label: 'ورق مجزّع (إبرو)', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const img = ctx.createImageData(w, h), d = img.data;
+      const pal = [[44, 58, 92], [232, 222, 198], [142, 74, 58], [66, 112, 116], [188, 156, 98], [222, 210, 184]];
+      const N = 30, ph = r() * 6, ph2 = r() * 6;
+      for (let y = 0; y < h; y++) {
+        const v0 = y / h, s1 = 0.045 * Math.sin(v0 * S_TAU * 5 + ph);
+        for (let x = 0; x < w; x++) {
+          let u = x / w + s1;
+          const v = v0 + 0.035 * Math.sin(u * S_TAU * 9 + ph2);
+          u += 0.03 * Math.sin(v * S_TAU * 11) + 0.012 * Math.sin(v * S_TAU * 37);
+          const t = u * N + 0.7 * Math.sin(v * S_TAU * 2 + ph);
+          const i = Math.floor(t), f = t - i;
+          const c = pal[((i % 6) + 6) % 6];
+          const e = f < 0.04 || f > 0.98 ? 0.7 : 0.97 - 0.1 * Math.abs(f - 0.5);
+          const o = (y * w + x) * 4;
+          d[o] = c[0] * e; d[o + 1] = c[1] * e; d[o + 2] = c[2] * e; d[o + 3] = 255;
+        }
+      }
+      ctx.putImageData(img, 0, 0);
+      clSpeck(ctx, w, h, r, 3000, '0,0,0', 0.12);
+      clVignette(ctx, w, h, 0.35);
+    },
+  },
+  {
+    id: 'damask', label: 'داماسك', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#45152a'], [1, '#2a0b18']]);
+      const motif = (cx, cy, s) => {
+        ctx.save(); ctx.translate(cx, cy);
+        [1, -1].forEach((sx) => {
+          ctx.save(); ctx.scale(sx, 1);
+          ctx.beginPath();
+          ctx.moveTo(0, -s);
+          ctx.bezierCurveTo(s * 0.5, -s * 0.7, s * 0.62, -s * 0.2, s * 0.25, 0);
+          ctx.bezierCurveTo(s * 0.62, s * 0.2, s * 0.5, s * 0.7, 0, s);
+          ctx.lineTo(0, s * 0.72);
+          ctx.bezierCurveTo(s * 0.3, s * 0.5, s * 0.36, s * 0.2, s * 0.1, 0);
+          ctx.bezierCurveTo(s * 0.36, -s * 0.2, s * 0.3, -s * 0.5, 0, -s * 0.72);
+          ctx.closePath(); ctx.fill();
+          ctx.beginPath(); ctx.ellipse(s * 0.5, -s * 0.5, s * 0.18, s * 0.07, -0.8, 0, S_TAU); ctx.fill();
+          ctx.beginPath(); ctx.ellipse(s * 0.5, s * 0.5, s * 0.18, s * 0.07, 0.8, 0, S_TAU); ctx.fill();
+          ctx.beginPath(); ctx.ellipse(s * 0.42, 0, s * 0.14, s * 0.05, 0, 0, S_TAU); ctx.fill();
+          ctx.restore();
+        });
+        ctx.beginPath(); ctx.moveTo(0, -s * 0.35); ctx.lineTo(s * 0.12, 0); ctx.lineTo(0, s * 0.35); ctx.lineTo(-s * 0.12, 0); ctx.closePath(); ctx.fill();
+        ctx.restore();
+      };
+      ctx.fillStyle = 'rgba(214,130,150,0.16)';
+      const dx = 240 * k, dy = 320 * k;
+      for (let row = -1, y = 0; y < h + dy; row++, y += dy / 2) {
+        for (let x = row % 2 ? dx / 2 : 0; x < w + dx; x += dx) motif(x, y, (row % 2 ? 70 : 120) * k);
+      }
+      const g = ctx.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, 'rgba(255,220,230,0.08)'); g.addColorStop(0.5, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.2)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+      clSpeck(ctx, w, h, r, 4000, '0,0,0', 0.15);
+      clVignette(ctx, w, h, 0.5);
+    },
+  },
+  {
+    id: 'guilloche', label: 'نقش الشهادات', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#eef2e6'], [1, '#dde6d4']]);
+      clSpeck(ctx, w, h, r, 1500, '40,70,50', 0.1);
+      ctx.lineWidth = 1 * k;
+      ctx.strokeStyle = 'rgba(30,90,70,0.07)';
+      const cx = w / 2, cy = h * 0.47, R = 330 * k;
+      for (let j = 0; j < 48; j++) {
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate((j / 48) * Math.PI);
+        ctx.beginPath(); ctx.ellipse(0, 0, R, R * 0.38, 0, 0, S_TAU); ctx.stroke();
+        ctx.restore();
+      }
+      const band = (y0, y1) => {
+        const mid = (y0 + y1) / 2, A = (y1 - y0) / 2;
+        for (let i = 0; i < 14; i++) {
+          [0, Math.PI].forEach((p) => {
+            ctx.strokeStyle = `rgba(30,90,70,${p ? 0.28 : 0.4})`;
+            ctx.beginPath();
+            for (let x = 0; x <= w; x += 4 * k) {
+              const y = mid + A * Math.sin((x / w) * S_TAU * 7 + p + i * 0.22) * (0.4 + i / 23);
+              x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+            }
+            ctx.stroke();
+          });
+        }
+        ctx.fillStyle = 'rgba(30,90,70,0.55)';
+        ctx.fillRect(0, y0 - 8 * k, w, 2 * k); ctx.fillRect(0, y1 + 6 * k, w, 2 * k);
+      };
+      band(80 * k, 190 * k);
+      band(h - 190 * k, h - 80 * k);
+      ctx.strokeStyle = 'rgba(30,90,70,0.5)'; ctx.lineWidth = 2 * k;
+      ctx.strokeRect(30 * k, 30 * k, w - 60 * k, h - 60 * k);
+    },
+  },
+  {
+    id: 'certificate', label: 'إطار شهادة', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clPaper(ctx, w, h, r, '#f6eed9', '#ecdfc2');
+      const col = 'rgba(122,88,32,0.8)';
+      const m = 44 * k, t = 22 * k;
+      ctx.strokeStyle = col; ctx.lineWidth = 1.6 * k;
+      const wave = (horiz, fixed, from, to) => {
+        [0, Math.PI].forEach((p) => {
+          ctx.beginPath();
+          for (let s = from; s <= to; s += 3 * k) {
+            const o = fixed + t * 0.5 * Math.sin((s / k) * 0.12 + p);
+            horiz ? (s === from ? ctx.moveTo(s, o) : ctx.lineTo(s, o)) : s === from ? ctx.moveTo(o, s) : ctx.lineTo(o, s);
+          }
+          ctx.stroke();
+        });
+      };
+      wave(true, m + t / 2, m, w - m);
+      wave(true, h - m - t / 2, m, w - m);
+      wave(false, m + t / 2, m, h - m);
+      wave(false, w - m - t / 2, m, h - m);
+      ctx.lineWidth = 2.5 * k;
+      ctx.strokeRect(m - 6 * k, m - 6 * k, w - 2 * m + 12 * k, h - 2 * m + 12 * k);
+      ctx.lineWidth = 1.2 * k;
+      ctx.strokeRect(m + t + 10 * k, m + t + 10 * k, w - 2 * (m + t + 10 * k), h - 2 * (m + t + 10 * k));
+      ctx.strokeRect(m + t + 18 * k, m + t + 18 * k, w - 2 * (m + t + 18 * k), h - 2 * (m + t + 18 * k));
+      const j = m + t + 30 * k;
+      clFleuron(ctx, j, j, 70 * k, 0, col);
+      clFleuron(ctx, w - j, j, 70 * k, Math.PI / 2, col);
+      clFleuron(ctx, w - j, h - j, 70 * k, Math.PI, col);
+      clFleuron(ctx, j, h - j, 70 * k, -Math.PI / 2, col);
+    },
+  },
+  {
+    id: 'pinstripe', label: 'قماش مقلّم', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#2c3036'], [1, '#1b1e22']]);
+      clSpeck(ctx, w, h, r, 22000, '0,0,0', 0.3, 1.3);
+      clSpeck(ctx, w, h, r, 9000, '200,205,215', 0.07, 1.3);
+      ctx.lineWidth = 1.6 * k;
+      for (let x = 18 * k; x < w; x += 38 * k) {
+        for (let y = 0; y < h; y += 6 * k) {
+          ctx.strokeStyle = `rgba(215,218,225,${0.18 + r() * 0.22})`;
+          ctx.beginPath(); ctx.moveTo(x + (r() - 0.5) * k, y); ctx.lineTo(x + (r() - 0.5) * k, y + 5 * k); ctx.stroke();
+        }
+      }
+      glow(ctx, w * 0.3, h * 0.2, w * 0.9, 'rgba(255,255,255,0.05)');
+      clVignette(ctx, w, h, 0.5);
+    },
+  },
+  {
+    id: 'tweed', label: 'تويد صوفي', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      ctx.fillStyle = '#5a4a38'; ctx.fillRect(0, 0, w, h);
+      const cw = 36 * k, cols = ['rgba(120,100,74,', 'rgba(70,56,40,', 'rgba(150,128,96,', 'rgba(40,32,24,'];
+      ctx.lineWidth = 2.4 * k;
+      for (let c = 0, x = 0; x < w; c++, x += cw) {
+        const dir = c % 2 ? 1 : -1;
+        for (let y = -cw; y < h + cw; y += 5 * k) {
+          ctx.strokeStyle = cols[Math.floor(r() * 4)] + (0.5 + r() * 0.5) + ')';
+          ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + cw, y + dir * cw * 0.55); ctx.stroke();
+        }
+      }
+      clSpeck(ctx, w, h, r, 1200, '160,60,40', 0.5, 2);
+      clSpeck(ctx, w, h, r, 900, '60,110,110', 0.45, 2);
+      clVignette(ctx, w, h, 0.5);
+    },
+  },
+  {
+    id: 'mahogany', label: 'خشب ماهوجني مصقول', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#4e1c10'], [1, '#2e0e07']]);
+      for (let i = 0; i < 140; i++) {
+        const x0 = r() * w, f = 0.5 + r() * 2, ph = r() * 6, A = (8 + r() * 30) * k;
+        ctx.strokeStyle = r() < 0.6 ? `rgba(20,4,0,${0.15 + r() * 0.25})` : `rgba(170,80,45,${0.06 + r() * 0.1})`;
+        ctx.lineWidth = (0.8 + r() * 3) * k;
+        ctx.beginPath();
+        for (let y = 0; y <= h; y += 20 * k) {
+          const x = x0 + A * Math.sin((y / h) * S_TAU * f + ph);
+          y ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+        }
+        ctx.stroke();
+      }
+      const m = 90 * k;
+      ctx.fillStyle = 'rgba(255,190,140,0.05)';
+      ctx.fillRect(m + 20 * k, m + 20 * k, w - 2 * m - 40 * k, h - 2 * m - 40 * k);
+      clBevel(ctx, m, m, w - 2 * m, h - 2 * m, 20 * k, true, 0.12, 0.45);
+      const g = ctx.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, 'rgba(255,220,190,0.1)'); g.addColorStop(0.45, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(0,0,0,0.25)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    },
+  },
+  {
+    id: 'moire', label: 'حرير مموّج', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#33415c'], [1, '#1a2234']]);
+      ctx.lineWidth = 3 * k;
+      [[1.3, 0.05, 7], [1.7, 0.035, 7.4]].forEach(([f, sh, gap]) => {
+        ctx.strokeStyle = 'rgba(220,230,250,0.05)';
+        for (let i = -20; i < h / (gap * k) + 20; i++) {
+          ctx.beginPath();
+          for (let x = 0; x <= w; x += 10 * k) {
+            const y = i * gap * k + 40 * k * Math.sin((x / w) * S_TAU * f + i * sh);
+            x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+          }
+          ctx.stroke();
+        }
+      });
+      glow(ctx, w * 0.25, h * 0.2, w * 0.8, 'rgba(230,240,255,0.1)');
+      clVignette(ctx, w, h, 0.5);
+    },
+  },
+  {
+    id: 'laidPaper', label: 'ورق مضلّع فاخر', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clPaper(ctx, w, h, r, '#f5eedf', '#ece2cc');
+      for (let y = 0; y < h; y += 3.2 * k) { ctx.fillStyle = `rgba(110,90,50,${0.03 + r() * 0.025})`; ctx.fillRect(0, y, w, 1 * k + 0.3); }
+      for (let x = 30 * k; x < w; x += 72 * k) { ctx.fillStyle = 'rgba(110,90,50,0.07)'; ctx.fillRect(x, 0, 2 * k + 0.3, h); }
+      ctx.lineWidth = 0.8 * k;
+      for (let i = 0; i < 160; i++) {
+        ctx.strokeStyle = `rgba(100,80,50,${0.04 + r() * 0.06})`;
+        const x = r() * w, y = r() * h, L = (8 + r() * 20) * k;
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + L * 0.5, y + (r() - 0.5) * L, x + L, y + (r() - 0.5) * L * 0.5); ctx.stroke();
+      }
+    },
+  },
+  {
+    id: 'waxSeal', label: 'ورقة وختم شمعي', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clPaper(ctx, w, h, r, '#f4ead3', '#e7d7b6');
+      ctx.strokeStyle = 'rgba(90,60,30,0.55)'; ctx.lineWidth = 2 * k;
+      ctx.strokeRect(56 * k, 56 * k, w - 112 * k, h - 112 * k);
+      ctx.lineWidth = 0.8 * k;
+      ctx.strokeRect(66 * k, 66 * k, w - 132 * k, h - 132 * k);
+      const cx = w / 2, cy = h * 0.8, R = 92 * k;
+      ctx.fillStyle = '#7d0f18';
+      [[-1, 0.42], [1, -0.42]].forEach(([s, a]) => {
+        ctx.save(); ctx.translate(cx + s * 30 * k, cy + 40 * k); ctx.rotate(a);
+        ctx.beginPath(); ctx.moveTo(-26 * k, 0); ctx.lineTo(26 * k, 0); ctx.lineTo(26 * k, 210 * k); ctx.lineTo(0, 185 * k); ctx.lineTo(-26 * k, 210 * k); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(-26 * k, 0, 8 * k, 205 * k); ctx.fillStyle = '#7d0f18';
+        ctx.restore();
+      });
+      ctx.save();
+      ctx.shadowColor = 'rgba(60,20,10,0.45)'; ctx.shadowBlur = 18 * k; ctx.shadowOffsetY = 6 * k;
+      const g = ctx.createRadialGradient(cx - R * 0.3, cy - R * 0.3, R * 0.1, cx, cy, R * 1.2);
+      g.addColorStop(0, '#c02a30'); g.addColorStop(1, '#5a0810');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      for (let i = 0; i <= 20; i++) {
+        const a = (i / 20) * S_TAU, rr = R * (1 + (i % 20 ? (r() - 0.3) * 0.16 : 0));
+        i ? ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr) : ctx.moveTo(cx + rr, cy);
+      }
+      ctx.closePath(); ctx.fill();
+      ctx.restore();
+      ctx.lineWidth = 4 * k;
+      ctx.strokeStyle = 'rgba(40,0,5,0.5)'; ctx.beginPath(); ctx.arc(cx + 1.5 * k, cy + 1.5 * k, R * 0.68, 0, S_TAU); ctx.stroke();
+      ctx.strokeStyle = 'rgba(255,170,170,0.3)'; ctx.beginPath(); ctx.arc(cx - 1.5 * k, cy - 1.5 * k, R * 0.68, 0, S_TAU); ctx.stroke();
+      ctx.lineWidth = 3 * k; ctx.strokeStyle = 'rgba(60,0,8,0.55)';
+      ctx.beginPath();
+      for (let i = 0; i < 16; i++) {
+        const a = (i / 16) * S_TAU - Math.PI / 2, rr = i % 2 ? R * 0.22 : R * 0.48;
+        i ? ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr) : ctx.moveTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr);
+      }
+      ctx.closePath(); ctx.stroke();
+    },
+  },
+  {
+    id: 'acanthus', label: 'زخرفة نباتية كلاسيكية', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#142a1d'], [1, '#0a160f']]);
+      clSpeck(ctx, w, h, r, 5000, '0,0,0', 0.2);
+      glow(ctx, w / 2, h / 2, w * 0.7, 'rgba(120,160,120,0.08)');
+      const gold = '#c9a45c';
+      const vine = (y0, flip) => {
+        ctx.strokeStyle = gold; ctx.fillStyle = gold; ctx.lineWidth = 3 * k;
+        const A = 46 * k, L = 250 * k;
+        ctx.beginPath();
+        for (let x = 0; x <= w; x += 5 * k) { const y = y0 + A * Math.sin((x / L) * S_TAU); x ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
+        ctx.stroke();
+        ctx.lineWidth = 2.2 * k;
+        for (let x = L / 4, n = 0; x < w + L; x += L / 2, n++) {
+          const s = n % 2 ? 1 : -1, cy = y0 + s * A;
+          clSpiral(ctx, x, cy + s * 38 * k, 34 * k, s);
+          ctx.save(); ctx.translate(x - 40 * k, cy); ctx.rotate(s * -0.6);
+          ctx.beginPath(); ctx.ellipse(0, 0, 30 * k, 9 * k, 0, 0, S_TAU); ctx.fill(); ctx.restore();
+          ctx.save(); ctx.translate(x + 40 * k, cy); ctx.rotate(s * 0.6);
+          ctx.beginPath(); ctx.ellipse(0, 0, 30 * k, 9 * k, 0, 0, S_TAU); ctx.fill(); ctx.restore();
+        }
+        ctx.fillRect(0, y0 - (flip ? -1 : 1) * 110 * k, w, 3 * k);
+        ctx.fillRect(0, y0 - (flip ? -1 : 1) * 120 * k, w, 1.2 * k);
+      };
+      vine(200 * k, false);
+      vine(h - 200 * k, true);
+    },
+  },
+  {
+    id: 'classicBands', label: 'أشرطة كلاسيكية', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      clPaper(ctx, w, h, r, '#f1e7d0', '#e8dbbd');
+      const top = h * 0.3, bot = h * 0.78;
+      ctx.fillStyle = '#6e1a1f';
+      ctx.fillRect(0, 0, w, top); ctx.fillRect(0, bot, w, h - bot);
+      clSpeck(ctx, w, top, r, 2500, '0,0,0', 0.2);
+      ctx.save(); ctx.translate(0, bot); clSpeck(ctx, w, h - bot, r, 2000, '0,0,0', 0.2); ctx.restore();
+      ctx.fillStyle = '#e9d9b6';
+      ctx.fillRect(0, top - 22 * k, w, 3 * k); ctx.fillRect(0, bot + 19 * k, w, 3 * k);
+      ctx.fillStyle = 'rgba(110,26,31,0.8)';
+      ctx.fillRect(0, top + 14 * k, w, 2 * k); ctx.fillRect(0, bot - 16 * k, w, 2 * k);
+    },
+  },
+  {
+    id: 'navyGoldRule', label: 'كحلي بخطوط ذهبية', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#162545'], [1, '#0b1428']]);
+      clSpeck(ctx, w, h, r, 6000, '0,0,0', 0.2);
+      glow(ctx, w * 0.2, h * 0.12, w * 0.9, 'rgba(160,190,255,0.08)');
+      const gold = '#d4af6a';
+      ctx.fillStyle = gold;
+      [0.27, 0.73].forEach((f) => {
+        const y = h * f;
+        ctx.fillRect(w * 0.14, y - 5 * k, w * 0.72, 2.5 * k);
+        ctx.fillRect(w * 0.14, y + 3 * k, w * 0.72, 1.2 * k);
+        ctx.beginPath(); ctx.moveTo(w / 2, y - 14 * k); ctx.lineTo(w / 2 + 14 * k, y); ctx.lineTo(w / 2, y + 14 * k); ctx.lineTo(w / 2 - 14 * k, y); ctx.closePath(); ctx.fill();
+      });
+      ctx.strokeStyle = gold; ctx.lineWidth = 3 * k;
+      const m = 50 * k, L = 100 * k;
+      [[m, m, 1, 1], [w - m, m, -1, 1], [w - m, h - m, -1, -1], [m, h - m, 1, -1]].forEach(([x, y, sx, sy]) => {
+        ctx.beginPath(); ctx.moveTo(x + sx * L, y); ctx.lineTo(x, y); ctx.lineTo(x, y + sy * L); ctx.stroke();
+      });
+    },
+  },
+  {
+    id: 'stoneEngraved', label: 'حجر منقوش', cat: 'classic',
+    draw(ctx, w, h, r) {
+      const k = w / 1000;
+      vGrad(ctx, w, h, [[0, '#ddd6c6'], [1, '#c9c0ad']]);
+      for (let i = 0; i < 80; i++) glow(ctx, r() * w, r() * h, (40 + r() * 160) * k, `rgba(${r() < 0.5 ? '120,110,90' : '250,246,236'},0.12)`);
+      clSpeck(ctx, w, h, r, 16000, '80,70,55', 0.3, 1.3);
+      clSpeck(ctx, w, h, r, 4000, '255,255,250', 0.25, 1.3);
+      const x = 110 * k, y = 400 * k, pw = w - 220 * k, ph = 720 * k;
+      clBevel(ctx, x, y, pw, ph, 16 * k, false, 0.45, 0.3);
+      ctx.strokeStyle = 'rgba(70,60,45,0.4)'; ctx.lineWidth = 2 * k;
+      ctx.strokeRect(x + 34 * k, y + 34 * k, pw - 68 * k, ph - 68 * k);
+      ctx.strokeStyle = 'rgba(255,255,250,0.5)';
+      ctx.strokeRect(x + 36 * k, y + 36 * k, pw - 68 * k, ph - 68 * k);
+      clVignette(ctx, w, h, 0.25);
+    },
+  },
 ];
 
 const sceneCache = new Map();
@@ -10172,6 +10843,11 @@ function stemMatch(form, stem) {
 }
 
 const SCENE_TAGS = {
+  clothNavy: 'classic formal essay research religious minimal', clothBurgundy: 'classic formal luxury poetry history', clothGreen: 'classic formal history religious',
+  leatherGilt: 'classic luxury history religious', ebru: 'classic poetry history essay', damask: 'classic luxury romance poetry', guilloche: 'formal light minimal research',
+  certificate: 'formal classic light history', pinstripe: 'formal modern minimal selfdev', tweed: 'classic essay history adventure', mahogany: 'classic history luxury',
+  moire: 'formal luxury calm minimal', laidPaper: 'formal light minimal essay calm', waxSeal: 'classic history light romance', acanthus: 'classic luxury poetry history',
+  classicBands: 'classic light novel essay', navyGoldRule: 'formal classic minimal research', stoneEngraved: 'classic history ruins light',
   mountains: 'mountain dawn calm novel poetry', dunes: 'desert night history religious', city: 'city night modern crime novel',
   sea: 'sea storm adventure novel', forest: 'forest mystery horror', galaxy: 'space night scifi', mosques: 'mosque religious history dawn ramadan',
   oldcity: 'history night religious novel', marble: 'luxury minimal essay', goldMarble: 'luxury classic religious selfdev',
@@ -10542,6 +11218,130 @@ function templateFromDoc(doc, name) {
     if (doc.texts[k]?.visible) tpl[k] = style(doc.texts[k], true);
   });
   return tpl;
+}
+
+// ===== components/Carousel.jsx =====
+/**
+ * عرض دوّار أفقي: العنصر في الوسط هو المختار، وعلى جانبيه السابق والتالي.
+ * السحب أفقياً أو الأسهم أو الضغط على عنصر جانبي ينقل إليه. التمرير العمودي للوحة لا يتأثر.
+ * الاتجاه عربي: التالي على اليسار والسابق على اليمين.
+ */
+function Carousel({ items, index, onIndex, renderItem, getKey, onActivate, cardWidth = 118, cardHeight = 177, caption }) {
+  const n = items.length;
+  const drag = useRef(null);
+  const [dx, setDx] = useState(0);
+  if (!n) return null;
+  const i0 = ((index % n) + n) % n;
+  const go = (d) => onIndex((((i0 + d) % n) + n) % n, d);
+  const offsets = n >= 5 ? [-2, -1, 0, 1, 2] : n === 4 ? [-1, 0, 1, 2] : n === 3 ? [-1, 0, 1] : n === 2 ? [0, 1] : [0];
+  const step = cardWidth * 0.78;
+
+  const onDown = (e) => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, on: false, moved: false };
+  };
+  const onMove = (e) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    const mx = e.clientX - d.x, my = e.clientY - d.y;
+    if (!d.on) {
+      if (Math.abs(my) > 10 && Math.abs(my) > Math.abs(mx)) { drag.current = null; return; }
+      if (Math.abs(mx) < 8) return;
+      d.on = true;
+      try { e.currentTarget.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+    d.moved = true;
+    setDx(mx);
+  };
+  const onUp = (e) => {
+    const d = drag.current;
+    drag.current = null;
+    if (!d || !d.on) return;
+    e.preventDefault();
+    const moved = dx;
+    setDx(0);
+    if (Math.abs(moved) > 28) {
+      const steps = Math.max(1, Math.min(3, Math.round(Math.abs(moved) / step)));
+      go(moved > 0 ? steps : -steps); // السحب يميناً يُظهر التالي القادم من اليسار
+    }
+    // نمنع النقرة التي تلي السحب
+    const stop = (ev) => { ev.stopPropagation(); ev.preventDefault(); };
+    window.addEventListener('click', stop, { capture: true, once: true });
+    setTimeout(() => window.removeEventListener('click', stop, { capture: true }), 0);
+  };
+
+  return (
+    <div className="select-none">
+      <div
+        className="relative overflow-hidden"
+        style={{ height: cardHeight + 14, touchAction: 'pan-y', perspective: '900px' }}
+        onPointerDown={onDown}
+        onPointerMove={onMove}
+        onPointerUp={onUp}
+        onPointerCancel={() => { drag.current = null; setDx(0); }}
+      >
+        {offsets.map((d) => {
+          const i = (((i0 + d) % n) + n) % n;
+          const item = items[i];
+          const a = Math.abs(d);
+          const shift = -d * step + dx;
+          const scale = d === 0 ? 1 : a === 1 ? 0.8 : 0.66;
+          return (
+            <div
+              key={getKey(item)}
+              role="button"
+              tabIndex={-1}
+              onClick={() => (d === 0 ? onActivate?.(item, i) : go(d))}
+              className="absolute cursor-pointer overflow-hidden rounded-xl border bg-ink-900"
+              style={{
+                width: cardWidth,
+                height: cardHeight,
+                top: 6,
+                left: '50%',
+                marginLeft: -cardWidth / 2,
+                transform: `translateX(${shift}px) scale(${scale}) rotateY(${d * 22}deg)`,
+                opacity: a === 0 ? 1 : a === 1 ? 0.72 : 0.3,
+                zIndex: 10 - a,
+                transition: dx ? 'none' : 'transform .32s cubic-bezier(.2,.8,.2,1), opacity .32s',
+                borderColor: d === 0 ? '#d4af6a' : 'rgba(255,255,255,.1)',
+                boxShadow: d === 0 ? '0 10px 30px rgba(0,0,0,.55), 0 0 0 2px rgba(212,175,106,.25)' : 'none',
+              }}
+            >
+              {renderItem(item, d === 0)}
+            </div>
+          );
+        })}
+        {n > 1 && (
+          <>
+            <button type="button" onClick={() => go(-1)} aria-label="السابق" style={{ right: 0, zIndex: 20 }} className="absolute top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-white/10 bg-ink-950 text-stone-200">›</button>
+            <button type="button" onClick={() => go(1)} aria-label="التالي" style={{ left: 0, zIndex: 20 }} className="absolute top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-white/10 bg-ink-950 text-stone-200">‹</button>
+          </>
+        )}
+      </div>
+      <div className="mt-1 flex items-center justify-between gap-2 text-[11.5px]">
+        <span className="min-w-0 truncate text-stone-200">{caption ? caption(items[i0], i0) : ''}</span>
+        <span className="shrink-0 tabular-nums text-stone-500" dir="ltr">{i0 + 1} / {n}</span>
+      </div>
+    </div>
+  );
+}
+
+/** شريط اختيار أفقي بسيط (للتصنيفات) */
+function ChipStrip({ items, value, onChange }) {
+  return (
+    <div className="scroll-thin flex gap-1.5 overflow-x-auto pb-1">
+      {items.map((t) => (
+        <button
+          key={t.id}
+          type="button"
+          onClick={() => onChange(t.id)}
+          className={`shrink-0 rounded-full px-3 py-1 text-[12px] transition ${value === t.id ? 'bg-gold-400 font-bold text-ink-950' : 'border border-white/10 bg-ink-900 text-stone-400'}`}
+        >
+          {t.label}
+        </button>
+      ))}
+    </div>
+  );
 }
 
 // ===== components/tabs/TemplatesTab.jsx =====
@@ -11405,6 +12205,7 @@ function LibraryTab({ onAddImage }) {
   const [query, setQuery] = useState('');
   const [color, setColor] = useState('#d4af6a');
   const [results, setResults] = useState([]);
+  const [pick, setPick] = useState(0);
   const [status, setStatus] = useState({ loading: false, error: null, adding: null });
 
   const suggestions = mode === 'icons' ? ICON_SUGGESTIONS : PNG_SUGGESTIONS;
@@ -11419,6 +12220,7 @@ function LibraryTab({ onAddImage }) {
           ? await searchIcons(term)
           : await searchTransparentPNG(term, (done, total) => setStatus((st) => ({ ...st, progress: `فحص الشفافية ${done}/${total}` })));
       setResults(list);
+      setPick(0);
       setStatus({
         loading: false,
         adding: null,
@@ -11493,7 +12295,7 @@ function LibraryTab({ onAddImage }) {
           </button>
         </form>
 
-        <div className="flex flex-wrap gap-1.5">
+        <div className="scroll-thin flex gap-1.5 overflow-x-auto pb-1">
           {suggestions.map(([ar, en]) => (
             <button
               key={en}
@@ -11502,7 +12304,7 @@ function LibraryTab({ onAddImage }) {
                 setQuery(ar);
                 search(en);
               }}
-              className="rounded-full border border-white/10 bg-ink-900 px-2.5 py-1 text-[11px] text-stone-400 transition hover:border-gold-500/50 hover:text-gold-200"
+              className="shrink-0 rounded-full border border-white/10 bg-ink-900 px-2.5 py-1 text-[11px] text-stone-400 transition hover:border-gold-500/50 hover:text-gold-200"
             >
               {ar}
             </button>
@@ -11515,45 +12317,32 @@ function LibraryTab({ onAddImage }) {
       </Section>
 
       {results.length > 0 && (
-        <Section title={`النتائج (${results.length})`} hint={mode === 'icons' ? 'اضغط على أي عنصر لإضافته إلى الغلاف' : 'صور PNG شفافة فقط (فُحصت تلقائياً) — اضغط لإضافتها'}>
-          {mode === 'icons' ? (
-            <div className="grid grid-cols-6 gap-1.5">
-              {results.map((name) => (
-                <button
-                  key={name}
-                  type="button"
-                  title={name}
-                  disabled={!!status.adding}
-                  onClick={() => addIcon(name)}
-                  className={`grid aspect-square place-items-center rounded-lg border bg-ink-900 p-1.5 transition hover:border-gold-400 ${
-                    status.adding === name ? 'animate-pulse border-gold-400' : 'border-white/5'
-                  }`}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={iconSvgUrl(name, color)} alt={name} loading="lazy" className="h-full w-full object-contain" />
-                </button>
-              ))}
-            </div>
-          ) : (
-            <div className="grid grid-cols-3 gap-2">
-              {results.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  title={`${item.title}\n${item.artist}\n${item.license}`}
-                  disabled={!!status.adding}
-                  onClick={() => addPng(item)}
-                  className={`overflow-hidden rounded-lg border bg-[conic-gradient(#1f1b16_25%,#15120f_0_50%,#1f1b16_0_75%,#15120f_0)] bg-[length:12px_12px] text-right transition hover:border-gold-400 ${
-                    status.adding === item.id ? 'animate-pulse border-gold-400' : 'border-white/5'
-                  }`}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={item.thumb} alt={item.title} loading="lazy" className="aspect-square w-full object-contain p-1" />
-                  <div className="truncate bg-ink-900 px-1.5 py-1 text-[9px] text-stone-500" dir="ltr">{item.license}</div>
-                </button>
-              ))}
-            </div>
-          )}
+        <Section title={`النتائج (${results.length})`} hint="اسحب يميناً أو يساراً للتصفّح، ثم أضف العنصر الذي في الوسط">
+          <Carousel
+            items={results}
+            index={pick}
+            onIndex={setPick}
+            getKey={(it) => (mode === 'icons' ? it : it.id)}
+            onActivate={(it) => (mode === 'icons' ? addIcon(it) : addPng(it))}
+            cardWidth={128}
+            cardHeight={128}
+            renderItem={(it) => (
+              <div className="grid h-full w-full place-items-center bg-[conic-gradient(#1f1b16_25%,#15120f_0_50%,#1f1b16_0_75%,#15120f_0)] bg-[length:12px_12px] p-3">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={mode === 'icons' ? iconSvgUrl(it, color) : it.thumb} alt="" draggable={false} className="h-full w-full object-contain" />
+              </div>
+            )}
+            caption={(it) => (mode === 'icons' ? it.split(':')[1] || it : `${it.title} · ${it.license}`)}
+          />
+          {(() => {
+            const it = results[Math.min(pick, results.length - 1)];
+            const busy = status.adding === (mode === 'icons' ? it : it.id);
+            return (
+              <Button variant="primary" className="w-full" disabled={!!status.adding} onClick={() => (mode === 'icons' ? addIcon(it) : addPng(it))}>
+                {busy ? 'جارٍ الإضافة…' : '＋ أضف إلى الغلاف'}
+              </Button>
+            );
+          })()}
           <p className="text-[11px] leading-relaxed text-stone-500">
             {mode === 'icons'
               ? 'الأيقونات من مجموعات مفتوحة المصدر عبر Iconify، وتُضاف كـ PNG شفاف بدقة 1024px.'
@@ -11664,18 +12453,11 @@ const BLEND_OPTIONS = [
   { value: 'source-over', label: 'عادي' },
 ];
 
-function ScenePreview({ id }) {
-  const ref = useRef(null);
-  useEffect(() => {
-    if (ref.current) drawScenePreview(ref.current, id);
-  }, [id]);
-  return <canvas ref={ref} width={100} height={150} className="aspect-[2/3] w-full" />;
-}
-
 /** خلفيات جاهزة مرسومة داخل التطبيق — تعمل دون إنترنت */
 const TEXTURE_SCENES = new Set(['marble', 'goldMarble', 'wood', 'leather', 'tiles', 'hexagons', 'watercolor', 'mesh', 'abstractWaves', 'velvet', 'goldFoil', 'artDeco', 'smoke', 'papyrus', 'arabesque', 'grainGradient', 'oldPaper', 'bokeh', 'inkSplash', 'marbleWhite', 'concreteWall', 'goldBrush', 'paperLayers', 'fluid']);
 const SCENE_TABS = [
   { id: 'scenes', label: 'مشاهد' },
+  { id: 'classic', label: 'رسمية كلاسيكية' },
   { id: 'security', label: 'أمني وعسكري' },
   { id: 'textures', label: 'أنسجة وفن' },
   { id: 'academic', label: 'أكاديمي وصحافة' },
@@ -11683,54 +12465,58 @@ const SCENE_TABS = [
   { id: 'all', label: 'الكل' },
 ];
 
+function sceneTabOf(sc) {
+  if (sc.cat === 'pattern') return 'pattern';
+  if (sc.cat === 'academic') return 'academic';
+  if (sc.cat === 'classic') return 'classic';
+  if (sc.cat) return 'security';
+  return TEXTURE_SCENES.has(sc.id) ? 'textures' : 'scenes';
+}
+
+function ScenePreview({ id }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (ref.current) drawScenePreview(ref.current, id);
+  }, [id]);
+  return <canvas ref={ref} width={160} height={240} className="h-full w-full" />;
+}
+
 function SceneGallery({ onPick, activeScene }) {
-  const [busy, setBusy] = useState(null);
-  const [tab, setTab] = useState('scenes');
-  const list = SCENES.filter((sc) => {
-    if (tab === 'all') return true;
-    if (tab === 'pattern') return sc.cat === 'pattern';
-    if (tab === 'academic') return sc.cat === 'academic';
-    if (tab === 'security') return !!sc.cat && sc.cat !== 'pattern' && sc.cat !== 'academic';
-    if (sc.cat) return false;
-    return (tab === 'textures') === TEXTURE_SCENES.has(sc.id);
+  const [tab, setTab] = useState(() => {
+    const sc = SCENES.find((x) => x.id === activeScene);
+    return sc ? sceneTabOf(sc) : 'scenes';
   });
+  const list = tab === 'all' ? SCENES : SCENES.filter((sc) => sceneTabOf(sc) === tab);
+  const [index, setIndex] = useState(() => Math.max(0, list.findIndex((sc) => sc.id === activeScene)));
+  const timer = useRef(0);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const apply = (sc, delay = 220) => {
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => onPick(getSceneUrl(sc.id), sc.id), delay);
+  };
   return (
-    <Section title="خلفيات جاهزة" hint={`${SCENES.length} مشهداً ونسيجاً مرسومة داخل التطبيق — تعمل دون إنترنت، وكل خلفية قابلة للتلوين`}>
-      <div className="grid grid-cols-3 gap-1.5">
-        {SCENE_TABS.map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            onClick={() => setTab(t.id)}
-            className={`rounded-lg py-1.5 text-[12px] ${tab === t.id ? 'bg-gold-400 font-bold text-ink-950' : 'bg-ink-900 text-stone-400'}`}
-          >
-            {t.label}
-          </button>
-        ))}
-      </div>
-      <div className="grid grid-cols-3 gap-2">
-        {list.map((sc) => (
-          <button
-            key={sc.id}
-            type="button"
-            disabled={!!busy}
-            onClick={() => {
-              setBusy(sc.id);
-              // نؤجل قليلاً ليظهر مؤشر التحميل قبل الرسم بدقة كاملة
-              setTimeout(() => {
-                onPick(getSceneUrl(sc.id), sc.id);
-                setBusy(null);
-              }, 30);
-            }}
-            className={`overflow-hidden rounded-xl border text-right transition ${
-              activeScene === sc.id ? 'border-gold-400 ring-2 ring-gold-400/30' : 'border-white/10 hover:border-white/30'
-            } ${busy === sc.id ? 'animate-pulse' : ''}`}
-          >
-            <ScenePreview id={sc.id} />
-            <div className="truncate bg-ink-900 px-2 py-1.5 text-[11px] text-stone-300">{sc.label}</div>
-          </button>
-        ))}
-      </div>
+    <Section title="خلفيات جاهزة" hint={`${SCENES.length} خلفية مرسومة داخل التطبيق. اسحب يميناً أو يساراً، والخلفية التي في الوسط تُطبَّق على الغلاف.`}>
+      <ChipStrip
+        items={SCENE_TABS}
+        value={tab}
+        onChange={(t) => {
+          setTab(t);
+          const l = t === 'all' ? SCENES : SCENES.filter((sc) => sceneTabOf(sc) === t);
+          setIndex(Math.max(0, l.findIndex((sc) => sc.id === activeScene)));
+        }}
+      />
+      <Carousel
+        items={list}
+        index={index}
+        getKey={(sc) => sc.id}
+        onIndex={(i) => {
+          setIndex(i);
+          apply(list[i]);
+        }}
+        onActivate={(sc) => apply(sc, 0)}
+        renderItem={(sc) => <ScenePreview id={sc.id} />}
+        caption={(sc) => `${sc.label}${activeScene === sc.id ? ' · مطبّقة' : ' · اضغط لتطبيقها'}`}
+      />
     </Section>
   );
 }
@@ -11848,7 +12634,7 @@ function PalettesTab({
     <>
       {background && bgSection}
 
-      <SceneGallery activeScene={background?.scene} onPick={(src, scene) => onSetBackground(src, { scene })} />
+      <SceneGallery activeScene={background?.scene} onPick={(src, scene) => onSetBackground(src, { scene, quiet: true, historyKey: 'scene-carousel' })} />
 
       <AIGenerator onResult={(src) => onSetBackground(src, { generated: true })} />
 
@@ -11857,34 +12643,26 @@ function PalettesTab({
 
       <Section title="النمط اللوني" hint={`${PALETTES.length} نمطاً لونياً + النمط المقترح من صورك`}>
         <SelectField value={paletteId} onChange={onChangePalette} options={options} />
-        <div className="grid grid-cols-3 gap-2.5">
-          {customPalette && (
-            <PaletteCard palette={{ id: 'custom', ...customPalette }} active={paletteId === 'custom'} onClick={() => onChangePalette('custom')} star />
-          )}
-          {PALETTES.map((p) => (
-            <PaletteCard key={p.id} palette={p} active={p.id === paletteId} onClick={() => onChangePalette(p.id)} />
-          ))}
-        </div>
+        <PaletteCarousel paletteId={paletteId} customPalette={customPalette} onChangePalette={onChangePalette} />
       </Section>
     </>
   );
 }
 
-function PaletteCard({ palette, active, onClick, star }) {
+function PaletteCarousel({ paletteId, customPalette, onChangePalette }) {
+  const list = [...(customPalette ? [{ id: 'custom', ...customPalette, name: `★ ${customPalette.name || 'نمط مخصص'}` }] : []), ...PALETTES];
+  const index = Math.max(0, list.findIndex((p) => p.id === paletteId));
   return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`overflow-hidden rounded-xl border text-right transition ${
-        active ? 'border-gold-400 ring-2 ring-gold-400/30' : 'border-white/10 hover:border-white/30'
-      }`}
-    >
-      <div className="aspect-[2/3]" style={{ background: paletteToCss(palette) }} />
-      <div className="truncate bg-ink-900 px-2 py-1.5 text-[11px] text-stone-300">
-        {star && '★ '}
-        {palette.name}
-      </div>
-    </button>
+    <Carousel
+      items={list}
+      index={index}
+      getKey={(p) => p.id}
+      onIndex={(i) => onChangePalette(list[i].id)}
+      cardWidth={96}
+      cardHeight={144}
+      renderItem={(p) => <div className="h-full w-full" style={{ background: paletteToCss(p) }} />}
+      caption={(p) => p.name}
+    />
   );
 }
 
@@ -11894,22 +12672,62 @@ function PaletteCard({ palette, active, onClick, star }) {
 
 
 
+/** معاينة مصغّرة لطبقة مؤثر فوق خلفية داكنة */
+function OverlayPreview({ item }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const c = ref.current;
+    if (!c) return;
+    const ctx = c.getContext('2d');
+    const g = ctx.createLinearGradient(0, 0, 0, c.height);
+    g.addColorStop(0, '#3a3a48');
+    g.addColorStop(1, '#141418');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, c.width, c.height);
+    const tmp = document.createElement('canvas');
+    tmp.width = c.width;
+    tmp.height = c.height;
+    const t = tmp.getContext('2d');
+    t.scale(c.width / COVER_W, c.height / COVER_H);
+    try {
+      item.draw(t, COVER_W, COVER_H, rng([...item.id].reduce((v, ch) => v * 31 + ch.charCodeAt(0), 7)));
+    } catch (e) {}
+    ctx.globalCompositeOperation = item.blend === 'source-over' ? 'source-over' : item.blend;
+    ctx.globalAlpha = Math.min(1, item.opacity + 0.25);
+    ctx.drawImage(tmp, 0, 0);
+  }, [item]);
+  return <canvas ref={ref} width={120} height={180} className="h-full w-full" />;
+}
+
 function LayersTab({ layers, onChangeLayer, onResetLayers, textAboveLayers, onToggleTextAbove, grade, onChangeGrade }) {
+  const [group, setGroup] = useState(OVERLAY_GROUPS[0].id);
+  const [index, setIndex] = useState(0);
+  const items = OVERLAY_GROUPS.find((g) => g.id === group).items;
+  const current = items[Math.min(index, items.length - 1)];
+  const state = layers[current.id];
+  const active = ALL_OVERLAYS.filter((o) => layers[o.id]?.enabled);
+  const jump = (id) => {
+    const g = OVERLAY_GROUPS.find((x) => x.items.some((o) => o.id === id));
+    setGroup(g.id);
+    setIndex(g.items.findIndex((o) => o.id === id));
+  };
+
   return (
     <>
       <Section title="التدرّج اللوني السينمائي" hint="يلوّن الغلاف كاملاً كما في أفلام السينما">
-        <div className="grid grid-cols-3 gap-2">
+        <div className="scroll-thin flex gap-2 overflow-x-auto pb-1">
           {GRADES.map((g) => (
             <button
               key={g.id}
               type="button"
               onClick={() => onChangeGrade({ preset: g.id })}
-              className={`overflow-hidden rounded-xl border text-center transition ${
-                grade.preset === g.id ? 'border-gold-400 ring-2 ring-gold-400/30' : 'border-white/10 hover:border-white/30'
+              style={{ width: 76 }}
+              className={`shrink-0 overflow-hidden rounded-xl border text-center transition ${
+                grade.preset === g.id ? 'border-gold-400 ring-2 ring-gold-400/30' : 'border-white/10'
               }`}
             >
               <div className="h-8" style={{ background: `linear-gradient(135deg, ${g.swatch[0]}, ${g.swatch[1]})` }} />
-              <div className="bg-ink-900 py-1 text-[11px] text-stone-300">{g.label}</div>
+              <div className="truncate bg-ink-900 px-1 py-1 text-[11px] text-stone-300">{g.label}</div>
             </button>
           ))}
         </div>
@@ -11920,49 +12738,58 @@ function LayersTab({ layers, onChangeLayer, onResetLayers, textAboveLayers, onTo
 
       <Section
         title="الطبقات والمؤثرات"
-        hint="تُطبَّق فوق التصميم بالكامل بأوضاع دمج سينمائية"
+        hint="اسحب يميناً أو يساراً لتصفّح المؤثرات. اضغط المؤثر الذي في الوسط لتشغيله أو إيقافه."
         action={
           <Button onClick={onResetLayers} className="!px-2.5 !py-1 text-[11px]">
             إيقاف الكل
           </Button>
         }
       >
+        <ChipStrip
+          items={OVERLAY_GROUPS.map((g) => ({ id: g.id, label: g.label }))}
+          value={group}
+          onChange={(id) => {
+            setGroup(id);
+            setIndex(0);
+          }}
+        />
+        <Carousel
+          items={items}
+          index={index}
+          getKey={(o) => o.id}
+          onIndex={setIndex}
+          onActivate={(o) => onChangeLayer(o.id, { enabled: !layers[o.id].enabled })}
+          cardWidth={104}
+          cardHeight={156}
+          renderItem={(o) => (
+            <div className="relative h-full w-full">
+              <OverlayPreview item={o} />
+              {layers[o.id].enabled && <span className="absolute right-2 top-2 rounded-full bg-gold-400 px-1.5 text-[10px] font-bold text-ink-950">مفعّل</span>}
+            </div>
+          )}
+          caption={(o) => o.label}
+        />
+        <div className={`rounded-xl border p-3 transition ${state.enabled ? 'border-gold-500/30 bg-gold-400/5' : 'border-white/5 bg-ink-900/60'}`}>
+          <div className="flex items-center justify-between gap-3">
+            <Toggle checked={state.enabled} onChange={(enabled) => onChangeLayer(current.id, { enabled })} label={current.label} small />
+            <span className="text-[11px] tabular-nums text-stone-500" dir="ltr">
+              {Math.round(state.opacity * 100)}%
+            </span>
+          </div>
+          <TouchSlider className="mt-2" min={0} max={1} step={0.01} value={state.opacity} disabled={!state.enabled} onChange={(v) => onChangeLayer(current.id, { opacity: v })} />
+        </div>
+        {active.length > 0 && (
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="text-[11px] text-stone-500">المفعّل الآن:</span>
+            {active.map((o) => (
+              <button key={o.id} type="button" onClick={() => jump(o.id)} className="rounded-full border border-gold-500/40 bg-gold-400/10 px-2 py-0.5 text-[11px] text-gold-200">
+                {o.label}
+              </button>
+            ))}
+          </div>
+        )}
         <Toggle checked={textAboveLayers} onChange={onToggleTextAbove} label="إبقاء النصوص فوق المؤثرات (وضوح أعلى)" small />
       </Section>
-
-      {OVERLAY_GROUPS.map((group) => (
-        <Section key={group.id} title={group.label}>
-          <div className="space-y-3">
-            {group.items.map((item) => {
-              const state = layers[item.id];
-              return (
-                <div
-                  key={item.id}
-                  className={`rounded-xl border p-3 transition ${
-                    state.enabled ? 'border-gold-500/30 bg-gold-400/5' : 'border-white/5 bg-ink-900/60'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-3">
-                    <Toggle checked={state.enabled} onChange={(enabled) => onChangeLayer(item.id, { enabled })} label={item.label} small />
-                    <span className="text-[11px] tabular-nums text-stone-500" dir="ltr">
-                      {Math.round(state.opacity * 100)}%
-                    </span>
-                  </div>
-                  <TouchSlider
-                    className="mt-2"
-                    min={0}
-                    max={1}
-                    step={0.01}
-                    value={state.opacity}
-                    disabled={!state.enabled}
-                    onChange={(v) => onChangeLayer(item.id, { opacity: v })}
-                  />
-                </div>
-              );
-            })}
-          </div>
-        </Section>
-      ))}
     </>
   );
 }
@@ -13641,7 +14468,8 @@ function App() {
   // ── الخلفية ──
   const setBackground = useCallback(
     (src, meta = {}) => {
-      setDoc((d) => ({
+      setDoc(
+        (d) => ({
         ...d,
         background: {
           src,
@@ -13655,7 +14483,9 @@ function App() {
           paletteMix: meta.scene ? 0 : 0.3,
           blend: 'soft-light',
         },
-      }));
+        }),
+        meta.historyKey ? { key: meta.historyKey } : undefined
+      );
       if (autoColors && meta.suggest !== false && !meta.scene) suggestColors(src, { silent: true });
       if (!meta.quiet) flash(meta.generated ? 'تم توليد الخلفية' : meta.scene ? 'تم تطبيق الخلفية' : 'تمت إضافة صورة الخلفية');
     },
@@ -14017,7 +14847,7 @@ function App() {
           onRemoveLogo={removeLogo}
           paletteId={doc.paletteId}
           customPalette={doc.customPalette}
-          onChangePalette={(paletteId) => setDoc((d) => ({ ...d, paletteId }))}
+          onChangePalette={(paletteId) => setDoc((d) => ({ ...d, paletteId }), { key: 'palette' })}
           background={doc.background}
           onSetBackground={setBackground}
           onChangeBackground={changeBackground}
